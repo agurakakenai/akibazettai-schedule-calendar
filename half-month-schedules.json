@@ -3298,6 +3298,40 @@
       "checkedAt": "2026-10-27T20:10:35.375207Z",
       "reason": "queue_limit"
     },
+    "207185fce0f5be1297ff1138c3a7a322366d0abe811c3d9090bd08f2136dbaff": {
+      "candidate": {
+        "authorId": "1709489909621571584",
+        "authorScreenName": "nemuri_zettai",
+        "discoveredAt": "2026-11-28T21:44:18.081245Z",
+        "discoveryHash": "4df3b9820583b5b41a89b47aa32ace52689c894e6c9921c4849f382488569f5d",
+        "id": "2122136221174636581",
+        "lastAttemptAt": null,
+        "name": "ねむり",
+        "nextAttemptAt": null,
+        "priority": 1,
+        "searchCreatedAt": "2026-11-16T01:14:37Z",
+        "url": "https://x.com/nemuri_zettai/status/2122136221174636581"
+      },
+      "checkedAt": "2026-11-28T22:13:19.219035Z",
+      "reason": "permanent_failure"
+    },
+    "20b0dfc8210d06fb0fb1175b4acbbadb0da3c910c4d437a83376c4ab4fd619e0": {
+      "candidate": {
+        "authorId": "2075784010819928064",
+        "authorScreenName": "cheru2_zettai",
+        "discoveredAt": "2026-11-28T21:43:26.670895Z",
+        "discoveryHash": "2bafe0420d235307ea90e3e8a003c59d2d299bcd2baea0df0438eb5557c511b2",
+        "id": "2122353359810388471",
+        "lastAttemptAt": null,
+        "name": "ちぇる",
+        "nextAttemptAt": null,
+        "priority": 1,
+        "searchCreatedAt": "2026-11-16T15:37:27Z",
+        "url": "https://x.com/cheru2_zettai/status/2122353359810388471"
+      },
+      "checkedAt": "2026-11-28T22:12:40.639263Z",
+      "reason": "not_schedule"
+    },
     "2112416cf2f95fb34ac5b1b7449183bd0c651d34591ce530ba326c7a5cfe2459": {
       "candidate": {
         "authorId": "2084466877821329408",
@@ -10811,6 +10845,23 @@
       },
       "checkedAt": "2026-10-27T20:13:58.969737Z",
       "reason": "queue_limit"
+    },
+    "6da24159eae1d27452740495a7ee1f68fc46d29079145cc5c8ab1eb2e41cabd2": {
+      "candidate": {
+        "authorId": "2010583256014729217",
+        "authorScreenName": "monaka1_zettai",
+        "discoveredAt": "2026-11-28T21:46:01.382748Z",
+        "discoveryHash": "4011d22acf87a9276d17ea8f3b26bfc6442ea299a1204f118a0c0f128097b285",
+        "id": "2124893676979822714",
+        "lastAttemptAt": null,
+        "name": "もなか",
+        "nextAttemptAt": null,
+        "priority": 1,
+        "searchCreatedAt": "2026-11-23T15:51:45Z",
+        "url": "https://x.com/monaka1_zettai/status/2124893676979822714"
+      },
+      "checkedAt": "2026-11-28T22:17:23.550500Z",
+      "reason": "permanent_failure"
     },
     "6df973290d2af8f59b6147de6952d6e26684791642e5173e291e3749c7dc0536": {
       "candidate": {
@@ -25263,7 +25314,7 @@
       "reason": "reading_uncertain"
     }
   },
-  "checkedAt": "2026-11-28T22:06:50.476224Z",
+  "checkedAt": "2026-11-28T22:18:04.994421Z",
   "collection": {
     "chainId": "46195361378-1",
     "cursor": 35,
@@ -25305,7 +25356,7 @@
       "ららこ",
       "るるか"
     ],
-    "nextAt": "2026-11-28T22:13:21.488319Z",
+    "nextAt": "2026-11-28T22:31:08.760597Z",
     "periods": [
       [
         "2026-12-01",
@@ -25319,7 +25370,7 @@
     "ready": false,
     "reason": "waiting",
     "serviceDate": "2026-11-27",
-    "startedAt": "2026-11-28T22:03:33.529522Z"
+    "startedAt": "2026-11-28T22:11:51.355532Z"
   },
   "collectionSlots": [
     "2026-10-04T15:30:00Z",
@@ -25375,7 +25426,8 @@
     "2026-11-24T15:30:00Z",
     "2026-11-25T15:30:00Z",
     "2026-11-26T15:30:00Z",
-    "2026-11-27T15:30:00Z"
+    "2026-11-27T15:30:00Z",
+    "2026-11-28T15:30:00Z"
   ],
   "complete": false,
   "coverage": {
@@ -27085,8 +27137,7 @@
           "2121055656098836726",
           "2117074472423637440",
           "2116545786297319701",
-          "2123357783546560901",
-          "2122353359810388471"
+          "2123357783546560901"
         ],
         "confirmedIds": [
           "2121220517286015327"
@@ -27219,7 +27270,6 @@
         "accountSearchedAt": "2026-11-14T06:10:01.952711Z",
         "candidateIds": [
           "2122256003467264143",
-          "2122136221174636581",
           "2121953907794714966"
         ],
         "confirmedIds": [
@@ -27370,7 +27420,7 @@
         "lastSearchedAt": "2026-11-15T09:51:50.369903Z",
         "name": "まこっちゃん",
         "nextCheckAt": null,
-        "reason": "valid_schedule",
+        "reason": "image_host_paused",
         "to": "2026-11-30"
       },
       "みえる": {
@@ -27472,7 +27522,6 @@
         "candidateIds": [
           "2120935434515775688",
           "2120895228366512331",
-          "2125952394949443950",
           "2125622338427462113",
           "2124893676979822714",
           "2124674887776379221",
@@ -27820,8 +27869,7 @@
           "2121055656098836726",
           "2117074472423637440",
           "2116545786297319701",
-          "2123357783546560901",
-          "2122353359810388471"
+          "2123357783546560901"
         ],
         "confirmedIds": [],
         "handle": "cheru2_zettai",
@@ -27952,7 +28000,6 @@
         "accountSearchedAt": "2026-11-28T21:44:18.104060Z",
         "candidateIds": [
           "2122256003467264143",
-          "2122136221174636581",
           "2121953907794714966"
         ],
         "confirmedIds": [],
@@ -27960,7 +28007,7 @@
         "lastSearchedAt": "2026-11-28T21:44:18.104036Z",
         "name": "ねむり",
         "nextCheckAt": "2026-11-29T21:44:18.104036Z",
-        "reason": "image_host_paused",
+        "reason": "reading_uncertain",
         "to": "2026-12-15"
       },
       "ねるる": {
@@ -28201,7 +28248,6 @@
         "candidateIds": [
           "2120935434515775688",
           "2120895228366512331",
-          "2125952394949443950",
           "2125622338427462113",
           "2124893676979822714",
           "2124674887776379221",
@@ -33553,7 +33599,7 @@
       "id": "2120894386330271785",
       "lastAttemptAt": null,
       "name": "ららこ",
-      "nextAttemptAt": "2026-11-28T00:41:32.638632Z",
+      "nextAttemptAt": "2026-11-28T23:17:39.306515Z",
       "priority": 0,
       "searchCreatedAt": "2026-11-12T15:00:00Z",
       "url": "https://x.com/rarako_zettai/status/2120894386330271785"
@@ -34476,7 +34522,7 @@
       "id": "2124178454912602144",
       "lastAttemptAt": null,
       "name": "みらい",
-      "nextAttemptAt": "2026-11-28T00:41:19.389360Z",
+      "nextAttemptAt": "2026-11-28T23:16:47.872804Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-21T16:29:43Z",
       "url": "https://x.com/mirai1_zettai/status/2124178454912602144"
@@ -34723,7 +34769,7 @@
       "id": "2126236395559903724",
       "lastAttemptAt": null,
       "name": "ちゆ",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:12:54.514201Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-27T08:47:14Z",
       "url": "https://x.com/chiyu_zettai/status/2126236395559903724"
@@ -34749,7 +34795,7 @@
       "id": "2126330454584512614",
       "lastAttemptAt": null,
       "name": "ひなり",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:16:33.212630Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-27T15:01:00Z",
       "url": "https://x.com/hinari_zettai/status/2126330454584512614"
@@ -34866,7 +34912,7 @@
       "id": "2121562866679709915",
       "lastAttemptAt": null,
       "name": "きらり",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:12:03.088296Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-14T11:16:18Z",
       "url": "https://x.com/kirari_zettai/status/2121562866679709915"
@@ -34944,7 +34990,7 @@
       "id": "2125576485734076669",
       "lastAttemptAt": null,
       "name": "しゃち",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:12:15.927669Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-25T13:05:00Z",
       "url": "https://x.com/shachi_zettai/status/2125576485734076669"
@@ -34996,7 +35042,7 @@
       "id": "2124340642864381958",
       "lastAttemptAt": null,
       "name": "すくい",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:12:28.768570Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-22T03:14:12Z",
       "url": "https://x.com/sukui_zettai/status/2124340642864381958"
@@ -35026,19 +35072,6 @@
       "priority": 1,
       "searchCreatedAt": "2026-11-19T10:08:40Z",
       "url": "https://x.com/cheru2_zettai/status/2123357783546560901"
-    },
-    {
-      "authorId": "2075784010819928064",
-      "authorScreenName": "cheru2_zettai",
-      "discoveredAt": "2026-11-28T21:43:26.670895Z",
-      "discoveryHash": "2bafe0420d235307ea90e3e8a003c59d2d299bcd2baea0df0438eb5557c511b2",
-      "id": "2122353359810388471",
-      "lastAttemptAt": null,
-      "name": "ちぇる",
-      "nextAttemptAt": null,
-      "priority": 1,
-      "searchCreatedAt": "2026-11-16T15:37:27Z",
-      "url": "https://x.com/cheru2_zettai/status/2122353359810388471"
     },
     {
       "authorId": "2070008239794909184",
@@ -35074,7 +35107,7 @@
       "id": "2125976504135991407",
       "lastAttemptAt": null,
       "name": "ちょこ",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:13:07.400269Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-26T15:34:31Z",
       "url": "https://x.com/choko_zettai/status/2125976504135991407"
@@ -35162,19 +35195,6 @@
       "authorScreenName": "nemuri_zettai",
       "discoveredAt": "2026-11-28T21:44:18.081245Z",
       "discoveryHash": "4df3b9820583b5b41a89b47aa32ace52689c894e6c9921c4849f382488569f5d",
-      "id": "2122136221174636581",
-      "lastAttemptAt": null,
-      "name": "ねむり",
-      "nextAttemptAt": null,
-      "priority": 1,
-      "searchCreatedAt": "2026-11-16T01:14:37Z",
-      "url": "https://x.com/nemuri_zettai/status/2122136221174636581"
-    },
-    {
-      "authorId": "1709489909621571584",
-      "authorScreenName": "nemuri_zettai",
-      "discoveredAt": "2026-11-28T21:44:18.081245Z",
-      "discoveryHash": "4df3b9820583b5b41a89b47aa32ace52689c894e6c9921c4849f382488569f5d",
       "id": "2121953907794714966",
       "lastAttemptAt": null,
       "name": "ねむり",
@@ -35204,7 +35224,7 @@
       "id": "2126329551899005314",
       "lastAttemptAt": null,
       "name": "のの",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T22:31:08.760597Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-27T14:57:25Z",
       "url": "https://x.com/nono_zettai/status/2126329551899005314"
@@ -35295,7 +35315,7 @@
       "id": "2121418014369468850",
       "lastAttemptAt": null,
       "name": "ひかり",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:16:20.388668Z",
       "priority": 0,
       "searchCreatedAt": "2026-11-14T01:40:43Z",
       "url": "https://x.com/hikari_zettai/status/2121418014369468850"
@@ -35321,7 +35341,7 @@
       "id": "2125984306866913403",
       "lastAttemptAt": null,
       "name": "まこっちゃん",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:16:46.071495Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-26T16:05:32Z",
       "url": "https://x.com/makoto2_zettai/status/2125984306866913403"
@@ -35373,7 +35393,7 @@
       "id": "2124880950375092363",
       "lastAttemptAt": null,
       "name": "みりあ",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:16:58.886226Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-23T15:01:11Z",
       "url": "https://x.com/miria_zettai/status/2124880950375092363"
@@ -35399,7 +35419,7 @@
       "id": "2122683695173976574",
       "lastAttemptAt": null,
       "name": "もち",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:17:11.750043Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-17T13:30:05Z",
       "url": "https://x.com/mochi1_zettai/status/2122683695173976574"
@@ -35422,23 +35442,10 @@
       "authorScreenName": "monaka1_zettai",
       "discoveredAt": "2026-11-28T21:46:01.382748Z",
       "discoveryHash": "4011d22acf87a9276d17ea8f3b26bfc6442ea299a1204f118a0c0f128097b285",
-      "id": "2124893676979822714",
-      "lastAttemptAt": null,
-      "name": "もなか",
-      "nextAttemptAt": null,
-      "priority": 1,
-      "searchCreatedAt": "2026-11-23T15:51:45Z",
-      "url": "https://x.com/monaka1_zettai/status/2124893676979822714"
-    },
-    {
-      "authorId": "2010583256014729217",
-      "authorScreenName": "monaka1_zettai",
-      "discoveredAt": "2026-11-28T21:46:01.382748Z",
-      "discoveryHash": "4011d22acf87a9276d17ea8f3b26bfc6442ea299a1204f118a0c0f128097b285",
       "id": "2124674887776379221",
       "lastAttemptAt": null,
       "name": "もなか",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:17:37.492323Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-23T01:22:22Z",
       "url": "https://x.com/monaka1_zettai/status/2124674887776379221"
@@ -35477,7 +35484,7 @@
       "id": "2125631482727383335",
       "lastAttemptAt": null,
       "name": "るるか",
-      "nextAttemptAt": null,
+      "nextAttemptAt": "2026-11-28T23:17:50.347541Z",
       "priority": 1,
       "searchCreatedAt": "2026-11-25T16:43:32Z",
       "url": "https://x.com/ruruka_zettai/status/2125631482727383335"
@@ -36141,6 +36148,28 @@
       "sourceId": "2124878453807944110",
       "stage": "held"
     },
+    "3db510c95d9ff15190f21a310d7a0ebae51b4baed5fe445c32ca18024e24daba": {
+      "attemptedVariants": [],
+      "cacheKey": "3db510c95d9ff15190f21a310d7a0ebae51b4baed5fe445c32ca18024e24daba",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:16:20.388722Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "ひかり",
+        "nextStage": "fetch",
+        "postId": "2121418014369468850",
+        "postUrl": "https://x.com/hikari_zettai/status/2121418014369468850",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:16:20.388668Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:16:20.388668Z",
+      "reason": "image_host_paused",
+      "sourceId": "2121418014369468850",
+      "stage": "fetch"
+    },
     "3e10c78d8857e09ab2216bcb61a5729fe6273328c2a2cff243dcaa9a6fd8e1ea": {
       "attemptedVariants": [],
       "cacheKey": "3e10c78d8857e09ab2216bcb61a5729fe6273328c2a2cff243dcaa9a6fd8e1ea",
@@ -36258,6 +36287,28 @@
       "sourceId": "2121195757458047045",
       "stage": "held"
     },
+    "46692e203b6469e70b4b4ed828c291ab02810bdad5d3d197ac69bf9901ccd41c": {
+      "attemptedVariants": [],
+      "cacheKey": "46692e203b6469e70b4b4ed828c291ab02810bdad5d3d197ac69bf9901ccd41c",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:12:28.768625Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "すくい",
+        "nextStage": "fetch",
+        "postId": "2124340642864381958",
+        "postUrl": "https://x.com/sukui_zettai/status/2124340642864381958",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:12:28.768570Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:12:28.768570Z",
+      "reason": "image_host_paused",
+      "sourceId": "2124340642864381958",
+      "stage": "fetch"
+    },
     "479ad56f5634387b55a619acf2a6351a7bc2e0ac8ba976993366c1857955a799": {
       "attemptedVariants": [
         "51bf3ec0a6c40a4dff19600963371d3f5a02faa4eff80cc72bbc249041bf063e",
@@ -36275,6 +36326,25 @@
       "nextAt": null,
       "reason": "reading_uncertain",
       "sourceId": "2121609867144421885",
+      "stage": "held"
+    },
+    "4821fc70ef5cdb246b04273aba61fe0c8db840b0dd768817b907b6be36d60a2a": {
+      "attemptedVariants": [
+        "7ea645f4cb7bb2f1e68098c6b72ae6f90c1ab80e0cbeefaf6b0a35635788b73f",
+        "d106b63797b514859c4826c1371851bd53a35dbc8d4a92fd06b4ead4aeb51b14",
+        "46f2945a5d3e63faf1f9d9aa9bc1db80bf8039dc1ce31e3fcf55edb5167b8ba4",
+        "40fa7b02e07bbbc8caae59734e6b1a9566478e3ece07f18f927ecf7fc3be0f32",
+        "6f9b4a275004ebdd4c1d991a4096e504ce3c25c875441212ecde68bdba7a009b",
+        "2373e7daa6ebde4db519aaf404f285d0f1aa7b41bac6c6a6efcc79fc2ed31522",
+        "71069c695ba2b9f6e90d0480cc9b4f6d5e6badcbcb6b7cfb7bec1b050a7e20ff",
+        "c3b2d52080d0745f405dbf70ac0b40372080f3ece69de7a27ae2a633186b9d93",
+        "dd0a86b2e894660392cb4f303fe3e8088d86e3139d522a002112fb90a8d1f5b6",
+        "f806c053b10d2590e9f0757200281bc3cf3908aa61ad6ad6a3b40bd40ab76f4e"
+      ],
+      "cacheKey": "4821fc70ef5cdb246b04273aba61fe0c8db840b0dd768817b907b6be36d60a2a",
+      "nextAt": null,
+      "reason": "reading_uncertain",
+      "sourceId": "2121953907794714966",
       "stage": "held"
     },
     "49346a1052f8c572c55b2e7aefb986a5791f2cc8f6ca53eb134f0c41951c60f3": {
@@ -36321,6 +36391,28 @@
       "nextAt": "2026-11-28T23:05:16.719760Z",
       "reason": "image_host_paused",
       "sourceId": "2126271469072400526",
+      "stage": "fetch"
+    },
+    "4d3e53999a923a292ee6518eb80b5d7b6b237c531135538d66ef5eeb74d8b74b": {
+      "attemptedVariants": [],
+      "cacheKey": "4d3e53999a923a292ee6518eb80b5d7b6b237c531135538d66ef5eeb74d8b74b",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:13:07.400331Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "ちょこ",
+        "nextStage": "fetch",
+        "postId": "2125976504135991407",
+        "postUrl": "https://x.com/choko_zettai/status/2125976504135991407",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:13:07.400269Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:13:07.400269Z",
+      "reason": "image_host_paused",
+      "sourceId": "2125976504135991407",
       "stage": "fetch"
     },
     "4d43d179f5eb25221f25e976808e3420e42de72f2e6509891e936a11f48a0895": {
@@ -36941,6 +37033,28 @@
       "sourceId": "2111642897619853399",
       "stage": "fetch"
     },
+    "83541788d3009004274637c2ef552aa6f0d7b0b9019b9500575517d8b0bb9828": {
+      "attemptedVariants": [],
+      "cacheKey": "83541788d3009004274637c2ef552aa6f0d7b0b9019b9500575517d8b0bb9828",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:12:03.088363Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "きらり",
+        "nextStage": "fetch",
+        "postId": "2121562866679709915",
+        "postUrl": "https://x.com/kirari_zettai/status/2121562866679709915",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:12:03.088296Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:12:03.088296Z",
+      "reason": "image_host_paused",
+      "sourceId": "2121562866679709915",
+      "stage": "fetch"
+    },
     "8428b02443ffb237075ee2019ab7df00e81449b040647a5b16aa7a767bf609c9": {
       "attemptedVariants": [],
       "cacheKey": "8428b02443ffb237075ee2019ab7df00e81449b040647a5b16aa7a767bf609c9",
@@ -36993,14 +37107,6 @@
       "sourceId": "2117548628453839357",
       "stage": "held"
     },
-    "8a1c8779162c2d9f2b6000ffd04b019c18fca8173c8a8e378379a156242a3201": {
-      "attemptedVariants": [],
-      "cacheKey": "8a1c8779162c2d9f2b6000ffd04b019c18fca8173c8a8e378379a156242a3201",
-      "nextAt": null,
-      "reason": "not_schedule",
-      "sourceId": "2126486567497937002",
-      "stage": "done"
-    },
     "8c41563093777247f9b5d9e23e280f76fd1b7d0d65d84b072f1e088f9ce29172": {
       "attemptedVariants": [
         "824ab169208b527c5d2e4d8f5dd84cdfa63427ced9b2cf0f32b2e2ca40816ed2",
@@ -37014,6 +37120,28 @@
       "reason": "reading_uncertain",
       "sourceId": "2106398521759084818",
       "stage": "held"
+    },
+    "8de32d6ad61e330035d89fc4f8e1ec77d9e8ed8d86f6960e2a96a4162eef5f66": {
+      "attemptedVariants": [],
+      "cacheKey": "8de32d6ad61e330035d89fc4f8e1ec77d9e8ed8d86f6960e2a96a4162eef5f66",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:16:46.071576Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "まこっちゃん",
+        "nextStage": "fetch",
+        "postId": "2125984306866913403",
+        "postUrl": "https://x.com/makoto2_zettai/status/2125984306866913403",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:16:46.071495Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:16:46.071495Z",
+      "reason": "image_host_paused",
+      "sourceId": "2125984306866913403",
+      "stage": "fetch"
     },
     "8e0c1a2cb0f51636bf7bae558b8538849e40dccfc529586663f3230279efcd6e": {
       "attemptedVariants": [],
@@ -37275,7 +37403,7 @@
       "cacheKey": "9b70e56c744ddbac066feebd149673736b325327c5b1caaef75ee5a007de8f88",
       "failure": {
         "detail": "source_paused",
-        "failedAt": "2026-11-27T23:41:32.638680Z",
+        "failedAt": "2026-11-28T22:17:39.306557Z",
         "host": "pbs.twimg.com",
         "httpStatus": null,
         "imageIndex": 0,
@@ -37284,12 +37412,34 @@
         "postId": "2120894386330271785",
         "postUrl": "https://x.com/rarako_zettai/status/2120894386330271785",
         "reason": "image_host_paused",
-        "retryAt": "2026-11-28T00:41:32.638632Z",
+        "retryAt": "2026-11-28T23:17:39.306515Z",
         "stage": "fetch"
       },
-      "nextAt": "2026-11-28T00:41:32.638632Z",
+      "nextAt": "2026-11-28T23:17:39.306515Z",
       "reason": "image_host_paused",
       "sourceId": "2120894386330271785",
+      "stage": "fetch"
+    },
+    "9be7d06ceac0c9cd1dfb3ddd53bfe004c2a81f82bdccd50fb671d86ac0b86363": {
+      "attemptedVariants": [],
+      "cacheKey": "9be7d06ceac0c9cd1dfb3ddd53bfe004c2a81f82bdccd50fb671d86ac0b86363",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:12:54.514259Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "ちゆ",
+        "nextStage": "fetch",
+        "postId": "2126236395559903724",
+        "postUrl": "https://x.com/chiyu_zettai/status/2126236395559903724",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:12:54.514201Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:12:54.514201Z",
+      "reason": "image_host_paused",
+      "sourceId": "2126236395559903724",
       "stage": "fetch"
     },
     "9d004b4c5bd730b950c713eb2345c2627cfb4e08daff39f7c1c16aa55fa11f54": {
@@ -37483,6 +37633,28 @@
       "sourceId": "2124460885657936356",
       "stage": "held"
     },
+    "aba769373eba575f541a0baa4e639178f7d5c1ffda5f733c67d6df4df807e6fc": {
+      "attemptedVariants": [],
+      "cacheKey": "aba769373eba575f541a0baa4e639178f7d5c1ffda5f733c67d6df4df807e6fc",
+      "failure": {
+        "detail": "shared_host_cooldown",
+        "failedAt": "2026-11-28T22:16:08.816278Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": 403,
+        "imageIndex": 0,
+        "name": "のの",
+        "nextStage": "fetch",
+        "postId": "2126329551899005314",
+        "postUrl": "https://x.com/nono_zettai/status/2126329551899005314",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T22:31:08.760597Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T22:31:08.760597Z",
+      "reason": "image_host_paused",
+      "sourceId": "2126329551899005314",
+      "stage": "fetch"
+    },
     "ac6653b6beb97f01b1df2b5890d154d05704836b11a9d655fca7c5118bd4d016": {
       "attemptedVariants": [
         "20e65e9b37df8dd5bd5dbe3de80acb67e1bab77afaad1b551a8bc9105115f317",
@@ -37523,6 +37695,28 @@
       "reason": "reading_partial",
       "sourceId": "2122350947951411351",
       "stage": "held"
+    },
+    "b29fd991380db281e3028d84efc6285839acc54094396ab7678d7d4b1690bd40": {
+      "attemptedVariants": [],
+      "cacheKey": "b29fd991380db281e3028d84efc6285839acc54094396ab7678d7d4b1690bd40",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:16:58.886293Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "みりあ",
+        "nextStage": "fetch",
+        "postId": "2124880950375092363",
+        "postUrl": "https://x.com/miria_zettai/status/2124880950375092363",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:16:58.886226Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:16:58.886226Z",
+      "reason": "image_host_paused",
+      "sourceId": "2124880950375092363",
+      "stage": "fetch"
     },
     "b4978ace5e8214846daa3dd59c0033a6f03a0afc832eab151f9dffc19e5f8d8d": {
       "attemptedVariants": [],
@@ -37708,6 +37902,28 @@
       "sourceId": "2124108244381803002",
       "stage": "held"
     },
+    "cc35f3943a858c6dae1480e8a28851172a64ffe01796a4e8eb8cfd3d134e58b8": {
+      "attemptedVariants": [],
+      "cacheKey": "cc35f3943a858c6dae1480e8a28851172a64ffe01796a4e8eb8cfd3d134e58b8",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:16:33.212684Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "ひなり",
+        "nextStage": "fetch",
+        "postId": "2126330454584512614",
+        "postUrl": "https://x.com/hinari_zettai/status/2126330454584512614",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:16:33.212630Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:16:33.212630Z",
+      "reason": "image_host_paused",
+      "sourceId": "2126330454584512614",
+      "stage": "fetch"
+    },
     "d0816bad0303b11e12e5de17919b6f3d4915ad5b3e0bd124785ca97451590f0c": {
       "attemptedVariants": [],
       "cacheKey": "d0816bad0303b11e12e5de17919b6f3d4915ad5b3e0bd124785ca97451590f0c",
@@ -37715,6 +37931,28 @@
       "reason": "reading_uncertain",
       "sourceId": "2120935434515775688",
       "stage": "held"
+    },
+    "d0d082bcd1ae39a4432f6e45f5f73b7d213443a3d734ff0af243592f672c5450": {
+      "attemptedVariants": [],
+      "cacheKey": "d0d082bcd1ae39a4432f6e45f5f73b7d213443a3d734ff0af243592f672c5450",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:17:37.492398Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "もなか",
+        "nextStage": "fetch",
+        "postId": "2124674887776379221",
+        "postUrl": "https://x.com/monaka1_zettai/status/2124674887776379221",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:17:37.492323Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:17:37.492323Z",
+      "reason": "image_host_paused",
+      "sourceId": "2124674887776379221",
+      "stage": "fetch"
     },
     "d1cd4ea6fc56dcdd60b171ca371482240779fa4f38cd506a25c2fd433d6042e5": {
       "attemptedVariants": [
@@ -37729,6 +37967,28 @@
       "reason": "reading_uncertain",
       "sourceId": "2119444766387777710",
       "stage": "held"
+    },
+    "d906c398710499de93d9ac6399b4aa010774def24c68341f737ef8e0e1b44264": {
+      "attemptedVariants": [],
+      "cacheKey": "d906c398710499de93d9ac6399b4aa010774def24c68341f737ef8e0e1b44264",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:17:11.750100Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "もち",
+        "nextStage": "fetch",
+        "postId": "2122683695173976574",
+        "postUrl": "https://x.com/mochi1_zettai/status/2122683695173976574",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:17:11.750043Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:17:11.750043Z",
+      "reason": "image_host_paused",
+      "sourceId": "2122683695173976574",
+      "stage": "fetch"
     },
     "d90f1ea9d1edc3f12da891c0b76afa7f57b3a8521b96a32fe1c04b20a255bafe": {
       "attemptedVariants": [],
@@ -37786,6 +38046,28 @@
       "nextAt": "2026-10-25T02:56:45.012661Z",
       "reason": "paused",
       "sourceId": "2111829083239985593",
+      "stage": "fetch"
+    },
+    "dbbac149078ecd1de4289a4d188aa8b943fd848bfc5e88369297182420ee4fe6": {
+      "attemptedVariants": [],
+      "cacheKey": "dbbac149078ecd1de4289a4d188aa8b943fd848bfc5e88369297182420ee4fe6",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:12:15.927745Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "しゃち",
+        "nextStage": "fetch",
+        "postId": "2125576485734076669",
+        "postUrl": "https://x.com/shachi_zettai/status/2125576485734076669",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:12:15.927669Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:12:15.927669Z",
+      "reason": "image_host_paused",
+      "sourceId": "2125576485734076669",
       "stage": "fetch"
     },
     "dbc923bcd895b32a839551696e63cb4f5ae8b0a843ba42b616f20b4a6585ec74": {
@@ -37957,6 +38239,28 @@
       "sourceId": "2109683666675019823",
       "stage": "fetch"
     },
+    "e9e54b577beb9b18945010bbc7555200452464c8ed9b868e77de8b51a78798b1": {
+      "attemptedVariants": [],
+      "cacheKey": "e9e54b577beb9b18945010bbc7555200452464c8ed9b868e77de8b51a78798b1",
+      "failure": {
+        "detail": "source_paused",
+        "failedAt": "2026-11-28T22:17:50.347600Z",
+        "host": "pbs.twimg.com",
+        "httpStatus": null,
+        "imageIndex": 0,
+        "name": "るるか",
+        "nextStage": "fetch",
+        "postId": "2125631482727383335",
+        "postUrl": "https://x.com/ruruka_zettai/status/2125631482727383335",
+        "reason": "image_host_paused",
+        "retryAt": "2026-11-28T23:17:50.347541Z",
+        "stage": "fetch"
+      },
+      "nextAt": "2026-11-28T23:17:50.347541Z",
+      "reason": "image_host_paused",
+      "sourceId": "2125631482727383335",
+      "stage": "fetch"
+    },
     "eb1055699b2b635a011e2b01c0d8223b0eb49915272e10804029891f90257e66": {
       "attemptedVariants": [],
       "cacheKey": "eb1055699b2b635a011e2b01c0d8223b0eb49915272e10804029891f90257e66",
@@ -37984,7 +38288,7 @@
       "cacheKey": "ebe8987dee9823d5b6e04debb269676c9796bf8ef5704ea760dddb771471a685",
       "failure": {
         "detail": "source_paused",
-        "failedAt": "2026-11-27T23:41:19.389428Z",
+        "failedAt": "2026-11-28T22:16:47.872871Z",
         "host": "pbs.twimg.com",
         "httpStatus": null,
         "imageIndex": 0,
@@ -37993,10 +38297,10 @@
         "postId": "2124178454912602144",
         "postUrl": "https://x.com/mirai1_zettai/status/2124178454912602144",
         "reason": "image_host_paused",
-        "retryAt": "2026-11-28T00:41:19.389360Z",
+        "retryAt": "2026-11-28T23:16:47.872804Z",
         "stage": "fetch"
       },
-      "nextAt": "2026-11-28T00:41:19.389360Z",
+      "nextAt": "2026-11-28T23:16:47.872804Z",
       "reason": "image_host_paused",
       "sourceId": "2124178454912602144",
       "stage": "fetch"
@@ -74468,6 +74772,35 @@
       },
       "status": "issued"
     },
+    "3db510c95d9ff15190f21a310d7a0ebae51b4baed5fe445c32ca18024e24daba": {
+      "checkedAt": "2026-11-28T22:16:19.713565Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "834432421604962304",
+        "authorScreenName": "hikari_zettai",
+        "bodyHash": "30701ed6e143ddc9e04adecb17829b3622c8d23c67fb331a5b52b15c3bc3de69",
+        "createdAt": "2026-11-14T01:40:43Z",
+        "discoveryHash": "09ca80ce2a0d571105a7ceafc56e2ead26072b650ce74fd1dc7ad1a9432031f1",
+        "editTweetIds": [
+          "2121418014369468850"
+        ],
+        "id": "2121418014369468850",
+        "media": [
+          {
+            "originalHeight": 1280,
+            "originalWidth": 1430,
+            "urlHash": "c2439a991939562e87495a6d52d5ae1b0c3c69a370df62cede188ccd0cd108d9"
+          }
+        ],
+        "name": "ひかり",
+        "observedAt": "2026-11-28T22:16:19.333702Z",
+        "payloadHash": "c1e7d37c567115f8bd84fcc079ba2009fb815418d8e0457723d586d3cf3049c1",
+        "url": "https://x.com/hikari_zettai/status/2121418014369468850"
+      },
+      "status": "pending"
+    },
     "3e096115c6256715730c8ff1d86b2c9dfa7992acc2781d91c63ee073e72edae1": {
       "checkedAt": "2026-11-01T20:00:59.073597Z",
       "imageHashes": [],
@@ -75280,6 +75613,35 @@
       },
       "status": "pending"
     },
+    "46692e203b6469e70b4b4ed828c291ab02810bdad5d3d197ac69bf9901ccd41c": {
+      "checkedAt": "2026-11-28T22:12:28.101969Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1858869123947917314",
+        "authorScreenName": "sukui_zettai",
+        "bodyHash": "62d58a130a3fa8eaeb7cbcf19f8d3c52710ba0ec3f0646d7e4ff96a451aea829",
+        "createdAt": "2026-11-22T03:14:12Z",
+        "discoveryHash": "23ef555fdec07a6621de6486d673507d698c33af0034a93653f2979be7d426a9",
+        "editTweetIds": [
+          "2124340642864381958"
+        ],
+        "id": "2124340642864381958",
+        "media": [
+          {
+            "originalHeight": 2048,
+            "originalWidth": 1536,
+            "urlHash": "f1e171a146a0b644bf7d6b2dea4d413ef9c5514b822a5314790227e2d564d5da"
+          }
+        ],
+        "name": "すくい",
+        "observedAt": "2026-11-28T22:12:27.751418Z",
+        "payloadHash": "6e161af05f2524ab1e64873e7c5a7cee6dd0d7b523205e787e3bb065a50047df",
+        "url": "https://x.com/sukui_zettai/status/2124340642864381958"
+      },
+      "status": "pending"
+    },
     "4676084bbeef7101eb3d39ff38a597fd4aef1275d6cd367efbabcb65707f3d44": {
       "checkedAt": "2026-11-10T21:26:43.924936Z",
       "imageHashes": [],
@@ -75457,6 +75819,43 @@
         "observedAt": "2026-11-01T22:48:41.152713Z",
         "payloadHash": "446d2cf5c51881ccd4078ea1d61db6e95828504a515b53e5c83b90532bae8677",
         "url": "https://x.com/kirari_zettai/status/2115652055050432930"
+      },
+      "status": "issued"
+    },
+    "4821fc70ef5cdb246b04273aba61fe0c8db840b0dd768817b907b6be36d60a2a": {
+      "checkedAt": "2026-11-28T22:15:54.988716Z",
+      "imageHashes": [
+        "8cb91e6a954d3a694f641578d48b5ca13e30b835675d5f02d91bd51b5e1a67e4",
+        "6fae29425eee1a3d903d3bc63eacd0900c3073ce21d1afd4383a688b46aa8770"
+      ],
+      "reason": "reading_pending",
+      "requestHash": "db0ef1a383822add59b722e135c13acf4fd606ed85f1d4b6b6c654562cb88706",
+      "source": {
+        "authorId": "1709489909621571584",
+        "authorScreenName": "nemuri_zettai",
+        "bodyHash": "a199463ec0cb02f2bedbc52759b8df9023ed66561012dc68c771ddc0c0202534",
+        "createdAt": "2026-11-15T13:10:10Z",
+        "discoveryHash": "4df3b9820583b5b41a89b47aa32ace52689c894e6c9921c4849f382488569f5d",
+        "editTweetIds": [
+          "2121953907794714966"
+        ],
+        "id": "2121953907794714966",
+        "media": [
+          {
+            "originalHeight": 1651,
+            "originalWidth": 1179,
+            "urlHash": "4797871e7af578cd07736e2bad902bdbd8a3fa4b7337ba3ef3f23d97dd4c1f0f"
+          },
+          {
+            "originalHeight": 1572,
+            "originalWidth": 1179,
+            "urlHash": "a49aa63da30609a06b92d445325bafcfb56840cb617428c2fc83515662cae295"
+          }
+        ],
+        "name": "ねむり",
+        "observedAt": "2026-11-28T22:13:32.067206Z",
+        "payloadHash": "70969fca1e4b71423478022c10ef50c7e90da2c3feb210330ee8b0f55ac5b6c5",
+        "url": "https://x.com/nemuri_zettai/status/2121953907794714966"
       },
       "status": "issued"
     },
@@ -76036,6 +76435,35 @@
         "url": "https://x.com/hikari_zettai/status/2114256085330903523"
       },
       "status": "negative"
+    },
+    "4d3e53999a923a292ee6518eb80b5d7b6b237c531135538d66ef5eeb74d8b74b": {
+      "checkedAt": "2026-11-28T22:13:06.695193Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "2041767360751669248",
+        "authorScreenName": "choko_zettai",
+        "bodyHash": "f1d5045e52c6413a54bf036ca7ebd95611d8480714b9e07eddc1bd3a39af234a",
+        "createdAt": "2026-11-26T15:34:31Z",
+        "discoveryHash": "2fdc03449eadb48721db870285fed2b42272dd4fe8637013f4fe77ffc0b34e12",
+        "editTweetIds": [
+          "2125976504135991407"
+        ],
+        "id": "2125976504135991407",
+        "media": [
+          {
+            "originalHeight": 2048,
+            "originalWidth": 1536,
+            "urlHash": "38d5e62f6253d29d3fc40dd668c7d32370f45880215b5578e791fd6bd9a67fc0"
+          }
+        ],
+        "name": "ちょこ",
+        "observedAt": "2026-11-28T22:13:06.322620Z",
+        "payloadHash": "68a649d5f9cebfbec77438a74146ba4b4843e75d4cc259041a1bec8490df8f2e",
+        "url": "https://x.com/choko_zettai/status/2125976504135991407"
+      },
+      "status": "pending"
     },
     "4d43d179f5eb25221f25e976808e3420e42de72f2e6509891e936a11f48a0895": {
       "checkedAt": "2026-11-15T02:39:21.604774Z",
@@ -81572,6 +82000,40 @@
       },
       "status": "negative"
     },
+    "83541788d3009004274637c2ef552aa6f0d7b0b9019b9500575517d8b0bb9828": {
+      "checkedAt": "2026-11-28T22:12:02.398899Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1839927788377387011",
+        "authorScreenName": "kirari_zettai",
+        "bodyHash": "7cdea49b630b8f08e8879d6d045235b10076e3deeffe36b8783d6eeb44b014b8",
+        "createdAt": "2026-11-14T11:16:18Z",
+        "discoveryHash": "c8a9d4943ce9ac7edd259b6f7641cf7ca64b25199c067fa6c6df330ab98acbdb",
+        "editTweetIds": [
+          "2121562866679709915"
+        ],
+        "id": "2121562866679709915",
+        "media": [
+          {
+            "originalHeight": 4032,
+            "originalWidth": 3024,
+            "urlHash": "ef40163a73b6b5b955285c189d7e774300cae07aa31694ed2900a9a14b6f6f08"
+          },
+          {
+            "originalHeight": 4032,
+            "originalWidth": 3024,
+            "urlHash": "0c0746bd5fae1177602458cfc4d922c782921192da9e43d24c3c07f7cd5a439e"
+          }
+        ],
+        "name": "きらり",
+        "observedAt": "2026-11-28T22:12:02.038087Z",
+        "payloadHash": "491a359db70dbeac282961fcbddf29395ba57d75e6b9f8a9560723290aa04084",
+        "url": "https://x.com/kirari_zettai/status/2121562866679709915"
+      },
+      "status": "pending"
+    },
     "838940edde2c85717864cb0d0ac84b5ad4e4b8406cdc992a76d49f51192c186f": {
       "checkedAt": "2026-10-24T20:09:38.540403Z",
       "imageHashes": [],
@@ -82581,6 +83043,40 @@
         "url": "https://x.com/chima_zettai/status/2120895101396484428"
       },
       "status": "negative"
+    },
+    "8de32d6ad61e330035d89fc4f8e1ec77d9e8ed8d86f6960e2a96a4162eef5f66": {
+      "checkedAt": "2026-11-28T22:16:45.387247Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1350436303721033729",
+        "authorScreenName": "makoto2_zettai",
+        "bodyHash": "c31ddb204b4e43d179740b9b55e582e206919e2177e34b885cab5d94a7b7dc52",
+        "createdAt": "2026-11-26T16:05:32Z",
+        "discoveryHash": "e29a4a71116f4bb897c723ac2dcf7af9d714ae1e2a94bcec3f82688fe959df31",
+        "editTweetIds": [
+          "2125984306866913403"
+        ],
+        "id": "2125984306866913403",
+        "media": [
+          {
+            "originalHeight": 2880,
+            "originalWidth": 2160,
+            "urlHash": "dc8372f974e790af2eac4430a5b247b51f960f9fbf1a15defbb170f7e1297f82"
+          },
+          {
+            "originalHeight": 2160,
+            "originalWidth": 2513,
+            "urlHash": "fcc826113fd340e24b6bc4db98618575369bd580e89cbbbba2901d6490167e50"
+          }
+        ],
+        "name": "まこっちゃん",
+        "observedAt": "2026-11-28T22:16:45.010830Z",
+        "payloadHash": "b41c1f9efc3b9aa29049f6ec2e818724539d5f02014b3ff482f545439acec3a8",
+        "url": "https://x.com/makoto2_zettai/status/2125984306866913403"
+      },
+      "status": "pending"
     },
     "8e0c1a2cb0f51636bf7bae558b8538849e40dccfc529586663f3230279efcd6e": {
       "checkedAt": "2026-11-13T10:03:42.383900Z",
@@ -84297,6 +84793,35 @@
         "url": "https://x.com/amu_zettai/status/2115820972485795870"
       },
       "status": "issued"
+    },
+    "9be7d06ceac0c9cd1dfb3ddd53bfe004c2a81f82bdccd50fb671d86ac0b86363": {
+      "checkedAt": "2026-11-28T22:12:53.817632Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "2055533720107454464",
+        "authorScreenName": "chiyu_zettai",
+        "bodyHash": "33d09f46afe6bcfa0b889dead7ce3c7d43e17035694a0bf5d657abbfa51a6028",
+        "createdAt": "2026-11-27T08:47:14Z",
+        "discoveryHash": "da4531001d489a0c43510b8385079cdb840578981391260e8117092b4cbd7dab",
+        "editTweetIds": [
+          "2126236395559903724"
+        ],
+        "id": "2126236395559903724",
+        "media": [
+          {
+            "originalHeight": 3002,
+            "originalWidth": 2252,
+            "urlHash": "63a4c9a99b245a7bd72628343145e09afbb5f38f6d6f38e1740b821077a88078"
+          }
+        ],
+        "name": "ちゆ",
+        "observedAt": "2026-11-28T22:12:53.445687Z",
+        "payloadHash": "b2377c72440f63b304a17dbcf5fe690c227f0b2aa07760ab47f531d5ce1dc089",
+        "url": "https://x.com/chiyu_zettai/status/2126236395559903724"
+      },
+      "status": "pending"
     },
     "9bfa45ef7b22e19902d6b2ae9c15f9934c20d992dc63fa7d144fd76e211fb981": {
       "checkedAt": "2026-10-25T01:56:13.009868Z",
@@ -86121,6 +86646,35 @@
       },
       "status": "valid"
     },
+    "aba769373eba575f541a0baa4e639178f7d5c1ffda5f733c67d6df4df807e6fc": {
+      "checkedAt": "2026-11-28T22:16:06.891199Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1935204513381765120",
+        "authorScreenName": "nono_zettai",
+        "bodyHash": "41cfd2ac839fc69e104fb56c644c08c2900bca6142a7dea85fa5046803236b9a",
+        "createdAt": "2026-11-27T14:57:25Z",
+        "discoveryHash": "77cca81c768b094333cc57a701768ff437089f8d31f92f74f282e7c573177113",
+        "editTweetIds": [
+          "2126329551899005314"
+        ],
+        "id": "2126329551899005314",
+        "media": [
+          {
+            "originalHeight": 2048,
+            "originalWidth": 1536,
+            "urlHash": "ee04edd760ed3d4db80bec986e12c5111d6bd21c46e6a87cc7724cd207a172ea"
+          }
+        ],
+        "name": "のの",
+        "observedAt": "2026-11-28T22:16:06.489318Z",
+        "payloadHash": "e314943a8192eab1fce87e9d5f5723d38666f863d6856edf970dea4ab1449dc5",
+        "url": "https://x.com/nono_zettai/status/2126329551899005314"
+      },
+      "status": "pending"
+    },
     "ababfeeab4934fe04f482d31b8367f41fee8a926e81ffa3c4d1558456d99c641": {
       "checkedAt": "2026-11-13T00:21:08.875462Z",
       "imageHashes": [],
@@ -86790,6 +87344,41 @@
         "url": "https://x.com/cheru2_zettai/status/2114745167832142103"
       },
       "status": "issued"
+    },
+    "b29fd991380db281e3028d84efc6285839acc54094396ab7678d7d4b1690bd40": {
+      "checkedAt": "2026-11-28T22:16:58.208219Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1484339322476118028",
+        "authorScreenName": "miria_zettai",
+        "authorTextHash": "ec0c59d82b5afde782356f230244a2c21a313766d1ce56be18a3a5a3025249a4",
+        "bodyHash": "aef8baf6ebb6faca8665d4a32f70ada0fa6b47f04a9d8f3eb935dd3b712621a0",
+        "createdAt": "2026-11-23T15:01:11Z",
+        "discoveryHash": "47a1cc50d36a6a48758aa5a8bc1c21de8644a1a38b4e7adaf6932021b47ca027",
+        "editTweetIds": [
+          "2124880950375092363"
+        ],
+        "id": "2124880950375092363",
+        "media": [
+          {
+            "originalHeight": 2880,
+            "originalWidth": 2160,
+            "urlHash": "0b7209276e892554d41f3bf02348ee2ea3043b48054f4bca442c599f27b645d8"
+          },
+          {
+            "originalHeight": 2880,
+            "originalWidth": 2160,
+            "urlHash": "0ad129e01ac7654bc72afd725e0dd9f025fe335c4d4ea4fb71bb68d41218a7fd"
+          }
+        ],
+        "name": "みりあ",
+        "observedAt": "2026-11-28T22:16:57.826684Z",
+        "payloadHash": "87cc0422a38f860b03c7b1b04e0c4b5e9f0127a5f53282a59aab6dd40be2de77",
+        "url": "https://x.com/miria_zettai/status/2124880950375092363"
+      },
+      "status": "pending"
     },
     "b2dd481f7d08b34648fb59a2e0ba43967d47455a540cf31a33588483c18c63cc": {
       "checkedAt": "2026-11-13T10:28:24.013061Z",
@@ -89017,6 +89606,35 @@
       },
       "status": "negative"
     },
+    "cc35f3943a858c6dae1480e8a28851172a64ffe01796a4e8eb8cfd3d134e58b8": {
+      "checkedAt": "2026-11-28T22:16:32.552346Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1891056504125743104",
+        "authorScreenName": "hinari_zettai",
+        "bodyHash": "846e93aaa59c34fc4e3e79f9e3625c2ab57db53445a60edd1c1dcc677fec54d2",
+        "createdAt": "2026-11-27T15:01:00Z",
+        "discoveryHash": "29d6a22157de63c0486ea41d9e7d5f0db149c4879beacae7cfe1b44c66efce7e",
+        "editTweetIds": [
+          "2126330454584512614"
+        ],
+        "id": "2126330454584512614",
+        "media": [
+          {
+            "originalHeight": 1200,
+            "originalWidth": 900,
+            "urlHash": "b80ff06c15be37c0df8c7d8e06c37e33e8dff5b8d7c91139030c79db249cf32f"
+          }
+        ],
+        "name": "ひなり",
+        "observedAt": "2026-11-28T22:16:32.174656Z",
+        "payloadHash": "5098056550a5306d971ed41018a8e82a91b3ec1f4ea1af868fc2f4ff1310af0f",
+        "url": "https://x.com/hinari_zettai/status/2126330454584512614"
+      },
+      "status": "pending"
+    },
     "cc3cb1d829dc81cc5aca96bf1d3d8282340d4e07c0be88986817201500df1ed7": {
       "checkedAt": "2026-10-24T21:15:02.526048Z",
       "imageHashes": [],
@@ -89407,6 +90025,45 @@
         "url": "https://x.com/chima_zettai/status/2113563910720860294"
       },
       "status": "issued"
+    },
+    "d0d082bcd1ae39a4432f6e45f5f73b7d213443a3d734ff0af243592f672c5450": {
+      "checkedAt": "2026-11-28T22:17:36.832343Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "2010583256014729217",
+        "authorScreenName": "monaka1_zettai",
+        "bodyHash": "cfc445ef8319a85ff86f6e318945e4f114327e031887eeaa2151a0958b42367f",
+        "createdAt": "2026-11-23T01:22:22Z",
+        "discoveryHash": "4011d22acf87a9276d17ea8f3b26bfc6442ea299a1204f118a0c0f128097b285",
+        "editTweetIds": [
+          "2124674887776379221"
+        ],
+        "id": "2124674887776379221",
+        "media": [
+          {
+            "originalHeight": 1108,
+            "originalWidth": 1477,
+            "urlHash": "02da78051161bd4a554ebf6d20fdb3a4d21d1ed07bb8ceb8762dbb244e571353"
+          },
+          {
+            "originalHeight": 1967,
+            "originalWidth": 1170,
+            "urlHash": "fa8e61743da7275e6a86173ce621f9f0fe74d10b89797f097b83d8c6eea26677"
+          },
+          {
+            "originalHeight": 1903,
+            "originalWidth": 1170,
+            "urlHash": "5984c80d50116d0e680e7d40e55b1bc6b7183b31878c96fbb78e81eee951cc0c"
+          }
+        ],
+        "name": "もなか",
+        "observedAt": "2026-11-28T22:17:36.444877Z",
+        "payloadHash": "7e0419db2cae45ec547fffe5363267cd752c03298b47a25edc979d39801f5316",
+        "url": "https://x.com/monaka1_zettai/status/2124674887776379221"
+      },
+      "status": "pending"
     },
     "d1ae77d1df7871d36e23f9af33930adbfc6b7a2594073bb15ddfc460271637d6": {
       "checkedAt": "2026-10-24T19:57:38.838805Z",
@@ -90027,6 +90684,36 @@
       },
       "status": "negative"
     },
+    "d906c398710499de93d9ac6399b4aa010774def24c68341f737ef8e0e1b44264": {
+      "checkedAt": "2026-11-28T22:17:11.074536Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "2092131432810569728",
+        "authorScreenName": "mochi1_zettai",
+        "authorTextHash": "0cfd51e3a337ceb88a86b37e505752cf6a328ba586408e85a6295f21a276aa7b",
+        "bodyHash": "70521e345f199a2fd14be23da78d52d5684d90f178ae9ced5d29e338a0d2a595",
+        "createdAt": "2026-11-17T13:30:05Z",
+        "discoveryHash": "9c9579fd67c8e463abd5b4f17efa068b2185a436e3ac2a4aa292c56820f0bd2b",
+        "editTweetIds": [
+          "2122683695173976574"
+        ],
+        "id": "2122683695173976574",
+        "media": [
+          {
+            "originalHeight": 1108,
+            "originalWidth": 1477,
+            "urlHash": "c3a8984ceb3dc5a6d9797a35d8c27b41fcdd38d68444efe95ef452f2f655a4ae"
+          }
+        ],
+        "name": "もち",
+        "observedAt": "2026-11-28T22:17:10.699543Z",
+        "payloadHash": "e4d82004f16e2ebc47787405d9a3c6ae584760de5a637dd61d161f40814b456b",
+        "url": "https://x.com/mochi1_zettai/status/2122683695173976574"
+      },
+      "status": "pending"
+    },
     "d90f1ea9d1edc3f12da891c0b76afa7f57b3a8521b96a32fe1c04b20a255bafe": {
       "checkedAt": "2026-10-24T21:04:52.508067Z",
       "imageHashes": [],
@@ -90161,6 +90848,35 @@
         "url": "https://x.com/kanata2_zettai/status/2120805510870143013"
       },
       "status": "negative"
+    },
+    "dbbac149078ecd1de4289a4d188aa8b943fd848bfc5e88369297182420ee4fe6": {
+      "checkedAt": "2026-11-28T22:12:15.227232Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "1937381891445075968",
+        "authorScreenName": "shachi_zettai",
+        "bodyHash": "aa7383c78d4f659ddeb7e8fca1814aeff15ec59b4331ecc260f543e796b3f5bb",
+        "createdAt": "2026-11-25T13:05:00Z",
+        "discoveryHash": "e7d0cbdfa58a1777f690c07193e6c3ef70b6bdf00e3df489753b84a8bf628b28",
+        "editTweetIds": [
+          "2125576485734076669"
+        ],
+        "id": "2125576485734076669",
+        "media": [
+          {
+            "originalHeight": 942,
+            "originalWidth": 942,
+            "urlHash": "0acdd2212ab2a1a4807d025a779ed66bb04f22ee1b1a9f54c68b1d81a407b952"
+          }
+        ],
+        "name": "しゃち",
+        "observedAt": "2026-11-28T22:12:14.860093Z",
+        "payloadHash": "6945e22c1bcd62b00cb0ce4c663ecb9e3dd0774824ee0d8aad8cdbdab5f2fdc7",
+        "url": "https://x.com/shachi_zettai/status/2125576485734076669"
+      },
+      "status": "pending"
     },
     "dbc923bcd895b32a839551696e63cb4f5ae8b0a843ba42b616f20b4a6585ec74": {
       "checkedAt": "2026-11-15T20:29:18.212099Z",
@@ -91483,6 +92199,35 @@
         "url": "https://x.com/piano1_zettai/status/2116372459717079192"
       },
       "status": "issued"
+    },
+    "e9e54b577beb9b18945010bbc7555200452464c8ed9b868e77de8b51a78798b1": {
+      "checkedAt": "2026-11-28T22:17:49.645663Z",
+      "imageHashes": [],
+      "reason": "not_issued",
+      "requestHash": null,
+      "source": {
+        "authorId": "2017568855321964544",
+        "authorScreenName": "ruruka_zettai",
+        "bodyHash": "3a73defb67db7fd86157325dcaa0873adbc077ad6fe8536f6e00bf8d60db1455",
+        "createdAt": "2026-11-25T16:43:32Z",
+        "discoveryHash": "6abede7aa50c939b991ed69cf6cf3ba5dbdc5a075b835ded603a90cf0fd75863",
+        "editTweetIds": [
+          "2125631482727383335"
+        ],
+        "id": "2125631482727383335",
+        "media": [
+          {
+            "originalHeight": 782,
+            "originalWidth": 1206,
+            "urlHash": "488ba904feeae099f5285b61418dc9bbab0fe33bbfdcd5b38d6934cd5ee6fae5"
+          }
+        ],
+        "name": "るるか",
+        "observedAt": "2026-11-28T22:17:49.267436Z",
+        "payloadHash": "a02a92f5844898c3b6f4dcd8706a9bd9746b68c09aecc795291e63f1f3bc9876",
+        "url": "https://x.com/ruruka_zettai/status/2125631482727383335"
+      },
+      "status": "pending"
     },
     "e9e6305a227ff8bfb895058f91d239b2c39f0da8a4d5ff84d43898a8d187080e": {
       "checkedAt": "2026-10-24T21:08:54.281816Z",
