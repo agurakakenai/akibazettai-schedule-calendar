@@ -5881,6 +5881,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "5a5afb9c41047480e458dd5ab62cb38eaadf41e01b7f7fd33d7cd52173ee1504": {
+        "at": "2026-11-29T11:40:07.073597Z",
+        "bodyHash": "5393a6a6c57475c262bf0989effbca1ba8bad96219aebf557bb5ba569143d9a3",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2126666546949034085",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "5b49c070b9c03485bb6cef78d33793b3631abc3bf4d2e745bd6a90bfb286c78e": {
         "at": "2026-11-18T23:05:49.922882Z",
         "bodyHash": "03b8515a3fc53c2e7262d38f23bf5dc8c916b7e6cd225b0403f15add8071c73e",
@@ -6228,6 +6248,26 @@
         "links": [],
         "postId": "2126331552892338229",
         "reason": "azure_pending",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "63b78a201c85b6a123b17b1006184795c2b07479c7d0084ae7e5a59898304598": {
+        "at": "2026-11-29T11:39:51.420339Z",
+        "bodyHash": "c909097146d711df8a877f7e126e0c5bcf6e692564a2525129fc4547f59fc21a",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2126667568303964670",
+        "reason": "no_event",
         "serviceDates": {
           "events": [],
           "links": [],
@@ -16070,11 +16110,11 @@
       "searches": 13
     },
     "2026-11-29": {
-      "posts": 30,
+      "posts": 32,
       "searches": 12
     }
   },
-  "checkedAt": "2026-11-29T08:22:07.984929Z",
+  "checkedAt": "2026-11-29T11:39:44.305148Z",
   "collectionSlots": [
     "personal:2026-09-23T10:00+09:00",
     "personal:2026-09-23T12:00+09:00",
@@ -43995,7 +44035,7 @@
           "registry"
         ],
         "postIds": [],
-        "reason": "metadata_only",
+        "reason": "analyzed_no_link",
         "searchedAt": "2026-11-28T11:28:02.026726Z",
         "shifts": [
           "昼"
@@ -44796,7 +44836,7 @@
     "ちま": {
       "authorId": "2070008239794909184",
       "authorScreenName": "chima_zettai",
-      "verifiedAt": "2026-11-28T11:28:16.690191Z"
+      "verifiedAt": "2026-11-29T11:41:02.493154Z"
     },
     "ちゆ": {
       "authorId": "2055533720107454464",
@@ -44905,57 +44945,31 @@
     }
   },
   "lastRequests": {
-    "cdn.syndication.twimg.com": "2026-11-29T08:21:03.396974Z",
+    "cdn.syndication.twimg.com": "2026-11-29T11:40:04.367791Z",
     "search.yahoo.co.jp": "2026-11-29T08:22:17.737097Z"
   },
   "lastRun": {
     "activeTargetCount": 27,
-    "attemptedCount": 10,
+    "attemptedCount": 2,
     "complete": false,
     "date": "2026-11-29",
     "dateBasis": "JST calendar date, 00:00 boundary",
-    "deferredCount": 4,
-    "failures": [
-      {
-        "id": "2126857782154740164",
-        "reason": "azure_pending"
-      }
-    ],
-    "finishedAt": "2026-11-29T08:22:22.206240Z",
+    "deferredCount": 2,
+    "failures": [],
+    "finishedAt": "2026-11-29T11:41:03.002111Z",
     "newEventCount": 0,
-    "newPostCount": 1,
-    "pendingCount": 16,
+    "newPostCount": 0,
+    "pendingCount": 14,
     "requests": {
-      "posts": 10,
-      "searches": 4
+      "posts": 2,
+      "searches": 0
     },
-    "sourceCount": 4,
-    "sources": [
-      {
-        "candidateCount": 17,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Acheru2_zettai+OR+id%3Ahikari_zettai+OR+id%3Amiria_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 16,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Amakoto2_zettai+OR+id%3Anyana_zettai+OR+id%3Achiyu_zettai+OR+id%3Aruruka_zettai+OR+id%3Achoko_zettai+OR+id%3Ahinari_zettai+OR+id%3Amieru_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 4,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Amirin_zettai+OR+id%3Auru_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 3,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Achima_zettai&ei=UTF-8"
-      }
-    ],
+    "sourceCount": 0,
+    "sources": [],
     "status": "partial",
     "targetCount": 27
   },
-  "lastSuccessAt": "2026-11-29T08:22:21.833502Z",
+  "lastSuccessAt": "2026-11-29T11:41:02.551730Z",
   "originalTargets": {
     "2026-09-06": {
       "あくび": {
@@ -46207,32 +46221,6 @@
       "reason": "azure_pending",
       "searchCreatedAt": "2026-11-29T01:56:25Z",
       "url": "https://x.com/miria_zettai/status/2126857782154740164"
-    },
-    {
-      "attempts": 0,
-      "authorId": "2070008239794909184",
-      "authorScreenName": "chima_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-29T08:22:21.560064Z",
-      "id": "2126666546949034085",
-      "lastAttemptAt": null,
-      "name": "ちま",
-      "reason": "discovered",
-      "searchCreatedAt": "2026-11-28T13:16:31Z",
-      "url": "https://x.com/chima_zettai/status/2126666546949034085"
-    },
-    {
-      "attempts": 0,
-      "authorId": "2070008239794909184",
-      "authorScreenName": "chima_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-29T08:22:21.560080Z",
-      "id": "2126667568303964670",
-      "lastAttemptAt": null,
-      "name": "ちま",
-      "reason": "discovered",
-      "searchCreatedAt": "2026-11-28T13:20:34Z",
-      "url": "https://x.com/chima_zettai/status/2126667568303964670"
     }
   ],
   "posts": [
@@ -76103,11 +76091,8 @@
     "chainId": "46241416861-1",
     "mode": "personal",
     "nextAt": null,
-    "postIds": [
-      "2126666546949034085",
-      "2126667568303964670"
-    ],
-    "reason": "no_progress",
+    "postIds": [],
+    "reason": "complete",
     "searches": [],
     "serviceDate": "2026-11-29",
     "targets": {
@@ -109145,6 +109130,22 @@
       "reason": "no_event",
       "resolvedAt": "2026-11-29T08:22:00.177946Z",
       "url": "https://x.com/ruruka_zettai/status/2126875924176289808"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "2126667568303964670",
+      "name": "ちま",
+      "reason": "no_event",
+      "resolvedAt": "2026-11-29T11:39:59.737676Z",
+      "url": "https://x.com/chima_zettai/status/2126667568303964670"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "2126666546949034085",
+      "name": "ちま",
+      "reason": "no_event",
+      "resolvedAt": "2026-11-29T11:41:02.493458Z",
+      "url": "https://x.com/chima_zettai/status/2126666546949034085"
     }
   ],
   "savedPersonalImports": {
