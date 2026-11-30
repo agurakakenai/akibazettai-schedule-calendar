@@ -368,42 +368,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "04cf974e33db9284dd2d2799ec803df0cc3041f89bbbb864f6b4bd52f23439b2": {
-        "at": "2026-11-16T07:37:18.552421Z",
-        "bodyHash": "107a839de4a41dc3c391dd778301e24e26b9953d8bb39b9b7a2b4ef2f53bba66",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "unspecified",
-            "status": "work"
-          }
-        ],
-        "postId": "2122198214602637645",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "05c5ea31a4d4e77764eb6d204f44ffa63d68666a7ecb101fd2d314c180b1b0b5": {
         "at": "2026-11-24T10:36:45.833648Z",
         "bodyHash": "c8029134bab9e5a806544c8135fe4b7493774c2535dc75fbb60866159f1f0da7",
@@ -419,42 +383,6 @@
         "serviceDates": {
           "events": [],
           "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "05f938365e72031dea1c08dd513ef9d71fffbfa67d8dd5318c5f895c6fcb5458": {
-        "at": "2026-11-15T21:00:49.003215Z",
-        "bodyHash": "9b985d09a795ffdc1f464e97364c6173861e428d7533b1da95fd7b1e46a468d1",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2121984274278846516",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -856,53 +784,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "0d77ce07e7c651e097747b8bb8d4c032046df16b40e4142f957e831784c2ab34": {
-        "at": "2026-11-17T00:29:13.570226Z",
-        "bodyHash": "b79eade0b0d23ba71f01927e98732ff1f66ded768f4aa3548e85b5ee60d65910",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "confirmed"
-        },
-        "events": [
-          {
-            "excerpt": "1️⃣号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121987741546320107",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": [
-            "2026-11-16"
-          ]
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": [
-          {
-            "boundary": "start",
-            "explicitTime": "17:00",
-            "qualifier": null,
-            "serviceDate": "2026-11-16",
-            "shift": "夜",
-            "status": "set"
-          }
-        ]
-      },
       "0e488edf614a8248a770296213a864a0933f274cf2c0696c03453269dba7cf4e": {
         "at": "2026-11-22T21:50:32.250787Z",
         "bodyHash": "f9f37d736ab1d4fd30a4ef81336516c919d8337e7df903ab83e9d27ed8632e31",
@@ -1191,26 +1072,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "127fc3f6a9083bb5824a571486271f30a3f7dedd7b28fa0283398e194a8ee140": {
-        "at": "2026-11-16T01:42:34.864376Z",
-        "bodyHash": "14b056fdc7d00abbcb159ceb9b12255ed0ff80bc3edcc7dac7507d4610484c61",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122137711985529058",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "12d6700148dd181197c53a7d5739866b752ffa3dfe34de9bb9b9c4ffd086b445": {
         "at": "2026-11-19T11:17:47.850731Z",
         "bodyHash": "95e5c29ab9bdc475819203f93f3bf6f24ece7126c43e386050bb7654b2c045fb",
@@ -1222,26 +1083,6 @@
         "events": [],
         "links": [],
         "postId": "2123332614249685025",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "12fcbc2c1a89b64fb63840d22de0a85280ceafda86160942b7d649380c8c8d71": {
-        "at": "2026-11-17T00:11:01.697241Z",
-        "bodyHash": "b7e988492ef8e671f37631ab3a451b5bc665c69e91b292db5182814421574c9d",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122340553551675819",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -1407,26 +1248,6 @@
           }
         ]
       },
-      "161e4ccbb9a8979b83fc56b1336428f7ea7d95aa18f1b3a75ce22cb54f023be4": {
-        "at": "2026-11-16T01:45:42.140242Z",
-        "bodyHash": "9343387575ce8942be81c678e9f0ad9271a6fa2859e4488585888f9d5706e4ce",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122130745095590164",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "165d5b14322e9fd1d46fa9174066d7eb1feec39d8f0e6efb671b40ad160da9f8": {
         "at": "2026-11-20T22:34:16.256963Z",
         "bodyHash": "1802fe5a80d3dce23c037d4e1609b02d15231b36ee30c18cc611a484dc523c2f",
@@ -1566,26 +1387,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "17c396b07d66c9af8b525bda3670fcd7ad0d1cfff115522ba0c0e63e0ff73f64": {
-        "at": "2026-11-16T01:46:45.221358Z",
-        "bodyHash": "2b509e6da606d4d959feca771a93df9cf2f3ea7bc93f9bc09f740277e9a99902",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122118861713809638",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "188019cecc74c9e2a8acaa64ceecaac21717ad6e6df17175fe67bb613335c684": {
         "at": "2026-11-18T08:06:40.225353Z",
         "bodyHash": "6f125c0b0ab996f79e5ee7af5c0615edd5fae873f47599de6ce476bef71725f9",
@@ -1597,26 +1398,6 @@
         "events": [],
         "links": [],
         "postId": "2122702480798883988",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "18dab7da0915dfba653e98c13cf84fbe1d7d5bc09d99077002619c6b950b9724": {
-        "at": "2026-11-16T10:48:10.570707Z",
-        "bodyHash": "bc6496c5e5316df4f23da20502980ca73416ed5c5a2cdfca33dcf923a770b4ca",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122273465638212013",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -2066,42 +1847,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "21d7c48e7ca1ec2e4e71b15a6d258642d497afe7b8b3194f6190f8d4a3dbf239": {
-        "at": "2026-11-17T00:16:25.900328Z",
-        "bodyHash": "8fc77e2a81fc0e009309a0370d6a71fe4c0993c6edfd018c065da4e7f392a2aa",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2122017504050749849",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "22927aaafd64143f9401e98414bc2540f9cc5bb88c919e14c98452cf0c47bfd2": {
         "at": "2026-11-24T02:56:06.108289Z",
         "bodyHash": "18f41c05517a942e6e410f7c176435834c58670929f0ffdc368e3cbb91f3a591",
@@ -2467,26 +2212,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "2ad8de51829b61f68985e844872cff09e2419b9118512648f9e370ba0f27e346": {
-        "at": "2026-11-15T20:59:52.730175Z",
-        "bodyHash": "6a05dd5d1d80581d239ef00c72d3f3672f7a8f5f6fa1cf85a3ccdc4bb34f5781",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122005128157012472",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "2bf65865558152dc8344d66add5bf9e910b5fa46e23339239973ff05ff69a41c": {
         "at": "2026-11-17T23:30:11.466056Z",
         "bodyHash": "3e0305a5df7f67bd786217a011cdb535770f3d8d877f5c7a1a61e5306377bb28",
@@ -2820,26 +2545,6 @@
           "links": [
             "2026-11-25"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "2ff37b3d1538d60e5185e98059b0a13c05447e9991f2e2b6ee674978c8ed8e90": {
-        "at": "2026-11-16T01:41:16.894722Z",
-        "bodyHash": "d53564317bfd7e028c12890df77f4ff029bfe00eef83b19bc6d67b3d43419451",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122138022703706311",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -3739,52 +3444,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "3dd4434f914ff2cf2137ab1e378ec999c75e8c69cfc74ef840a53106108362db": {
-        "at": "2026-11-15T20:55:35.966670Z",
-        "bodyHash": "dd4b7b9f7578b0a04b5eacc542729159204f6862eb4586456b8659a293b9908e",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          },
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          },
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121981558324187525",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "3e08554ca2ce521acddd3b48220eea281a6c7bd3c3e3dbf57535fc17a79c23ae": {
         "at": "2026-11-30T09:18:51.822159Z",
         "bodyHash": "eae58dc09253287868a8a008a50079674d213956f61194fea484f6f05aa218e0",
@@ -4140,26 +3799,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "41e4366808020e1f59fd579ee7140286728195436e96a12792a87d6ce5f55f93": {
-        "at": "2026-11-17T00:33:25.117121Z",
-        "bodyHash": "e4b839a55733d9eef4c98dd1f63e0f9fea92c5d0d267f9dd04d3d5d151af3520",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122169478956150797",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "42341e092513fa2cbf462c06a0c5ee1811c5296ab66a60e049d4b88131ab80fa": {
         "at": "2026-11-21T21:28:37.515736Z",
         "bodyHash": "722195609330340d92896d6f6641dc609ee3ca194d5c7dd24e992facf056264b",
@@ -4303,92 +3942,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "461cc854c8e12a913b87ad9f19afe20025d2fb61ba2fbeb0c4489ea85844d62d": {
-        "at": "2026-11-17T00:32:21.677104Z",
-        "bodyHash": "792073817b9180223ec19183ff3eb1cc008526119345d0d3f1340ece4e535aa7",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122320066155032782",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "46308e8624db0a94ba55ce794caa4ea5de9eccb961773ad1c8c26b3ac08255d7": {
-        "at": "2026-11-17T00:27:08.517068Z",
-        "bodyHash": "46649e89cb9ed2f827c2d955d39b64225841876ad549e9817a5a4aa9bb383b43",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          },
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          },
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121992355578552400",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "46cea9a9b55ec648bf89dbda3f8e42aefa2328d45c4ef36ab93b29a27e850503": {
-        "at": "2026-11-16T07:39:23.536905Z",
-        "bodyHash": "76d99d634aed9c619092600727b8c8984e49d3e0f8151f4b73a32dc3ac6c5897",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122145277297729640",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "4758375251ce08cefdf2886c52f02e2944c55a9475564d4a6c7b0d82ec830a60": {
         "at": "2026-11-22T02:03:42.723443Z",
         "bodyHash": "4f38843869e939e3d5bfcb95019c50c038061fbd028d0384ce0a85c2890dc8e9",
@@ -4448,53 +4001,6 @@
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
-      },
-      "477ead8d9ff8183d9f2d4223112da312a9113fd8f2e977db5baa32d67ca303fe": {
-        "at": "2026-11-17T00:34:27.894471Z",
-        "bodyHash": "fae027773ed3c88bd175927e2d17752b11b6a9100ad939ad2fc344e06c0be97f",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "confirmed"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2121998094359482694",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": [
-            "2026-11-16"
-          ]
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": [
-          {
-            "boundary": "end",
-            "explicitTime": "17:00",
-            "qualifier": null,
-            "serviceDate": "2026-11-16",
-            "shift": "昼",
-            "status": "set"
-          }
-        ]
       },
       "48139f73326e1cd44ce007ff790004c7a42607434d75563743855943a5fd8569": {
         "at": "2026-11-17T23:42:53.244477Z",
@@ -4672,26 +4178,6 @@
         "events": [],
         "links": [],
         "postId": "2127332710763090392",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "4b07f5708e87aeed5a1ab6d9081b19b1ebe35717e2d818ab416ef8ef48b085bd": {
-        "at": "2026-11-17T00:12:19.802422Z",
-        "bodyHash": "cac4001989eb2daf31a6bb36f550f9ec480596ceed2ca6d1d614a039ef25b006",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122227251328786677",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -5572,46 +5058,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "5a241373ceae310dd43f6d2032fe2744416f50f5be4e28cdf2e5d12ba1df850a": {
-        "at": "2026-11-16T07:36:16.068807Z",
-        "bodyHash": "eca519764a5ee892d525659178f55d36b9d43ac21f850f7859af3f6d4153713c",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122153469364805662",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "5a394954d22820585d7c0c499f1e629916c677b93bd8f3e24169de9d288ba011": {
-        "at": "2026-11-17T00:23:02.513179Z",
-        "bodyHash": "9eedf30508dc4a7b509d68ef7299e19c8f7c86e222dadd54f66908edb839a69f",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122321779075305636",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "5a3c00c29f26efb764d074a56bbc1eac0fae0143dc79d5023458e72e8212121c": {
         "at": "2026-11-26T12:01:05.755227Z",
         "bodyHash": "be1295af205b9622fc8f539b5241288a2deb5c1ff33663154b53932f9e3f5a3b",
@@ -5987,26 +5433,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "6421a92e41da7a86c6bd85362e18df63153f8d4919c5d4db57609b87f12933bd": {
-        "at": "2026-11-16T10:49:13.381050Z",
-        "bodyHash": "27206199a33a6c336674dd6598988d2046341d9a6b02f2cb240648ceff27258d",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122263611167142341",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "642a429d33ba7df3637e0401fad7a01b62192ca0dddb10d2ebc2586ebb93f31a": {
         "at": "2026-11-26T12:09:48.094864Z",
         "bodyHash": "3fd16b427444f019298fd82c96f3b1830eabdcf200e5c3e73b9e39efb915b567",
@@ -6237,26 +5663,6 @@
         "events": [],
         "links": [],
         "postId": "2124177077578690829",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "675970197a6f025a1431d4ec649b079c4d7b9079f8149bed2aee5cd85e08f995": {
-        "at": "2026-11-17T00:13:19.532570Z",
-        "bodyHash": "75429d38ac1adeac0a14d471292b2da1d1ed6d7f028c652e77d3379d0aa39be7",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122180391197196701",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -6591,53 +5997,6 @@
             "qualifier": null,
             "serviceDate": "2026-11-21",
             "shift": "昼",
-            "status": "set"
-          }
-        ]
-      },
-      "6ca36937411dd0d43ada63fa623dc813f7bd10889e2f3c3cd8fc187c5de9845d": {
-        "at": "2026-11-17T00:24:01.489974Z",
-        "bodyHash": "2262feb6c3c444ad63e92ebbef6ba5174a4811237808563a3b5e9878f3aae71e",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "confirmed"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2122145919437283579",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": [
-            "2026-11-16"
-          ]
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": [
-          {
-            "boundary": "start",
-            "explicitTime": "17:00",
-            "qualifier": null,
-            "serviceDate": "2026-11-16",
-            "shift": "夜",
             "status": "set"
           }
         ]
@@ -7077,42 +6436,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "72a58324534f32687244d1e278398dd5d9c2403bb00db9297269354606aa7bf2": {
-        "at": "2026-11-15T20:51:28.082466Z",
-        "bodyHash": "feb11f90d367c55b51191baba32e938096b233601afb6638181961ffab0bc924",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2121981573646163994",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "7364fc51cab5b88c86d1b5973f9ce33cee6f67474700f2c8afe0a7128ca1c6b4": {
         "at": "2026-11-21T21:26:32.731129Z",
         "bodyHash": "b67937f8057d43dfb310627a8c194a618d4710f4e0a8ef85b337d52123e5616f",
@@ -7124,26 +6447,6 @@
         "events": [],
         "links": [],
         "postId": "2124161293422854570",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "73c6513c6adaf1850967ce98e1525c4cd545955f61fe85421e142597db08b01e": {
-        "at": "2026-11-16T10:47:56.134492Z",
-        "bodyHash": "3fafe5c13f052488fef3558d2202a20d3488b745f315ac14222d8c598a2ca149",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122267582967488748",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -7355,53 +6658,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "78a3ec950ae5d4b13da186f928287b00727e573b3dae4dc54b4b5409534c9eba": {
-        "at": "2026-11-15T20:58:45.927228Z",
-        "bodyHash": "d85449cc135f63a4d8e416a6fb04769f457db5d07c9a0e0aa00ae76115c486c3",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "confirmed"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121981561209844151",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": [
-            "2026-11-16"
-          ]
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": [
-          {
-            "boundary": "start",
-            "explicitTime": null,
-            "qualifier": "late",
-            "serviceDate": "2026-11-16",
-            "shift": "夜",
-            "status": "set"
-          }
-        ]
-      },
       "78b89b0778709eb470fcb8e4b9790ef2237bce6084c9963adf228e69acb41f9a": {
         "at": "2026-11-19T23:08:02.813579Z",
         "bodyHash": "1d5b34a91b43c9807a235af454cfb5f6426c1cdb88cc950c1f45390ab3d84e99",
@@ -7453,26 +6709,6 @@
         "events": [],
         "links": [],
         "postId": "2122711401232007459",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "7971dcfbfeea012adff9c6eb1719b68a9de621b25320e10b13329a2df1cebb12": {
-        "at": "2026-11-15T20:50:05.105863Z",
-        "bodyHash": "2c0dc6781c70efd8e7e2990f51c884ef32b6f474e39ecf19899ca5246a497cbb",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122034126924734797",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -7595,26 +6831,6 @@
           "links": [
             "2026-11-30"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "7cfc0e99536a408240349cbcd90f45a00e65dec19141d73bb5e5f647a9eddbf6": {
-        "at": "2026-11-15T20:54:32.651236Z",
-        "bodyHash": "6c9591379c7dbffcf457a8fc92b7be1c56b260e9b6965421575759bbd3db7678",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2121983215095423265",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -8510,62 +7726,6 @@
           }
         ]
       },
-      "879ff85a1706941b0acb18ae1a845fa0ee62055bfcbb77baaeed08e3eed7798d": {
-        "at": "2026-11-17T00:28:14.180757Z",
-        "bodyHash": "a51c7acc1f217af9a4dab7964911634e30d3d576733b0f4dd29657416f7d26bb",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122321662104449314",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "8909427b0aceb9c563e175e728e1f5c6fe1c703bec8d7701aa1188beaaed929b": {
-        "at": "2026-11-16T07:40:24.811805Z",
-        "bodyHash": "f5eaee6cdbc72cb18a3590a074a89c34cd12d6ef385fbfd674c6044af5c011d3",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "1号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s1"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2122168247441383736",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "8a77407c60fde2aee80df47c1f50919a29568cac220e60cd9b3718c957d4f2d2": {
         "at": "2026-11-20T08:02:03.475725Z",
         "bodyHash": "34a5ba6d519b7a9c8ae7df28080d05c497f031641fd5c77860fcb453a25cf071",
@@ -8673,26 +7833,6 @@
           }
         ]
       },
-      "8c72ecb0bc56edfa598a1c16d925d2627cf961d28011f4f7d1b379cd8cedb333": {
-        "at": "2026-11-16T01:44:39.838103Z",
-        "bodyHash": "4b06094fbcf9770710917b9f862841c12eb396e3eba3456d8cff69084564d949",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122137140599648261",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "8c8c6584fa9b343f105bfed09a03a90564a9d206aa23efb15b763e24b851cb74": {
         "at": "2026-11-29T22:58:40.894511Z",
         "bodyHash": "adbe60d036ffc6b9eea584abbaf039e7626b5eb052b5029d1403d6ecb5126e52",
@@ -8742,26 +7882,6 @@
           "links": [
             "2026-11-25"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "8d0a181b62b1952afc7b4b7640e257582d58f8d13cce412542936d2ada4d3d69": {
-        "at": "2026-11-16T07:38:23.662390Z",
-        "bodyHash": "d7103e75ea0d768c358ecdc544fea66671608b3a48155c54163449a62bee24e7",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122172857258312097",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -9331,26 +8451,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "937eeb37e1f191b2c86a2b0c16d4626f94fd4dbca822d8e2a36bc279062c253c": {
-        "at": "2026-11-16T01:43:37.317569Z",
-        "bodyHash": "ff51fe04ae885d2f34f65907f8dfcb98bdc5969f40a12741302f67bb6115010c",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122133581040635922",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "93dd494940854a036fb6ce1d7401a7e8f606fe5c247301d6e89fafcbacf6d616": {
         "at": "2026-11-22T07:47:34.635823Z",
         "bodyHash": "8cad4619d704375b6110c6dd5c3cf86867befdd7c07b6521d29178a2d759fedd",
@@ -9677,73 +8777,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "98685d86e55551bc95e93f59c1163a73ae5f1e984c8a82c50f22be06ffcbe7cf": {
-        "at": "2026-11-15T20:52:27.227164Z",
-        "bodyHash": "15700f98a76152f637b97347c663734bc328422c25285a79846737b4b7e5ce52",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "confirmed"
-        },
-        "events": [
-          {
-            "excerpt": "3️⃣号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2121981559372751140",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": [
-            "2026-11-16"
-          ]
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": [
-          {
-            "boundary": "end",
-            "explicitTime": "18:00",
-            "qualifier": null,
-            "serviceDate": "2026-11-16",
-            "shift": "昼",
-            "status": "set"
-          }
-        ]
-      },
-      "99170a0ef855d026ad50b4b8ae47a715b2db9cffcec2f259f15aa62b7b30f36c": {
-        "at": "2026-11-16T07:41:29.055840Z",
-        "bodyHash": "5166d612a748420e785a7251acbe3d4d05ea9d03204318f17f80ef55fd4346c0",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122148222420529652",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "993b3a7a97eb40a300fb538700f6a67889adf28f0ec439c82d6f00645a6f25ec": {
         "at": "2026-11-26T12:11:54.901068Z",
         "bodyHash": "a50e769d8c43c1b2c66f6c72b934643ab4c6a1a8e071c64909a6f0ef2246ea57",
@@ -9784,26 +8817,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "9a87a1d24c4edf5476750fb407a02d965579fb38bd2256158ebd694234449977": {
-        "at": "2026-11-16T07:33:11.022122Z",
-        "bodyHash": "0d7ee209cb7f89b9f4332d4f060fa6ef8d7e708595880d7d10e6d95dbc5fdc83",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122218237765337433",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "9b139648da3087517acdaa4ee40d99ed7e462d1ebb2a02bd3d4d0749d38523e0": {
         "at": "2026-11-25T12:18:14.464448Z",
         "bodyHash": "ca42d465f8b15acd137d383e9d4ee4523b9a214a2c3425c8ab3016080d947ce8",
@@ -9821,26 +8834,6 @@
           "links": [
             "2026-11-26"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "9b5b59038b08e5a658ce198eeb89992ece102206d6b03a63e96ae1c325bddfa2": {
-        "at": "2026-11-16T07:34:11.875132Z",
-        "bodyHash": "6181bc5bbbc62d60e6f4ba3f9534820834a347e8e96053cf6b1733cf617e2298",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122169028781494650",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -10544,37 +9537,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "a6ae67a995bced82e5d566e11b837a622e8c813bc8f2b87c68936928309b98a0": {
-        "at": "2026-11-15T20:57:40.710280Z",
-        "bodyHash": "009310a850c3ff4dad8474664634dd0199f792486a9d162e71cef2300d6a2a2a",
-        "channels": {
-          "events": "pending",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          },
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121983291503026313",
-        "reason": "links",
-        "serviceDates": {
-          "events": [],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "a76a1e339e07150a32f6984fb3f436a859396d62e409519597a7c63241bec4b7": {
         "at": "2026-11-23T08:46:51.178482Z",
         "bodyHash": "7b6378280cdfabe4296528ba88c36c8e10ffe04da6f730d511aab8f8953dfaa5",
@@ -10754,46 +9716,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "ad9b6a37fda85b79ae2ce0601581b6bb04cb5088dacf11ef1e8095bcbfcc581d": {
-        "at": "2026-11-17T00:26:06.715938Z",
-        "bodyHash": "2c47081aac9f970058e68b99f799d6853093d9138e6e1e8f598e506a48700d39",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122148970269233385",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "ae432bd519161223f1b929d23a96080077cfe9c1b42bfb50933f240d2f31c55f": {
-        "at": "2026-11-16T01:41:32.566609Z",
-        "bodyHash": "fb01a8eb1a75b3ea84da77257e51e1bb3d67dc89ddbfec4b3a519ea8e241252e",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122135823374336136",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "ae467261adde8d85bdd1192dd957cdb2d124cd19faf048dfeab3212cc821312d": {
         "at": "2026-11-29T22:56:27.107901Z",
         "bodyHash": "cc57aabce2bbc727e0a723583fd421fd29cd97f6a7729173afacc22de19ebd8c",
@@ -10951,33 +9873,6 @@
           ],
           "links": [
             "2026-11-22"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "b1e0185bb7692a500616b022fa934232e749512c6dcf7a1b342cf364bf9f7c95": {
-        "at": "2026-11-15T20:50:20.746317Z",
-        "bodyHash": "2380f1f3c348a353e4dc93ee21b4c0bc3dfd549eef207cbe3ac66df35c5fccf6",
-        "channels": {
-          "events": "none",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          }
-        ],
-        "postId": "2121983934930260412",
-        "reason": "links",
-        "serviceDates": {
-          "events": [],
-          "links": [
-            "2026-11-16"
           ],
           "workTiming": []
         },
@@ -11834,26 +10729,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "c14b03296866594edd9169a740bf3150df4bb12ca7bac287adf365e51c2a0ece": {
-        "at": "2026-11-16T07:31:53.878919Z",
-        "bodyHash": "5ae6910cf0d7f9e69778ef6c4ab49aeb1353fc25d9929af2f2904d2baa9337c9",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122217540088979821",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "c20cc6df5e7ab1bd44602c77bcb5736c7ebacf6df65266f661ac256ef9cffd40": {
         "at": "2026-11-29T22:31:34.191621Z",
         "bodyHash": "7f8fc83600484ca7b86d3287b83e08728bdcfcbaa77c84f45d661da6e0ae4b60",
@@ -12236,26 +11111,6 @@
             "status": "set"
           }
         ]
-      },
-      "cb31fad32f972c98a828f8158f62a1d8462fed82a6ead71267a3076a2c67c8ac": {
-        "at": "2026-11-17T00:31:22.776321Z",
-        "bodyHash": "2db7bafefd8f1ae91096822782480c17663b37d70c0f93a135521e7e1b364f71",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122320842562703523",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
       },
       "cb564870a170f1d78ee12a576bbdd35d1ba3f56211ebbf938ba41f1958bbe37d": {
         "at": "2026-11-24T02:50:50.352105Z",
@@ -12676,26 +11531,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "d302ccd5aa35ed472f1c24826c253602907a9450f0cdc37e5abff59da5b8650c": {
-        "at": "2026-11-17T00:25:06.989159Z",
-        "bodyHash": "6a7cdaa6169e1dadbf014bc730b3c1f77918336d557544fc12047a2e5a67990e",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122127814954725556",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "d3730ca6370e0b77ad31e09b2e89c988e0e807f0b9cc9ef2707e92ba0f105222": {
         "at": "2026-11-17T23:41:33.065075Z",
         "bodyHash": "72ee53a4c55410dc7abbf55c3b237c0dde55e1ed1fae55e0d810effad17361d4",
@@ -12804,26 +11639,6 @@
           "links": [
             "2026-11-27"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "d5556eb5119e448bf8cd93b14bc5cf82661f32c47246593528b439ef5bf42fcd": {
-        "at": "2026-11-17T00:15:24.067581Z",
-        "bodyHash": "c976d5ad4eb0f7732f682ac4493a3894f33ac81e3cc535ffcd52d5de7208cfb0",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122167721932869699",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -13258,26 +12073,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "dc4c1fdf51b9e14baff6384a07ccc9aa080ae10ede3531a3d7875bc0de74f63c": {
-        "at": "2026-11-16T07:32:09.694212Z",
-        "bodyHash": "5341ae0cb616ef59ac29bf0087d7906cc7b2d20a173e525f3dbed44d0b9b419e",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122206090700136875",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "dca11234cb1f9c791c720c6209745ffa05f6b24fceba4e704c08b4984f57f114": {
         "at": "2026-11-26T12:02:28.524336Z",
         "bodyHash": "cc0b0c269836525621d8f12520a34e75f219450cd6ba4cb7ae0ac9a2305b7710",
@@ -13442,33 +12237,6 @@
         "serviceDates": {
           "events": [],
           "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "dd895969db7403bf02a7ede94ac9e781e8271aa5c74f30808e0d19aa782590e3": {
-        "at": "2026-11-17T00:11:14.707333Z",
-        "bodyHash": "1a972cca327aaeb34cb6b28821ae3c5866543cfebc6d1f5d0b8af1eeb3213930",
-        "channels": {
-          "events": "none",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2122238817742791064",
-        "reason": "links",
-        "serviceDates": {
-          "events": [],
-          "links": [
-            "2026-11-16"
-          ],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -13901,26 +12669,6 @@
           }
         ]
       },
-      "e4b06231ea7c3a750b53fb9d5be957b468528be07ffc5d4fbe1909b7ef39a60a": {
-        "at": "2026-11-16T07:35:16.647436Z",
-        "bodyHash": "fc04a688a0b514dfa329b1f9dcc126c1b9f40de087b50eb6b1e292aaab297b56",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122178837450813704",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "e4b4807aec65125c4ec553bba934b5777a7a8d81193aa8a0a65bf5ea86dc92dd": {
         "at": "2026-11-20T22:42:35.818967Z",
         "bodyHash": "1dc7a1c62c0e5ee25a42738ba4bbc63e6b0220a76853ad9761a84efd7f4cc548",
@@ -14008,26 +12756,6 @@
         "events": [],
         "links": [],
         "postId": "2123449683406405912",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "e6629c221c3573031dbec530e850bcffbe998f5ec1295b652f0d109cdcc2c159": {
-        "at": "2026-11-17T00:14:21.100057Z",
-        "bodyHash": "18d0eb16c32e1e5590eb2f1a79beaba872b7a2ce507cb43ebabcdd67bb298869",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122168427666350286",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -14404,33 +13132,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "ed7489032ced2e8ce6c70c3433ae6968063185bd4736188b928bd2066b1a16e9": {
-        "at": "2026-11-17T00:17:29.917032Z",
-        "bodyHash": "162d6816697571cddd822fcbd39c4ceed5e596c2b1aaae8ef8ac38185820bf65",
-        "channels": {
-          "events": "none",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [
-          {
-            "scope": "unspecified",
-            "status": "work"
-          }
-        ],
-        "postId": "2121990900922605782",
-        "reason": "links",
-        "serviceDates": {
-          "events": [],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "ee2bdb6bb42268dade33a74db7f89f7396429a87329176f492aea4bbf7c6322c": {
         "at": "2026-11-28T00:21:52.794407Z",
         "bodyHash": "9f1d2ef0d096b27375dc86a112ae16348b09aaf0e11e2b480092b8eaa2e2c124",
@@ -14644,48 +13345,6 @@
         "serviceDates": {
           "events": [],
           "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "f2ea0a4ab7fe76f1863583d3ef0cd1df1d0f57df53253963205f83fb56fb625c": {
-        "at": "2026-11-17T00:30:21.076209Z",
-        "bodyHash": "725cb7750ae8532114fc0e00296f48f6c883ffda7b5e547a9387d50125c39a81",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          },
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "unspecified",
-            "status": "work"
-          }
-        ],
-        "postId": "2121982450335408355",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -14921,52 +13580,6 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
-      "f8ade77bda7161f3fef9bd13985553096dab97702af990e988421de30e30457a": {
-        "at": "2026-11-17T00:22:43.134632Z",
-        "bodyHash": "33355afd6c144470e994e8279bb53f75b1edf76a5178554bfedef2b92c2c1558",
-        "channels": {
-          "events": "confirmed",
-          "links": "confirmed",
-          "workTiming": "none"
-        },
-        "events": [
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "昼",
-            "storeId": "s3"
-          },
-          {
-            "excerpt": "3号店",
-            "kind": "placement",
-            "shift": "夜",
-            "storeId": "s3"
-          }
-        ],
-        "links": [
-          {
-            "scope": "昼",
-            "status": "work"
-          },
-          {
-            "scope": "夜",
-            "status": "work"
-          }
-        ],
-        "postId": "2121981562644234465",
-        "reason": "events",
-        "serviceDates": {
-          "events": [
-            "2026-11-16"
-          ],
-          "links": [
-            "2026-11-16"
-          ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
       "f94fa29671afe7aedc844fc6d61892b24c787426d50d0fcda38a1deb89419083": {
         "at": "2026-11-18T11:23:02.165497Z",
         "bodyHash": "97928ecdc3cb529c3191d51f54f56ff5048c1d070686d0cd0318200421193439",
@@ -15024,26 +13637,6 @@
           "links": [
             "2026-11-27"
           ],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "fa3fe6950de03acc3f128dacde0eb6d1cc8d4cb5ea0aeb0b0553d08d31896da0": {
-        "at": "2026-11-15T20:53:30.779709Z",
-        "bodyHash": "a87141d485c798e4dd33bcadabda3ac3d864e43b357e8dd21688b27f8a6f0c96",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2121994006548959627",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -15183,26 +13776,6 @@
         "events": [],
         "links": [],
         "postId": "2125419060095840438",
-        "reason": "no_event",
-        "serviceDates": {
-          "events": [],
-          "links": [],
-          "workTiming": []
-        },
-        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
-        "workTiming": []
-      },
-      "fdc2844efda4c3ccbd61a07bc060c2079d1c62be637e86a669ec8f8be6c7c840": {
-        "at": "2026-11-15T20:56:41.226957Z",
-        "bodyHash": "9e7273c42e233795783e315ee9033f6c9f5fd11aaa3eee6a64e0b29c5956d9ec",
-        "channels": {
-          "events": "none",
-          "links": "none",
-          "workTiming": "none"
-        },
-        "events": [],
-        "links": [],
-        "postId": "2122006269297094777",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
