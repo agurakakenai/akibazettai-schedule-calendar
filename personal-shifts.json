@@ -549,6 +549,42 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "0689c5aa3e88642b4f339aa677c6de89aec39d11dcf546bd945c4b46b7475d5c": {
+        "at": "2026-12-04T23:04:12.249176Z",
+        "bodyHash": "27960186d9801a19d09a0543911ed1f8b9bdfeee396f13247d3b55d78cb113ff",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "none"
+        },
+        "events": [
+          {
+            "excerpt": "3号店",
+            "kind": "placement",
+            "shift": "昼",
+            "storeId": "s3"
+          }
+        ],
+        "links": [
+          {
+            "scope": "昼",
+            "status": "work"
+          }
+        ],
+        "postId": "2128866932044800488",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "06aa96a0b94cc41382f9e7eeadef53484a6fd2f27b3b6fd39da6e5b21d425321": {
         "at": "2026-11-25T23:58:58.696041Z",
         "bodyHash": "8912ca4afe4e47692d68af9c23be5de28e96edef28dee731af66913f707ca627",
@@ -4046,6 +4082,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "4bb842727c185cc93a2ce34d437f088237f30d0c761114a6341b7a58b94dcdb0": {
+        "at": "2026-12-04T23:03:08.794714Z",
+        "bodyHash": "7f17898ba020c7f5b958d55a092c20eeba563704eb7131059067b8ca29291579",
+        "channels": {
+          "events": "pending",
+          "links": "pending",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128870347881795613",
+        "reason": "azure_pending",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "4bf3598029ac43e1f9631f177226612ad0c2f63470287a8fd676267ca77fddbd": {
         "at": "2026-11-26T12:06:38.736160Z",
         "bodyHash": "7625a1262c83ad88948e60ae6d047ec892d33cac155c541feb15850c262ff857",
@@ -4377,6 +4433,53 @@
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
+      },
+      "533cf270a7eb6e963ee2f7c265494af380074b84b89492bc4252ae60512630a2": {
+        "at": "2026-12-04T23:00:01.038974Z",
+        "bodyHash": "d5cc9274b1c89c5d49731baecccc8abc344b06ec577055cc346314cddd98da86",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "confirmed"
+        },
+        "events": [
+          {
+            "excerpt": "3号店",
+            "kind": "placement",
+            "shift": "昼",
+            "storeId": "s3"
+          }
+        ],
+        "links": [
+          {
+            "scope": "昼",
+            "status": "work"
+          }
+        ],
+        "postId": "2128902229268795650",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": [
+            "2026-12-05"
+          ]
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": [
+          {
+            "boundary": "end",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "昼",
+            "status": "set"
+          }
+        ]
       },
       "53cd330022775b0867ced3e3b7e16b4351bbbe61fe9d3c453c9f653b04440ce0": {
         "at": "2026-11-22T21:53:52.650021Z",
@@ -5021,6 +5124,26 @@
         "events": [],
         "links": [],
         "postId": "2124527420816699613",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "5e57933b323b9347c915a81446d90a5a2cefd1b8a7b1a46804c38525eb08b1f3": {
+        "at": "2026-12-04T22:59:45.516603Z",
+        "bodyHash": "403bf209098647877295add72824f53ac203268116e418a8982360dbae9d68fb",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128975647905374417",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -8539,6 +8662,16 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "972d678ee2a22e7a288ea097e8273fc56b7a1ce65bb3d76b11c96a608acf7ba5": {
+        "at": "2026-12-04T23:09:26.597127Z",
+        "bodyHash": "9112424c8fed28ea927244117b50838426109598257669547ac1fbdb78b89c60",
+        "events": [],
+        "links": [],
+        "postId": "2128867384543047827",
+        "reason": "azure_ungrounded",
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "973671f37e7d1b470c680b65df33069a053cd7682323ad8835f56d4bac7beef4": {
         "at": "2026-11-22T07:41:19.231240Z",
         "bodyHash": "e0a66ecd85b979565b1fce55e309bcc784b458dc2549829d0cf39fd7bb19573f",
@@ -9006,6 +9139,53 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "a1fdb3d2c45717f90e4f04743de38dabca79bf70c56a92fb3590807e31b7ba6d": {
+        "at": "2026-12-04T23:08:21.726383Z",
+        "bodyHash": "5a5fe2f249433dbf2566aa141ddf32650e93864127ab99574c9b7ec4bbb8d846",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "confirmed"
+        },
+        "events": [
+          {
+            "excerpt": "4号店",
+            "kind": "placement",
+            "shift": "夜",
+            "storeId": "s4"
+          }
+        ],
+        "links": [
+          {
+            "scope": "夜",
+            "status": "work"
+          }
+        ],
+        "postId": "2128867576776425724",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": [
+            "2026-12-05"
+          ]
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": [
+          {
+            "boundary": "start",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "夜",
+            "status": "set"
+          }
+        ]
+      },
       "a285acfacb8a88ece421205e217c09e24514bc4405005aeb95cd85509870e923": {
         "at": "2026-11-21T21:37:56.723849Z",
         "bodyHash": "14f34f6913d5c6f9d9be615833b379f9640b5d5027fe1962eacd82c2308d74f6",
@@ -9052,6 +9232,42 @@
             "status": "set"
           }
         ]
+      },
+      "a2f5b4edc14032dc51be68d1ceb2ab4b9bedf59ea11efc4f5140868514024e0e": {
+        "at": "2026-12-04T23:10:28.480990Z",
+        "bodyHash": "08813eb6e95176f073c7e554b75ced238a8a94587840d729984a0390ffa22a3f",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "none"
+        },
+        "events": [
+          {
+            "excerpt": "4号店",
+            "kind": "placement",
+            "shift": "夜",
+            "storeId": "s4"
+          }
+        ],
+        "links": [
+          {
+            "scope": "夜",
+            "status": "work"
+          }
+        ],
+        "postId": "2128867170637791652",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
       },
       "a30b2b5e14004c6af5d65d23a67b6e47025cd5ad9542c5feb3a1baa36f7ac518": {
         "at": "2026-11-28T22:23:59.956157Z",
@@ -9242,6 +9458,26 @@
         "events": [],
         "links": [],
         "postId": "2127725733246308662",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "a7126f533fd299a0554479f1a08ad286a63e8a50d736a9a66eab241e0309f39e": {
+        "at": "2026-12-04T23:01:04.634454Z",
+        "bodyHash": "2d1d23d1e37cdeb50a668c0bcd17c280144155005a0a7d27eaaf4e0f8783897d",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128881261943132561",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -9490,6 +9726,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "ae71522d309051988e45a6458bf7167747051264d25fe6aa2376ebfa8d10c9c6": {
+        "at": "2026-12-04T23:12:31.544622Z",
+        "bodyHash": "bec0bc2dcf3c4214d6e361beda0c05c9ba3d7c89e49d8776ef3a9e4a31148082",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128873455697457608",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "aec411c064879fa2d2ae7272dd79758b2f9ca57d8d23339f6e12d3870651f01e": {
         "at": "2026-11-22T21:39:53.406244Z",
         "bodyHash": "e12716074f8cff78ccab356843bfb299a34d4b3eb2b8a9206a8bbd9babc8fcb6",
@@ -9549,6 +9805,53 @@
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
+      },
+      "b06700c7e6d06bbfe11e1931f2ca32315e95517fdf1bca99e806fb49674a3a44": {
+        "at": "2026-12-04T23:15:41.105023Z",
+        "bodyHash": "0a206f2c8a422795ac71324fbfa4ec62006be646418315b4b95583b09f65bb88",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "confirmed"
+        },
+        "events": [
+          {
+            "excerpt": "1️⃣号店",
+            "kind": "placement",
+            "shift": "夜",
+            "storeId": "s1"
+          }
+        ],
+        "links": [
+          {
+            "scope": "夜",
+            "status": "work"
+          }
+        ],
+        "postId": "2128870137134813255",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": [
+            "2026-12-05"
+          ]
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": [
+          {
+            "boundary": "start",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "夜",
+            "status": "set"
+          }
+        ]
       },
       "b076c591206ef0124dd0e6917ad04e0acdb365d4dd0b6b764b1ac07919b9eac9": {
         "at": "2026-11-24T02:47:44.371086Z",
@@ -10600,6 +10903,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "c187e1ada9e55314faca9280049aae538a798221c5b56101944eed187244853a": {
+        "at": "2026-12-04T23:13:34.345796Z",
+        "bodyHash": "7dcafc8b356a69c3581b2802cd8028909616129b8607f0a021be83dfc50b07b3",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128866931012993166",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "c20cc6df5e7ab1bd44602c77bcb5736c7ebacf6df65266f661ac256ef9cffd40": {
         "at": "2026-11-29T22:31:34.191621Z",
         "bodyHash": "7f8fc83600484ca7b86d3287b83e08728bdcfcbaa77c84f45d661da6e0ae4b60",
@@ -10874,6 +11197,26 @@
           "links": [
             "2026-11-21"
           ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "c88325dc03536a1c56be7c693de551597902a068f0085a714120968c64822b00": {
+        "at": "2026-12-04T23:11:30.141249Z",
+        "bodyHash": "1e7b463cb97bcae4b8a70c197f3d65aa01c34c17e856f2c7d1d6b71e9947d992",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128880527910535195",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -11374,6 +11717,26 @@
         "events": [],
         "links": [],
         "postId": "2127603200631144693",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "d40ea36e53e2d281043e4f00499ef111160a5b67706e15bb493dd9b499a8dba3": {
+        "at": "2026-12-04T23:05:15.454377Z",
+        "bodyHash": "d3a41d7afa6655699e1a2fc62151f880a6e2338bce4a8d62860632b63fc613f3",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128906301845696573",
         "reason": "no_event",
         "serviceDates": {
           "events": [],
@@ -12586,6 +12949,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "ec130450d1137598f0795aaee1f895e8be2317158d1e23a635907feefc8da3bd": {
+        "at": "2026-12-04T23:16:43.423961Z",
+        "bodyHash": "0998bef087e2f1e410f078af8d7613a976c18f5d24618374020953ba132f517e",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128872585383563542",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "ec586f4c608ca4c0afe16f9a65029d47de273b6f687f7a204924211cf37ebb05": {
         "at": "2026-11-28T03:53:11.803037Z",
         "bodyHash": "116ecb528ba29f07ca8dc726efdb4c2e3cb9df2c4a95cb83101022608585ea6c",
@@ -12794,6 +13177,26 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "f134419c6f955ef6bd9d93d8097013e838ca147530cff960660a2abc462256f3": {
+        "at": "2026-12-04T23:06:17.309774Z",
+        "bodyHash": "3ffb3f0d57e5ffb5cca7b78406bca3e2edd83eafae3c8961c6f086a762b44fe1",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128889342051684432",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "f15d9094f5139de6d2e5279ca3473c7656dec6e7cf72475cbba254a5499677cb": {
         "at": "2026-12-04T11:09:05.035617Z",
         "bodyHash": "e6c324eabd9d475977f8e49b34065963cd1168ed1e3970103e36bb1d98682b49",
@@ -12814,6 +13217,42 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "f1df53916a1b5ea35daad11ce20dba5c8a8770f21de5ca73cf9798866fe84586": {
+        "at": "2026-12-04T23:07:19.598550Z",
+        "bodyHash": "53e7f1f8636ef1366b90a9fb497c02a16f8b3bb0cc79f4e3f2e21c400571eaf6",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "none"
+        },
+        "events": [
+          {
+            "excerpt": "4号店",
+            "kind": "placement",
+            "shift": "夜",
+            "storeId": "s4"
+          }
+        ],
+        "links": [
+          {
+            "scope": "夜",
+            "status": "work"
+          }
+        ],
+        "postId": "2128871069843087802",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "f2541746d5a88afba73ebc30930600b8a6c1f6dc768f4891e12d2aaf7b6a194c": {
         "at": "2026-12-04T11:22:15.378287Z",
         "bodyHash": "3bc9c46ff9cffae06c0dcc3fe3c6f76f290855f417f4a03437159b0aed9e3332",
@@ -12828,6 +13267,42 @@
         "reason": "no_event",
         "serviceDates": {
           "events": [],
+          "links": [
+            "2026-12-05"
+          ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "f29f490fb2e19f8ed8cae0b0c0a9c633c7f9282092e39637da2fe407cc8f5969": {
+        "at": "2026-12-04T23:14:37.525635Z",
+        "bodyHash": "d7f70c99d8377fd1712aaeb5ac924f6be92f07944b18a4b7a68e1d4e5c335f43",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "none"
+        },
+        "events": [
+          {
+            "excerpt": "1号店",
+            "kind": "placement",
+            "shift": "夜",
+            "storeId": "s1"
+          }
+        ],
+        "links": [
+          {
+            "scope": "夜",
+            "status": "work"
+          }
+        ],
+        "postId": "2128875029660324123",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-05"
+          ],
           "links": [
             "2026-12-05"
           ],
@@ -13143,6 +13618,26 @@
           "links": [
             "2026-11-27"
           ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
+      "fbb2fe12116fae437dea5c1e7e139d397c108f3edb2766005a881145ace4736b": {
+        "at": "2026-12-04T23:02:06.341350Z",
+        "bodyHash": "47df1db31072010b2c27f90ae6fc6da16520b8a58739418f9c011514d541d26c",
+        "channels": {
+          "events": "none",
+          "links": "none",
+          "workTiming": "none"
+        },
+        "events": [],
+        "links": [],
+        "postId": "2128873458365092156",
+        "reason": "no_event",
+        "serviceDates": {
+          "events": [],
+          "links": [],
           "workTiming": []
         },
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
@@ -13905,9 +14400,13 @@
     "2026-12-04": {
       "posts": 56,
       "searches": 14
+    },
+    "2026-12-05": {
+      "posts": 18,
+      "searches": 3
     }
   },
-  "checkedAt": "2026-12-04T11:27:18.096951Z",
+  "checkedAt": "2026-12-04T22:59:01.230158Z",
   "collectionSlots": [
     "personal:2026-09-23T10:00+09:00",
     "personal:2026-09-23T12:00+09:00",
@@ -14171,7 +14670,8 @@
     "personal:2026-12-03T07:00+09:00",
     "personal:2026-12-04T10:00+09:00",
     "personal:2026-12-04T12:00+09:00",
-    "personal:2026-12-04T07:00+09:00"
+    "personal:2026-12-04T07:00+09:00",
+    "personal:2026-12-05T01:00+09:00"
   ],
   "complete": false,
   "coverage": {
@@ -42288,7 +42788,7 @@
         ],
         "postIds": [],
         "reason": "azure_pending",
-        "searchedAt": "2026-12-03T17:51:41.086727Z",
+        "searchedAt": "2026-12-04T22:59:11.938912Z",
         "shifts": [
           "昼",
           "夜"
@@ -42878,7 +43378,7 @@
         ],
         "postIds": [],
         "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-03T17:59:56.851087Z",
+        "searchedAt": "2026-12-04T22:59:37.823365Z",
         "shifts": [
           "昼"
         ]
@@ -42900,7 +43400,7 @@
           "2127612082300637608"
         ],
         "reason": "azure_pending",
-        "searchedAt": "2026-12-03T17:44:55.813925Z",
+        "searchedAt": "2026-12-04T22:59:24.266919Z",
         "shifts": [
           "昼",
           "夜"
@@ -43091,7 +43591,7 @@
         ],
         "postIds": [],
         "reason": "azure_invalid_output",
-        "searchedAt": "2026-12-03T17:51:55.015008Z",
+        "searchedAt": "2026-12-04T22:59:11.938960Z",
         "shifts": [
           "夜"
         ]
@@ -43171,7 +43671,7 @@
         ],
         "postIds": [],
         "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-03T17:51:41.086766Z",
+        "searchedAt": "2026-12-04T22:59:11.938929Z",
         "shifts": [
           "昼"
         ]
@@ -43202,7 +43702,7 @@
         ],
         "postIds": [],
         "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-03T17:51:41.086720Z",
+        "searchedAt": "2026-12-04T22:59:24.266969Z",
         "shifts": [
           "昼"
         ]
@@ -43323,16 +43823,7 @@
     "2026-12-03": {
       "あむ": {
         "handle": "amu_zettai",
-        "linkScopes": [
-          {
-            "id": "2128142155096973607",
-            "scope": "夜"
-          },
-          {
-            "id": "2128142155096973607",
-            "scope": "昼"
-          }
-        ],
+        "linkScopes": [],
         "name": "あむ",
         "origins": [
           "official_names",
@@ -43341,8 +43832,8 @@
         "postIds": [
           "2128142155096973607"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T11:07:12.346574Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "昼",
           "夜"
@@ -43367,12 +43858,7 @@
       },
       "うる": {
         "handle": "uru_zettai",
-        "linkScopes": [
-          {
-            "id": "2128156917919093125",
-            "scope": "夜"
-          }
-        ],
+        "linkScopes": [],
         "name": "うる",
         "origins": [
           "official_names",
@@ -43381,8 +43867,8 @@
         "postIds": [
           "2128156917919093125"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T11:06:59.445082Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "夜"
         ]
@@ -43483,12 +43969,7 @@
       },
       "のの": {
         "handle": "nono_zettai",
-        "linkScopes": [
-          {
-            "id": "2128438109759295998",
-            "scope": "昼"
-          }
-        ],
+        "linkScopes": [],
         "name": "のの",
         "origins": [
           "official_names",
@@ -43497,8 +43978,8 @@
         "postIds": [
           "2128438109759295998"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T11:06:59.445049Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "昼"
         ]
@@ -43611,16 +44092,7 @@
       },
       "りま": {
         "handle": "rima1_zettai",
-        "linkScopes": [
-          {
-            "id": "2128491153968541999",
-            "scope": "夜"
-          },
-          {
-            "id": "2128491153968541999",
-            "scope": "昼"
-          }
-        ],
+        "linkScopes": [],
         "name": "りま",
         "origins": [
           "official_names",
@@ -43629,8 +44101,8 @@
         "postIds": [
           "2128491153968541999"
         ],
-        "reason": "metadata_only",
-        "searchedAt": "2026-12-04T11:06:59.445071Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "昼",
           "夜"
@@ -43638,34 +44110,331 @@
       }
     },
     "2026-12-04": {
+      "あむ": {
+        "handle": "amu_zettai",
+        "linkScopes": [],
+        "name": "あむ",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
       "うな": {
         "handle": "una_zettai",
+        "linkScopes": [],
+        "name": "うな",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [
+          "2128504546125336840"
+        ],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "うる": {
+        "handle": "uru_zettai",
+        "linkScopes": [],
+        "name": "うる",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "昼",
+          "夜"
+        ]
+      },
+      "こい": {
+        "handle": "koi_zettai",
+        "linkScopes": [],
+        "name": "こい",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [
+          "2128514058999747041"
+        ],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "こん": {
+        "handle": "kon1_zettai",
+        "linkScopes": [],
+        "name": "こん",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [
+          "2128509677457797251"
+        ],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "しぃ": {
+        "handle": null,
+        "linkScopes": [],
+        "name": "しぃ",
+        "origins": [
+          "official_names"
+        ],
+        "postIds": [],
+        "reason": "account_unknown",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "ちょこ": {
+        "handle": "choko_zettai",
+        "linkScopes": [],
+        "name": "ちょこ",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [
+          "2128504545924050971",
+          "2128690922028519744"
+        ],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "昼",
+          "夜"
+        ]
+      },
+      "とま": {
+        "handle": null,
+        "linkScopes": [],
+        "name": "とま",
+        "origins": [
+          "official_names"
+        ],
+        "postIds": [],
+        "reason": "account_unknown",
+        "searchedAt": null,
+        "shifts": [
+          "昼"
+        ]
+      },
+      "ねむり": {
+        "handle": "nemuri_zettai",
+        "linkScopes": [],
+        "name": "ねむり",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "metadata_only",
+        "searchedAt": "2026-12-04T22:59:11.938928Z",
+        "shifts": [
+          "昼"
+        ]
+      },
+      "のあ": {
+        "handle": "noa1_zettai",
+        "linkScopes": [],
+        "name": "のあ",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "昼"
+        ]
+      },
+      "はぴる": {
+        "handle": "hapiru_zettai",
+        "linkScopes": [],
+        "name": "はぴる",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "ぷに": {
+        "handle": null,
+        "linkScopes": [],
+        "name": "ぷに",
+        "origins": [
+          "official_names"
+        ],
+        "postIds": [],
+        "reason": "account_unknown",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "ぽて": {
+        "handle": null,
+        "linkScopes": [],
+        "name": "ぽて",
+        "origins": [
+          "official_names"
+        ],
+        "postIds": [],
+        "reason": "account_unknown",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "みえる": {
+        "handle": "mieru_zettai",
+        "linkScopes": [],
+        "name": "みえる",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [
+          "2128504651264020883",
+          "2128803662629843342"
+        ],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "昼"
+        ]
+      },
+      "みおり": {
+        "handle": null,
+        "linkScopes": [],
+        "name": "みおり",
+        "origins": [
+          "official_names"
+        ],
+        "postIds": [],
+        "reason": "account_unknown",
+        "searchedAt": null,
+        "shifts": [
+          "昼"
+        ]
+      },
+      "みりあ": {
+        "handle": "miria_zettai",
+        "linkScopes": [],
+        "name": "みりあ",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "metadata_only",
+        "searchedAt": "2026-12-04T22:59:11.938910Z",
+        "shifts": [
+          "昼",
+          "夜"
+        ]
+      },
+      "みりん": {
+        "handle": "mirin_zettai",
+        "linkScopes": [],
+        "name": "みりん",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      },
+      "りま": {
+        "handle": "rima1_zettai",
+        "linkScopes": [],
+        "name": "りま",
+        "origins": [
+          "official_names",
+          "registry"
+        ],
+        "postIds": [],
+        "reason": "not_searched",
+        "searchedAt": null,
+        "shifts": [
+          "夜"
+        ]
+      }
+    },
+    "2026-12-05": {
+      "あめる": {
+        "handle": "ameru_zettai",
         "linkScopes": [
           {
-            "id": "2128504546125336840",
+            "id": "2128871069843087802",
             "scope": "夜"
           }
         ],
-        "name": "うな",
+        "name": "あめる",
         "origins": [
           "registry",
           "scheduled"
         ],
         "postIds": [
-          "2128504546125336840"
+          "2128871069843087802"
         ],
         "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T10:59:39.690805Z",
+        "searchedAt": "2026-12-04T22:59:11.938965Z",
         "shifts": [
           "夜"
+        ]
+      },
+      "うな": {
+        "handle": "una_zettai",
+        "linkScopes": [],
+        "name": "うな",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "metadata_only",
+        "searchedAt": "2026-12-04T22:59:24.266942Z",
+        "shifts": [
+          "昼"
         ]
       },
       "こい": {
         "handle": "koi_zettai",
         "linkScopes": [
           {
-            "id": "2128514058999747041",
-            "scope": "夜"
+            "id": "2128902229268795650",
+            "scope": "昼"
           }
         ],
         "name": "こい",
@@ -43674,34 +44443,42 @@
           "scheduled"
         ],
         "postIds": [
-          "2128514058999747041"
+          "2128902229268795650"
         ],
-        "reason": "azure_pending",
-        "searchedAt": "2026-12-04T10:59:39.690795Z",
+        "reason": "metadata_only",
+        "searchedAt": "2026-12-04T22:59:24.266935Z",
         "shifts": [
-          "夜"
+          "昼"
+        ]
+      },
+      "こえび": {
+        "handle": "koebi_zettai",
+        "linkScopes": [],
+        "name": "こえび",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "analyzed_no_link",
+        "searchedAt": "2026-12-04T22:59:11.938945Z",
+        "shifts": [
+          "昼"
         ]
       },
       "こん": {
         "handle": "kon1_zettai",
-        "linkScopes": [
-          {
-            "id": "2128509677457797251",
-            "scope": "夜"
-          }
-        ],
+        "linkScopes": [],
         "name": "こん",
         "origins": [
           "registry",
           "scheduled"
         ],
-        "postIds": [
-          "2128509677457797251"
-        ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T10:59:39.690813Z",
+        "postIds": [],
+        "reason": "metadata_only",
+        "searchedAt": "2026-12-04T22:59:24.266949Z",
         "shifts": [
-          "夜"
+          "昼"
         ]
       },
       "ちぇる": {
@@ -43713,53 +44490,157 @@
           "scheduled"
         ],
         "postIds": [],
-        "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-04T10:58:04.615431Z",
+        "reason": "no_candidate_in_checked_pages",
+        "searchedAt": "2026-12-04T22:59:24.266910Z",
+        "shifts": [
+          "夜"
+        ]
+      },
+      "ちさと": {
+        "handle": "chisato_zettai",
+        "linkScopes": [],
+        "name": "ちさと",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "no_candidate_in_checked_pages",
+        "searchedAt": "2026-12-04T22:59:11.938886Z",
+        "shifts": [
+          "昼"
+        ]
+      },
+      "ちま": {
+        "handle": "chima_zettai",
+        "linkScopes": [],
+        "name": "ちま",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "azure_pending",
+        "searchedAt": "2026-12-04T22:59:37.882238Z",
         "shifts": [
           "昼"
         ]
       },
       "ちゆ": {
         "handle": "chiyu_zettai",
-        "linkScopes": [],
+        "linkScopes": [
+          {
+            "id": "2128867170637791652",
+            "scope": "夜"
+          }
+        ],
         "name": "ちゆ",
         "origins": [
           "registry",
           "scheduled"
         ],
-        "postIds": [],
-        "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-04T10:58:04.615441Z",
+        "postIds": [
+          "2128867170637791652"
+        ],
+        "reason": "verified_post_available",
+        "searchedAt": "2026-12-04T22:59:24.266925Z",
         "shifts": [
-          "昼",
           "夜"
         ]
       },
-      "ちょこ": {
-        "handle": "choko_zettai",
+      "にゃな": {
+        "handle": "nyana_zettai",
         "linkScopes": [
           {
-            "id": "2128690922028519744",
+            "id": "2128875029660324123",
             "scope": "夜"
-          },
-          {
-            "id": "2128690922028519744",
-            "scope": "昼"
           }
         ],
-        "name": "ちょこ",
+        "name": "にゃな",
         "origins": [
           "registry",
           "scheduled"
         ],
         "postIds": [
-          "2128504545924050971",
-          "2128690922028519744"
+          "2128875029660324123"
         ],
         "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T10:58:04.615405Z",
+        "searchedAt": "2026-12-04T22:59:11.938953Z",
         "shifts": [
-          "昼",
+          "夜"
+        ]
+      },
+      "ねむり": {
+        "handle": "nemuri_zettai",
+        "linkScopes": [],
+        "name": "ねむり",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "no_candidate_in_checked_pages",
+        "searchedAt": "2026-12-04T22:59:11.938935Z",
+        "shifts": [
+          "昼"
+        ]
+      },
+      "ひなり": {
+        "handle": "hinari_zettai",
+        "linkScopes": [
+          {
+            "id": "2128866932044800488",
+            "scope": "昼"
+          }
+        ],
+        "name": "ひなり",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [
+          "2128866932044800488"
+        ],
+        "reason": "verified_post_available",
+        "searchedAt": "2026-12-04T22:59:24.266974Z",
+        "shifts": [
+          "昼"
+        ]
+      },
+      "ぴあの": {
+        "handle": "piano1_zettai",
+        "linkScopes": [
+          {
+            "id": "2128870137134813255",
+            "scope": "夜"
+          }
+        ],
+        "name": "ぴあの",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [
+          "2128870137134813255"
+        ],
+        "reason": "verified_post_available",
+        "searchedAt": "2026-12-04T22:59:11.938901Z",
+        "shifts": [
+          "夜"
+        ]
+      },
+      "まこっちゃん": {
+        "handle": "makoto2_zettai",
+        "linkScopes": [],
+        "name": "まこっちゃん",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "azure_ungrounded",
+        "searchedAt": "2026-12-04T22:59:24.266963Z",
+        "shifts": [
           "夜"
         ]
       },
@@ -43767,8 +44648,8 @@
         "handle": "mieru_zettai",
         "linkScopes": [
           {
-            "id": "2128803662629843342",
-            "scope": "昼"
+            "id": "2128867576776425724",
+            "scope": "夜"
           }
         ],
         "name": "みえる",
@@ -43777,13 +44658,12 @@
           "scheduled"
         ],
         "postIds": [
-          "2128504651264020883",
-          "2128803662629843342"
+          "2128867576776425724"
         ],
         "reason": "verified_post_available",
-        "searchedAt": "2026-12-04T10:59:39.690822Z",
+        "searchedAt": "2026-12-04T22:59:24.266956Z",
         "shifts": [
-          "昼"
+          "夜"
         ]
       },
       "みらい": {
@@ -43796,7 +44676,22 @@
         ],
         "postIds": [],
         "reason": "no_candidate_in_checked_pages",
-        "searchedAt": "2026-12-04T10:58:04.615421Z",
+        "searchedAt": "2026-12-04T22:59:11.938973Z",
+        "shifts": [
+          "昼"
+        ]
+      },
+      "みりあ": {
+        "handle": "miria_zettai",
+        "linkScopes": [],
+        "name": "みりあ",
+        "origins": [
+          "registry",
+          "scheduled"
+        ],
+        "postIds": [],
+        "reason": "no_candidate_in_checked_pages",
+        "searchedAt": "2026-12-04T22:59:11.938920Z",
         "shifts": [
           "昼"
         ]
@@ -44093,6 +44988,10 @@
     },
     "2026-11-26": {
       "discovered": 4
+    },
+    "2026-11-28": {
+      "azure_pending": 3,
+      "discovered": 2
     }
   },
   "identityBindings": {
@@ -44109,7 +45008,7 @@
     "あめる": {
       "authorId": "1822822097141575680",
       "authorScreenName": "ameru_zettai",
-      "verifiedAt": "2026-12-03T21:32:06.199655Z"
+      "verifiedAt": "2026-12-04T23:08:14.311074Z"
     },
     "あらた": {
       "authorId": "1404766254552944645",
@@ -44124,7 +45023,7 @@
     "うな": {
       "authorId": "1959230080657563648",
       "authorScreenName": "una_zettai",
-      "verifiedAt": "2026-12-03T17:49:23.671960Z"
+      "verifiedAt": "2026-12-04T23:17:37.252132Z"
     },
     "うる": {
       "authorId": "1715690929871593472",
@@ -44159,17 +45058,17 @@
     "こい": {
       "authorId": "1832320712545333248",
       "authorScreenName": "koi_zettai",
-      "verifiedAt": "2026-12-03T17:48:21.076835Z"
+      "verifiedAt": "2026-12-04T23:00:57.137683Z"
     },
     "こえび": {
       "authorId": "1966141137833664513",
       "authorScreenName": "koebi_zettai",
-      "verifiedAt": "2026-11-29T22:51:06.627654Z"
+      "verifiedAt": "2026-12-04T23:14:29.904121Z"
     },
     "こん": {
       "authorId": "2025115850811080707",
       "authorScreenName": "kon1_zettai",
-      "verifiedAt": "2026-12-04T11:06:49.288803Z"
+      "verifiedAt": "2026-12-04T23:12:24.016176Z"
     },
     "しゃち": {
       "authorId": "1937381891445075968",
@@ -44199,7 +45098,7 @@
     "ちゆ": {
       "authorId": "2055533720107454464",
       "authorScreenName": "chiyu_zettai",
-      "verifiedAt": "2026-12-04T03:59:42.938902Z"
+      "verifiedAt": "2026-12-04T23:11:22.628048Z"
     },
     "ちょこ": {
       "authorId": "2041767360751669248",
@@ -44214,7 +45113,7 @@
     "にゃな": {
       "authorId": "2084466877821329408",
       "authorScreenName": "nyana_zettai",
-      "verifiedAt": "2026-12-03T21:35:15.589614Z"
+      "verifiedAt": "2026-12-04T23:15:33.418189Z"
     },
     "ねむり": {
       "authorId": "1709489909621571584",
@@ -44244,12 +45143,12 @@
     "ひなり": {
       "authorId": "1891056504125743104",
       "authorScreenName": "hinari_zettai",
-      "verifiedAt": "2026-12-04T11:27:17.964395Z"
+      "verifiedAt": "2026-12-04T23:05:07.688025Z"
     },
     "ぴあの": {
       "authorId": "2090672918976221185",
       "authorScreenName": "piano1_zettai",
-      "verifiedAt": "2026-12-02T13:38:23.078000Z"
+      "verifiedAt": "2026-12-04T23:16:35.730999Z"
     },
     "まこっちゃん": {
       "authorId": "1350436303721033729",
@@ -44264,7 +45163,7 @@
     "みえる": {
       "authorId": "2031990697998630913",
       "authorScreenName": "mieru_zettai",
-      "verifiedAt": "2026-12-04T11:03:39.662818Z"
+      "verifiedAt": "2026-12-04T23:09:18.958873Z"
     },
     "みらい": {
       "authorId": "2111702831665459200",
@@ -44313,29 +45212,54 @@
     }
   },
   "lastRequests": {
-    "cdn.syndication.twimg.com": "2026-12-04T11:27:22.615672Z",
-    "search.yahoo.co.jp": "2026-12-04T11:07:09.375032Z"
+    "cdn.syndication.twimg.com": "2026-12-04T23:16:40.659133Z",
+    "search.yahoo.co.jp": "2026-12-04T22:59:34.152604Z"
   },
   "lastRun": {
-    "activeTargetCount": 45,
-    "attemptedCount": 8,
+    "activeTargetCount": 52,
+    "attemptedCount": 18,
     "complete": false,
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "dateBasis": "JST calendar date, 00:00 boundary",
-    "deferredCount": 10,
-    "failures": [],
-    "finishedAt": "2026-12-04T11:28:20.900828Z",
-    "newEventCount": 3,
-    "newPostCount": 2,
-    "pendingCount": 21,
+    "deferredCount": 15,
+    "failures": [
+      {
+        "id": "2128870347881795613",
+        "reason": "azure_pending"
+      },
+      {
+        "id": "2128867384543047827",
+        "reason": "azure_ungrounded"
+      }
+    ],
+    "finishedAt": "2026-12-04T23:17:40.381979Z",
+    "newEventCount": 7,
+    "newPostCount": 7,
+    "pendingCount": 28,
     "requests": {
-      "posts": 8,
-      "searches": 0
+      "posts": 18,
+      "searches": 3
     },
-    "sourceCount": 0,
-    "sources": [],
+    "sourceCount": 3,
+    "sources": [
+      {
+        "candidateCount": 13,
+        "status": "ok",
+        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Achisato_zettai+OR+id%3Apiano1_zettai+OR+id%3Amiria_zettai+OR+id%3Anemuri_zettai+OR+id%3Akoebi_zettai+OR+id%3Anyana_zettai+OR+id%3Aameru_zettai+OR+id%3Amirai1_zettai%29&ei=UTF-8"
+      },
+      {
+        "candidateCount": 14,
+        "status": "ok",
+        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Acheru2_zettai+OR+id%3Achiyu_zettai+OR+id%3Akoi_zettai+OR+id%3Auna_zettai+OR+id%3Akon1_zettai+OR+id%3Amieru_zettai+OR+id%3Amakoto2_zettai+OR+id%3Ahinari_zettai%29&ei=UTF-8"
+      },
+      {
+        "candidateCount": 4,
+        "status": "ok",
+        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Achima_zettai&ei=UTF-8"
+      }
+    ],
     "status": "partial",
-    "targetCount": 45
+    "targetCount": 52
   },
   "lastSuccessAt": "2026-12-04T11:28:20.503671Z",
   "originalTargets": {
@@ -45410,45 +46334,6 @@
   "pending": [
     {
       "attempts": 1,
-      "authorId": "1966141137833664513",
-      "authorScreenName": "koebi_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-27T23:54:25.206880Z",
-      "id": "2126331552892338229",
-      "lastAttemptAt": "2026-11-28T00:19:42.287109Z",
-      "name": "こえび",
-      "reason": "azure_pending",
-      "searchCreatedAt": "2026-11-27T15:05:22Z",
-      "url": "https://x.com/koebi_zettai/status/2126331552892338229"
-    },
-    {
-      "attempts": 0,
-      "authorId": "2055533720107454464",
-      "authorScreenName": "chiyu_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-28T22:23:38.995163Z",
-      "id": "2126330455397929016",
-      "lastAttemptAt": null,
-      "name": "ちゆ",
-      "reason": "discovered",
-      "searchCreatedAt": "2026-11-27T15:01:00Z",
-      "url": "https://x.com/chiyu_zettai/status/2126330455397929016"
-    },
-    {
-      "attempts": 0,
-      "authorId": "2055533720107454464",
-      "authorScreenName": "chiyu_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-28T22:23:38.995166Z",
-      "id": "2126330455154708933",
-      "lastAttemptAt": null,
-      "name": "ちゆ",
-      "reason": "discovered",
-      "searchCreatedAt": "2026-11-27T15:01:00Z",
-      "url": "https://x.com/chiyu_zettai/status/2126330455154708933"
-    },
-    {
-      "attempts": 1,
       "authorId": "1484339322476118028",
       "authorScreenName": "miria_zettai",
       "date": "2026-11-29",
@@ -45511,32 +46396,6 @@
       "reason": "discovered",
       "searchCreatedAt": "2026-11-28T15:05:57Z",
       "url": "https://x.com/nono_zettai/status/2126694088481337422"
-    },
-    {
-      "attempts": 1,
-      "authorId": "2111000524955025408",
-      "authorScreenName": "noa1_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-29T22:45:15.531414Z",
-      "id": "2126513873650172118",
-      "lastAttemptAt": "2026-11-29T22:51:09.539648Z",
-      "name": "のあ",
-      "reason": "azure_pending",
-      "searchCreatedAt": "2026-11-28T03:09:50Z",
-      "url": "https://x.com/noa1_zettai/status/2126513873650172118"
-    },
-    {
-      "attempts": 1,
-      "authorId": "2111000524955025408",
-      "authorScreenName": "noa1_zettai",
-      "date": "2026-11-28",
-      "firstSeenAt": "2026-11-29T22:45:15.531420Z",
-      "id": "2126503889658937650",
-      "lastAttemptAt": "2026-11-29T22:54:17.665464Z",
-      "name": "のあ",
-      "reason": "azure_pending",
-      "searchCreatedAt": "2026-11-28T02:30:10Z",
-      "url": "https://x.com/noa1_zettai/status/2126503889658937650"
     },
     {
       "attempts": 1,
@@ -45680,6 +46539,162 @@
       "reason": "discovered",
       "searchCreatedAt": "2026-12-03T04:53:03Z",
       "url": "https://x.com/rima1_zettai/status/2128351784741798384"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1484339322476118028",
+      "authorScreenName": "miria_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938824Z",
+      "id": "2128815676609757275",
+      "lastAttemptAt": null,
+      "name": "みりあ",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T11:36:23Z",
+      "url": "https://x.com/miria_zettai/status/2128815676609757275"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1484339322476118028",
+      "authorScreenName": "miria_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938826Z",
+      "id": "2128712687702221172",
+      "lastAttemptAt": null,
+      "name": "みりあ",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T04:47:08Z",
+      "url": "https://x.com/miria_zettai/status/2128712687702221172"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1484339322476118028",
+      "authorScreenName": "miria_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938829Z",
+      "id": "2128675207644868892",
+      "lastAttemptAt": null,
+      "name": "みりあ",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T02:18:13Z",
+      "url": "https://x.com/miria_zettai/status/2128675207644868892"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1484339322476118028",
+      "authorScreenName": "miria_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938831Z",
+      "id": "2128675001809424698",
+      "lastAttemptAt": null,
+      "name": "みりあ",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T02:17:23Z",
+      "url": "https://x.com/miria_zettai/status/2128675001809424698"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1709489909621571584",
+      "authorScreenName": "nemuri_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938833Z",
+      "id": "2128656546766999969",
+      "lastAttemptAt": null,
+      "name": "ねむり",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T01:04:03Z",
+      "url": "https://x.com/nemuri_zettai/status/2128656546766999969"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1709489909621571584",
+      "authorScreenName": "nemuri_zettai",
+      "date": "2026-12-04",
+      "firstSeenAt": "2026-12-04T22:59:11.938836Z",
+      "id": "2128507881494581692",
+      "lastAttemptAt": null,
+      "name": "ねむり",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-03T15:13:19Z",
+      "url": "https://x.com/nemuri_zettai/status/2128507881494581692"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1832320712545333248",
+      "authorScreenName": "koi_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:24.266825Z",
+      "id": "2128886199758835808",
+      "lastAttemptAt": null,
+      "name": "こい",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T16:16:37Z",
+      "url": "https://x.com/koi_zettai/status/2128886199758835808"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1832320712545333248",
+      "authorScreenName": "koi_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:24.266828Z",
+      "id": "2128885482750972234",
+      "lastAttemptAt": null,
+      "name": "こい",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T16:13:46Z",
+      "url": "https://x.com/koi_zettai/status/2128885482750972234"
+    },
+    {
+      "attempts": 0,
+      "authorId": "2025115850811080707",
+      "authorScreenName": "kon1_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:24.266846Z",
+      "id": "2128868899139809476",
+      "lastAttemptAt": null,
+      "name": "こん",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T15:07:52Z",
+      "url": "https://x.com/kon1_zettai/status/2128868899139809476"
+    },
+    {
+      "attempts": 1,
+      "authorId": "1350436303721033729",
+      "authorScreenName": "makoto2_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:24.266854Z",
+      "id": "2128867384543047827",
+      "lastAttemptAt": "2026-12-04T23:09:21.980770Z",
+      "name": "まこっちゃん",
+      "reason": "azure_ungrounded",
+      "searchCreatedAt": "2026-12-04T15:01:51Z",
+      "url": "https://x.com/makoto2_zettai/status/2128867384543047827"
+    },
+    {
+      "attempts": 0,
+      "authorId": "1959230080657563648",
+      "authorScreenName": "una_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:24.266862Z",
+      "id": "2128866927162376277",
+      "lastAttemptAt": null,
+      "name": "うな",
+      "reason": "discovered",
+      "searchCreatedAt": "2026-12-04T15:00:02Z",
+      "url": "https://x.com/una_zettai/status/2128866927162376277"
+    },
+    {
+      "attempts": 1,
+      "authorId": "2070008239794909184",
+      "authorScreenName": "chima_zettai",
+      "date": "2026-12-05",
+      "firstSeenAt": "2026-12-04T22:59:37.763719Z",
+      "id": "2128870347881795613",
+      "lastAttemptAt": "2026-12-04T23:03:04.127917Z",
+      "name": "ちま",
+      "reason": "azure_pending",
+      "searchCreatedAt": "2026-12-04T15:13:38Z",
+      "url": "https://x.com/chima_zettai/status/2128870347881795613"
     }
   ],
   "posts": [
@@ -77308,68 +78323,358 @@
       "name": "みえる",
       "observedAt": "2026-12-04T10:59:48.329330Z",
       "url": "https://x.com/mieru_zettai/status/2128803662629843342"
+    },
+    {
+      "authorId": "1891056504125743104",
+      "authorScreenName": "hinari_zettai",
+      "createdAt": "2026-12-04T15:00:03Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "3号店",
+          "kind": "placement",
+          "shift": "昼",
+          "storeId": "s3"
+        }
+      ],
+      "id": "2128866932044800488",
+      "links": [
+        {
+          "scope": "昼",
+          "status": "work"
+        }
+      ],
+      "name": "ひなり",
+      "observedAt": "2026-12-04T23:04:11.407541Z",
+      "url": "https://x.com/hinari_zettai/status/2128866932044800488"
+    },
+    {
+      "authorId": "2055533720107454464",
+      "authorScreenName": "chiyu_zettai",
+      "createdAt": "2026-12-04T15:01:00Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "4号店",
+          "kind": "placement",
+          "shift": "夜",
+          "storeId": "s4"
+        }
+      ],
+      "id": "2128867170637791652",
+      "links": [
+        {
+          "scope": "夜",
+          "status": "work"
+        }
+      ],
+      "name": "ちゆ",
+      "observedAt": "2026-12-04T23:10:27.702192Z",
+      "url": "https://x.com/chiyu_zettai/status/2128867170637791652"
+    },
+    {
+      "authorId": "2031990697998630913",
+      "authorScreenName": "mieru_zettai",
+      "createdAt": "2026-12-04T15:02:37Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "4号店",
+          "kind": "placement",
+          "shift": "夜",
+          "storeId": "s4"
+        }
+      ],
+      "id": "2128867576776425724",
+      "links": [
+        {
+          "scope": "夜",
+          "status": "work"
+        }
+      ],
+      "name": "みえる",
+      "observedAt": "2026-12-04T23:08:20.908257Z",
+      "url": "https://x.com/mieru_zettai/status/2128867576776425724",
+      "workTiming": {
+        "facts": [
+          {
+            "boundary": "start",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "夜",
+            "source": {
+              "authorId": "2031990697998630913",
+              "authorScreenName": "mieru_zettai",
+              "createdAt": "2026-12-04T15:02:37Z",
+              "id": "2128867576776425724",
+              "name": "みえる",
+              "sourceKind": "personal-work-post",
+              "url": "https://x.com/mieru_zettai/status/2128867576776425724"
+            },
+            "status": "set"
+          }
+        ],
+        "schemaVersion": 1
+      }
+    },
+    {
+      "authorId": "2090672918976221185",
+      "authorScreenName": "piano1_zettai",
+      "createdAt": "2026-12-04T15:12:47Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "1️⃣号店",
+          "kind": "placement",
+          "shift": "夜",
+          "storeId": "s1"
+        }
+      ],
+      "id": "2128870137134813255",
+      "links": [
+        {
+          "scope": "夜",
+          "status": "work"
+        }
+      ],
+      "name": "ぴあの",
+      "observedAt": "2026-12-04T23:15:40.263250Z",
+      "url": "https://x.com/piano1_zettai/status/2128870137134813255",
+      "workTiming": {
+        "facts": [
+          {
+            "boundary": "start",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "夜",
+            "source": {
+              "authorId": "2090672918976221185",
+              "authorScreenName": "piano1_zettai",
+              "createdAt": "2026-12-04T15:12:47Z",
+              "id": "2128870137134813255",
+              "name": "ぴあの",
+              "sourceKind": "personal-work-post",
+              "url": "https://x.com/piano1_zettai/status/2128870137134813255"
+            },
+            "status": "set"
+          }
+        ],
+        "schemaVersion": 1
+      }
+    },
+    {
+      "authorId": "1822822097141575680",
+      "authorScreenName": "ameru_zettai",
+      "createdAt": "2026-12-04T15:16:30Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "4号店",
+          "kind": "placement",
+          "shift": "夜",
+          "storeId": "s4"
+        }
+      ],
+      "id": "2128871069843087802",
+      "links": [
+        {
+          "scope": "夜",
+          "status": "work"
+        }
+      ],
+      "name": "あめる",
+      "observedAt": "2026-12-04T23:07:18.770094Z",
+      "url": "https://x.com/ameru_zettai/status/2128871069843087802"
+    },
+    {
+      "authorId": "2084466877821329408",
+      "authorScreenName": "nyana_zettai",
+      "createdAt": "2026-12-04T15:32:14Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "1号店",
+          "kind": "placement",
+          "shift": "夜",
+          "storeId": "s1"
+        }
+      ],
+      "id": "2128875029660324123",
+      "links": [
+        {
+          "scope": "夜",
+          "status": "work"
+        }
+      ],
+      "name": "にゃな",
+      "observedAt": "2026-12-04T23:14:36.720626Z",
+      "url": "https://x.com/nyana_zettai/status/2128875029660324123"
+    },
+    {
+      "authorId": "1832320712545333248",
+      "authorScreenName": "koi_zettai",
+      "createdAt": "2026-12-04T17:20:19Z",
+      "date": "2026-12-05",
+      "events": [
+        {
+          "excerpt": "3号店",
+          "kind": "placement",
+          "shift": "昼",
+          "storeId": "s3"
+        }
+      ],
+      "id": "2128902229268795650",
+      "links": [
+        {
+          "scope": "昼",
+          "status": "work"
+        }
+      ],
+      "name": "こい",
+      "observedAt": "2026-12-04T23:00:00.206665Z",
+      "url": "https://x.com/koi_zettai/status/2128902229268795650",
+      "workTiming": {
+        "facts": [
+          {
+            "boundary": "end",
+            "explicitTime": "17:00",
+            "qualifier": null,
+            "serviceDate": "2026-12-05",
+            "shift": "昼",
+            "source": {
+              "authorId": "1832320712545333248",
+              "authorScreenName": "koi_zettai",
+              "createdAt": "2026-12-04T17:20:19Z",
+              "id": "2128902229268795650",
+              "name": "こい",
+              "sourceKind": "personal-work-post",
+              "url": "https://x.com/koi_zettai/status/2128902229268795650"
+            },
+            "status": "set"
+          }
+        ],
+        "schemaVersion": 1
+      }
     }
   ],
   "recovery": {
-    "chainId": "47320740811-1",
+    "chainId": "47442503968-1",
     "mode": "personal",
     "nextAt": null,
-    "postIds": [],
-    "reason": "complete",
-    "searches": [],
-    "serviceDate": "2026-12-04",
-    "targets": {
-      "2026-11-28": {
-        "けだま": {
-          "dateKnown": false,
-          "handle": "kedama_zettai",
-          "name": "けだま",
-          "shifts": [
-            "夜"
-          ]
-        },
-        "こえび": {
-          "dateKnown": false,
-          "handle": "koebi_zettai",
-          "name": "こえび",
-          "shifts": [
-            "夜"
-          ]
-        },
-        "ちぇる": {
-          "dateKnown": false,
-          "handle": "cheru2_zettai",
-          "name": "ちぇる",
-          "shifts": [
-            "昼"
-          ]
-        },
-        "ちま": {
-          "dateKnown": false,
-          "handle": "chima_zettai",
-          "name": "ちま",
-          "shifts": [
-            "昼"
-          ]
-        },
-        "のあ": {
-          "dateKnown": false,
-          "handle": "noa1_zettai",
-          "name": "のあ",
-          "shifts": [
-            "昼",
-            "夜"
-          ]
-        },
-        "ひかり": {
-          "dateKnown": false,
-          "handle": "hikari_zettai",
-          "name": "ひかり",
-          "shifts": [
-            "夜"
-          ]
-        }
+    "postIds": [
+      "2128815676609757275",
+      "2128712687702221172",
+      "2128675207644868892",
+      "2128675001809424698",
+      "2128656546766999969",
+      "2128507881494581692",
+      "2128886199758835808",
+      "2128885482750972234",
+      "2128868899139809476",
+      "2128866927162376277"
+    ],
+    "reason": "time_limit",
+    "searches": [
+      {
+        "date": "2026-12-04",
+        "handle": "mirin_zettai",
+        "name": "みりん"
       },
+      {
+        "date": "2026-12-04",
+        "handle": "noa1_zettai",
+        "name": "のあ"
+      },
+      {
+        "date": "2026-12-04",
+        "handle": "hapiru_zettai",
+        "name": "はぴる"
+      },
+      {
+        "date": "2026-12-04",
+        "handle": "rima1_zettai",
+        "name": "りま"
+      },
+      {
+        "date": "2026-12-04",
+        "handle": "uru_zettai",
+        "name": "うる"
+      },
+      {
+        "date": "2026-12-04",
+        "handle": "amu_zettai",
+        "name": "あむ"
+      },
+      {
+        "date": "2026-12-03",
+        "handle": "emi_zettai",
+        "name": "えみ"
+      },
+      {
+        "date": "2026-12-02",
+        "handle": "eru_zettai",
+        "name": "える"
+      },
+      {
+        "date": "2026-12-02",
+        "handle": "ruruka_zettai",
+        "name": "るるか"
+      },
+      {
+        "date": "2026-12-02",
+        "handle": "mirin_zettai",
+        "name": "みりん"
+      },
+      {
+        "date": "2026-12-02",
+        "handle": "hikari_zettai",
+        "name": "ひかり"
+      },
+      {
+        "date": "2026-12-01",
+        "handle": "mirin_zettai",
+        "name": "みりん"
+      },
+      {
+        "date": "2026-12-01",
+        "handle": "amu_zettai",
+        "name": "あむ"
+      },
+      {
+        "date": "2026-12-01",
+        "handle": "kedama_zettai",
+        "name": "けだま"
+      },
+      {
+        "date": "2026-11-30",
+        "handle": "mirin_zettai",
+        "name": "みりん"
+      },
+      {
+        "date": "2026-11-30",
+        "handle": "uru_zettai",
+        "name": "うる"
+      },
+      {
+        "date": "2026-11-30",
+        "handle": "hikari_zettai",
+        "name": "ひかり"
+      },
+      {
+        "date": "2026-11-29",
+        "handle": "mirin_zettai",
+        "name": "みりん"
+      },
+      {
+        "date": "2026-11-29",
+        "handle": "hikari_zettai",
+        "name": "ひかり"
+      }
+    ],
+    "serviceDate": "2026-12-05",
+    "targets": {
       "2026-11-29": {
         "ひかり": {
           "dateKnown": false,
@@ -77531,23 +78836,6 @@
         }
       },
       "2026-12-03": {
-        "あむ": {
-          "dateKnown": false,
-          "handle": "amu_zettai",
-          "name": "あむ",
-          "shifts": [
-            "昼",
-            "夜"
-          ]
-        },
-        "うる": {
-          "dateKnown": false,
-          "handle": "uru_zettai",
-          "name": "うる",
-          "shifts": [
-            "夜"
-          ]
-        },
         "えみ": {
           "dateKnown": false,
           "handle": "emi_zettai",
@@ -77570,14 +78858,6 @@
           "name": "ちま",
           "shifts": [
             "夜"
-          ]
-        },
-        "のの": {
-          "dateKnown": false,
-          "handle": "nono_zettai",
-          "name": "のの",
-          "shifts": [
-            "昼"
           ]
         },
         "はぴる": {
@@ -77629,24 +78909,91 @@
           "shifts": [
             "夜"
           ]
+        }
+      },
+      "2026-12-04": {
+        "あむ": {
+          "dateKnown": false,
+          "handle": "amu_zettai",
+          "name": "あむ",
+          "shifts": [
+            "夜"
+          ]
+        },
+        "うる": {
+          "dateKnown": false,
+          "handle": "uru_zettai",
+          "name": "うる",
+          "shifts": [
+            "昼",
+            "夜"
+          ]
+        },
+        "ねむり": {
+          "dateKnown": false,
+          "handle": "nemuri_zettai",
+          "name": "ねむり",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "のあ": {
+          "dateKnown": false,
+          "handle": "noa1_zettai",
+          "name": "のあ",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "はぴる": {
+          "dateKnown": false,
+          "handle": "hapiru_zettai",
+          "name": "はぴる",
+          "shifts": [
+            "夜"
+          ]
+        },
+        "みりあ": {
+          "dateKnown": false,
+          "handle": "miria_zettai",
+          "name": "みりあ",
+          "shifts": [
+            "昼",
+            "夜"
+          ]
+        },
+        "みりん": {
+          "dateKnown": false,
+          "handle": "mirin_zettai",
+          "name": "みりん",
+          "shifts": [
+            "夜"
+          ]
         },
         "りま": {
           "dateKnown": false,
           "handle": "rima1_zettai",
           "name": "りま",
           "shifts": [
-            "昼",
             "夜"
           ]
         }
       },
-      "2026-12-04": {
+      "2026-12-05": {
+        "あめる": {
+          "dateKnown": true,
+          "handle": "ameru_zettai",
+          "name": "あめる",
+          "shifts": [
+            "夜"
+          ]
+        },
         "うな": {
           "dateKnown": true,
           "handle": "una_zettai",
           "name": "うな",
           "shifts": [
-            "夜"
+            "昼"
           ]
         },
         "こい": {
@@ -77654,7 +79001,15 @@
           "handle": "koi_zettai",
           "name": "こい",
           "shifts": [
-            "夜"
+            "昼"
+          ]
+        },
+        "こえび": {
+          "dateKnown": true,
+          "handle": "koebi_zettai",
+          "name": "こえび",
+          "shifts": [
+            "昼"
           ]
         },
         "こん": {
@@ -77662,13 +79017,29 @@
           "handle": "kon1_zettai",
           "name": "こん",
           "shifts": [
-            "夜"
+            "昼"
           ]
         },
         "ちぇる": {
           "dateKnown": true,
           "handle": "cheru2_zettai",
           "name": "ちぇる",
+          "shifts": [
+            "夜"
+          ]
+        },
+        "ちさと": {
+          "dateKnown": true,
+          "handle": "chisato_zettai",
+          "name": "ちさと",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "ちま": {
+          "dateKnown": true,
+          "handle": "chima_zettai",
+          "name": "ちま",
           "shifts": [
             "昼"
           ]
@@ -77678,16 +79049,46 @@
           "handle": "chiyu_zettai",
           "name": "ちゆ",
           "shifts": [
-            "昼",
             "夜"
           ]
         },
-        "ちょこ": {
+        "にゃな": {
           "dateKnown": true,
-          "handle": "choko_zettai",
-          "name": "ちょこ",
+          "handle": "nyana_zettai",
+          "name": "にゃな",
           "shifts": [
-            "昼",
+            "夜"
+          ]
+        },
+        "ねむり": {
+          "dateKnown": true,
+          "handle": "nemuri_zettai",
+          "name": "ねむり",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "ひなり": {
+          "dateKnown": true,
+          "handle": "hinari_zettai",
+          "name": "ひなり",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "ぴあの": {
+          "dateKnown": true,
+          "handle": "piano1_zettai",
+          "name": "ぴあの",
+          "shifts": [
+            "夜"
+          ]
+        },
+        "まこっちゃん": {
+          "dateKnown": true,
+          "handle": "makoto2_zettai",
+          "name": "まこっちゃん",
+          "shifts": [
             "夜"
           ]
         },
@@ -77696,13 +79097,21 @@
           "handle": "mieru_zettai",
           "name": "みえる",
           "shifts": [
-            "昼"
+            "夜"
           ]
         },
         "みらい": {
           "dateKnown": true,
           "handle": "mirai1_zettai",
           "name": "みらい",
+          "shifts": [
+            "昼"
+          ]
+        },
+        "みりあ": {
+          "dateKnown": true,
+          "handle": "miria_zettai",
+          "name": "みりあ",
           "shifts": [
             "昼"
           ]
@@ -111826,6 +113235,134 @@
       "reason": "no_event",
       "resolvedAt": "2026-12-04T11:28:20.444015Z",
       "url": "https://x.com/hikari_zettai/status/2127782348116869251"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128975647905374417",
+      "name": "こえび",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T22:59:53.323991Z",
+      "url": "https://x.com/koebi_zettai/status/2128975647905374417"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128902229268795650",
+      "name": "こい",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:00:57.138048Z",
+      "url": "https://x.com/koi_zettai/status/2128902229268795650"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128881261943132561",
+      "name": "こん",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:01:58.516700Z",
+      "url": "https://x.com/kon1_zettai/status/2128881261943132561"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128873458365092156",
+      "name": "うな",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:03:01.114697Z",
+      "url": "https://x.com/una_zettai/status/2128873458365092156"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128866932044800488",
+      "name": "ひなり",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:05:07.688313Z",
+      "url": "https://x.com/hinari_zettai/status/2128866932044800488"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128906301845696573",
+      "name": "ぴあの",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:06:09.428526Z",
+      "url": "https://x.com/piano1_zettai/status/2128906301845696573"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128889342051684432",
+      "name": "にゃな",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:07:11.947640Z",
+      "url": "https://x.com/nyana_zettai/status/2128889342051684432"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128871069843087802",
+      "name": "あめる",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:08:14.311338Z",
+      "url": "https://x.com/ameru_zettai/status/2128871069843087802"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128867576776425724",
+      "name": "みえる",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:09:18.959183Z",
+      "url": "https://x.com/mieru_zettai/status/2128867576776425724"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128867170637791652",
+      "name": "ちゆ",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:11:22.628329Z",
+      "url": "https://x.com/chiyu_zettai/status/2128867170637791652"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128880527910535195",
+      "name": "こん",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:12:24.016440Z",
+      "url": "https://x.com/kon1_zettai/status/2128880527910535195"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128873455697457608",
+      "name": "うな",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:13:26.801854Z",
+      "url": "https://x.com/una_zettai/status/2128873455697457608"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128866931012993166",
+      "name": "こえび",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:14:29.904370Z",
+      "url": "https://x.com/koebi_zettai/status/2128866931012993166"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128875029660324123",
+      "name": "にゃな",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:15:33.418559Z",
+      "url": "https://x.com/nyana_zettai/status/2128875029660324123"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128870137134813255",
+      "name": "ぴあの",
+      "reason": "events",
+      "resolvedAt": "2026-12-04T23:16:35.731255Z",
+      "url": "https://x.com/piano1_zettai/status/2128870137134813255"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "2128872585383563542",
+      "name": "うな",
+      "reason": "no_event",
+      "resolvedAt": "2026-12-04T23:17:37.252555Z",
+      "url": "https://x.com/una_zettai/status/2128872585383563542"
     }
   ],
   "savedPersonalImports": {
@@ -118406,7 +119943,7 @@
         "handle": "mieru_zettai"
       },
       "みりあ": {
-        "attemptedAt": "2026-12-03T17:51:41.086727Z",
+        "attemptedAt": "2026-12-04T22:59:11.938912Z",
         "handle": "miria_zettai"
       },
       "みりん": {
@@ -118526,11 +120063,11 @@
         "handle": "cheru2_zettai"
       },
       "ちま": {
-        "attemptedAt": "2026-12-03T17:59:56.851087Z",
+        "attemptedAt": "2026-12-04T22:59:37.823365Z",
         "handle": "chima_zettai"
       },
       "ちゆ": {
-        "attemptedAt": "2026-12-03T17:44:55.813925Z",
+        "attemptedAt": "2026-12-04T22:59:24.266919Z",
         "handle": "chiyu_zettai"
       },
       "まこっちゃん": {
@@ -118560,7 +120097,7 @@
     },
     "2026-12-02": {
       "あめる": {
-        "attemptedAt": "2026-12-03T17:51:55.015008Z",
+        "attemptedAt": "2026-12-04T22:59:11.938960Z",
         "handle": "ameru_zettai"
       },
       "うる": {
@@ -118580,7 +120117,7 @@
         "handle": "cheru2_zettai"
       },
       "ねむり": {
-        "attemptedAt": "2026-12-03T17:51:41.086766Z",
+        "attemptedAt": "2026-12-04T22:59:11.938929Z",
         "handle": "nemuri_zettai"
       },
       "ひかり": {
@@ -118588,7 +120125,7 @@
         "handle": "hikari_zettai"
       },
       "ひなり": {
-        "attemptedAt": "2026-12-03T17:51:41.086720Z",
+        "attemptedAt": "2026-12-04T22:59:24.266969Z",
         "handle": "hinari_zettai"
       },
       "ぴあの": {
@@ -118711,6 +120248,10 @@
         "attemptedAt": "2026-12-04T10:58:04.615405Z",
         "handle": "choko_zettai"
       },
+      "ねむり": {
+        "attemptedAt": "2026-12-04T22:59:11.938928Z",
+        "handle": "nemuri_zettai"
+      },
       "みえる": {
         "attemptedAt": "2026-12-04T10:59:39.690822Z",
         "handle": "mieru_zettai"
@@ -118718,6 +120259,80 @@
       "みらい": {
         "attemptedAt": "2026-12-04T10:58:04.615421Z",
         "handle": "mirai1_zettai"
+      },
+      "みりあ": {
+        "attemptedAt": "2026-12-04T22:59:11.938910Z",
+        "handle": "miria_zettai"
+      }
+    },
+    "2026-12-05": {
+      "あめる": {
+        "attemptedAt": "2026-12-04T22:59:11.938965Z",
+        "handle": "ameru_zettai"
+      },
+      "うな": {
+        "attemptedAt": "2026-12-04T22:59:24.266942Z",
+        "handle": "una_zettai"
+      },
+      "こい": {
+        "attemptedAt": "2026-12-04T22:59:24.266935Z",
+        "handle": "koi_zettai"
+      },
+      "こえび": {
+        "attemptedAt": "2026-12-04T22:59:11.938945Z",
+        "handle": "koebi_zettai"
+      },
+      "こん": {
+        "attemptedAt": "2026-12-04T22:59:24.266949Z",
+        "handle": "kon1_zettai"
+      },
+      "ちぇる": {
+        "attemptedAt": "2026-12-04T22:59:24.266910Z",
+        "handle": "cheru2_zettai"
+      },
+      "ちさと": {
+        "attemptedAt": "2026-12-04T22:59:11.938886Z",
+        "handle": "chisato_zettai"
+      },
+      "ちま": {
+        "attemptedAt": "2026-12-04T22:59:37.882238Z",
+        "handle": "chima_zettai"
+      },
+      "ちゆ": {
+        "attemptedAt": "2026-12-04T22:59:24.266925Z",
+        "handle": "chiyu_zettai"
+      },
+      "にゃな": {
+        "attemptedAt": "2026-12-04T22:59:11.938953Z",
+        "handle": "nyana_zettai"
+      },
+      "ねむり": {
+        "attemptedAt": "2026-12-04T22:59:11.938935Z",
+        "handle": "nemuri_zettai"
+      },
+      "ひなり": {
+        "attemptedAt": "2026-12-04T22:59:24.266974Z",
+        "handle": "hinari_zettai"
+      },
+      "ぴあの": {
+        "attemptedAt": "2026-12-04T22:59:11.938901Z",
+        "handle": "piano1_zettai"
+      },
+      "まこっちゃん": {
+        "attemptedAt": "2026-12-04T22:59:24.266963Z",
+        "handle": "makoto2_zettai"
+      },
+      "みえる": {
+        "attemptedAt": "2026-12-04T22:59:24.266956Z",
+        "handle": "mieru_zettai"
+      },
+      "みらい": {
+        "attemptedAt": "2026-12-04T22:59:11.938973Z",
+        "handle": "mirai1_zettai"
+      },
+      "みりあ": {
+        "attemptedAt": "2026-12-04T22:59:11.938920Z",
+        "handle": "miria_zettai"
       }
     }
   }
