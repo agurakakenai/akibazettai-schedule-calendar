@@ -192,7 +192,7 @@ function shiftsFor(name) {
     assert.equal(JSON.stringify(data.schedule[date]), JSON.stringify(day),
       `${date}: the original manual data must remain unchanged`);
   }
-  assert.ok(allPlans.every(plan => ["2026-09-16", "2026-10-16", "2026-11-01", "2026-11-16"].includes(plan.source.period.from)));
+  assert.ok(allPlans.every(plan => ["2026-09-16", "2026-10-16", "2026-11-01", "2026-11-16", "2026-12-01"].includes(plan.source.period.from)));
   assert.equal(new Set(plans.map(plan => plan.source.name)).size, 36);
   assert.equal(plans.length, 37);
   assert.equal(plans.reduce((total, plan) => total + plan.days.length, 0), 230);
@@ -395,6 +395,35 @@ function shiftsFor(name) {
   const nov25 = [...new Set(Object.values(data.schedule["2026-11-25"]).flat().map(entry => entry.name))].sort();
   assert.deepEqual(nov25, ["あむ", "うな", "きらり", "こん", "しゃち", "ちま", "ちゆ", "ひかり", "ひなり", "ぴあの", "まこっちゃん",
     "みえる", "もなか", "ららこ", "るるか"].sort());
+
+  // December first half: same method; two plans re-read posts whose automatic reading was wrong.
+  const december = allPlans.filter(plan => plan.source.period.from === "2026-12-01");
+  assert.ok(december.every(plan => plan.source.period.to === "2026-12-15"));
+  assert.equal(december.length, 17);
+  assert.equal(new Set(december.map(plan => plan.source.name)).size, 16);
+  assert.equal(december.reduce((total, plan) => total + plan.days.length, 0), 116);
+  assert.equal(december.reduce((total, plan) =>
+    total + plan.days.reduce((count, day) => count + day.shifts.length, 0), 0), 144);
+  const dec = (id) => december.find(plan => plan.source.id === id);
+  const decCompact = (plan) => Array.from(plan.days, day => `${day.date.slice(8)}${day.shifts.join("")}`);
+  for (const name of ["あくび", "つぼみ", "ゆめ", "まひろ", "いと", "あらた", "あめる", "えみ", "かなた", "きらり", "こい",
+    "こえび", "すくい", "ちさと", "にゃな", "ぴあの", "みえる"]) {
+    assert.ok(!december.some(plan => plan.source.name === name), `${name}: graduated or confirmed automatically`);
+  }
+  const monakaDec = dec("2126347822635356494");
+  assert.equal(monakaDec.source.confirmation.replyTo, "2126347564404658624");
+  assert.deepEqual(decCompact(monakaDec), ["11昼", "14昼夜", "15昼"]);
+  // Automatic readings corrected by re-reading the same post: こん 10日 had no shift, ちゆ 9日 gained 昼.
+  assert.equal(dec("2126493229482951166").days.find(day => day.date === "2026-12-10").shifts.join(""), "昼");
+  assert.ok(!data.schedule["2026-12-09"]["昼"].some(entry => entry.name === "ちゆ"));
+  const auto = { ...dec("2126330455397929016").source, observedAt: "2026-12-01T00:00:00Z",
+    days: [{ date: "2026-12-09", shifts: ["昼", "夜"] }] };
+  const decMerged = api.buildEffectiveSchedule(data.schedule, { schedules: [auto] });
+  assert.ok(!decMerged["2026-12-09"]["昼"].some(entry => entry.name === "ちゆ"));
+  assert.ok(decMerged["2026-12-09"]["夜"].some(entry => entry.name === "ちゆ"));
+  assert.deepEqual(decCompact(december.find(plan => plan.source.name === "ちぇる")), ["06昼", "07昼", "12昼", "14昼"]);
+  assert.equal(december.find(plan => plan.source.name === "るるか").days
+    .find(day => day.date === "2026-12-14").unmappedQualifier, "ながめ夜");
 }
 
 assert.deepEqual(
