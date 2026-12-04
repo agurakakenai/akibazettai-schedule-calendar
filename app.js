@@ -716,8 +716,24 @@
         [shift, entries.filter((entry) => included(entry.name, key)).map((entry) => projection(entry, key))]));
     }
     const automatic = {};
+    // A person's own source-confirmed plan for a half month replaces every automatic table reading of
+    // that half: a partially wrong reading must not keep the days the review did not list.
+    const reviewedPeriods = new Set();
+    for (const day of Object.values(manual ?? {})) {
+      for (const entries of Object.values(day)) {
+        for (const entry of entries) {
+          for (const review of entry.halfMonthSources ?? []) {
+            if (review.confirmation?.method === "source-confirmed" && review.period?.from) {
+              reviewedPeriods.add(`${canonical(entry.name)}|${review.period.from}`);
+            }
+          }
+        }
+      }
+    }
     const sources = [...snapshot.schedules, ...(snapshot.partialSchedules ?? []).slice().sort(comparePosts)];
     for (const source of sources) {
+      if (source.sourceKind !== "own-reply" &&
+          reviewedPeriods.has(`${canonical(source.name)}|${source.period.from}`)) continue;
       const confirmed = snapshot.schedules.find(row => canonical(row.name) === canonical(source.name) &&
         row.period.from === source.period.from);
       if (source.sourceKind === "own-reply" && confirmed && comparePosts(source, confirmed) <= 0) continue;

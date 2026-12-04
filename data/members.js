@@ -571,6 +571,54 @@ window.MEMBER_REGISTRY = {
       "xProfileUrl": "https://x.com/mochi1_zettai"
     },
     {
+      "aliases": [],
+      "canonicalName": "みらい",
+      "collection": "enabled",
+      "displayName": "みらい",
+      "graduation": null,
+      "homeStore": "s2",
+      "homeStoreSource": "official",
+      "inactiveFrom": null,
+      "memberId": "m-a04cf3e5cde6576592f59920a7cd8fe2",
+      "membership": "active",
+      "officialListing": "listed",
+      "orderBefore": null,
+      "role": "normal",
+      "xProfileUrl": "https://x.com/mirai1_zettai"
+    },
+    {
+      "aliases": [],
+      "canonicalName": "のあ",
+      "collection": "enabled",
+      "displayName": "のあ",
+      "graduation": null,
+      "homeStore": "s2",
+      "homeStoreSource": "official",
+      "inactiveFrom": null,
+      "memberId": "m-4a5a3a0ad0b15617afeb7348de37c05e",
+      "membership": "active",
+      "officialListing": "listed",
+      "orderBefore": null,
+      "role": "normal",
+      "xProfileUrl": "https://x.com/noa1_zettai"
+    },
+    {
+      "aliases": [],
+      "canonicalName": "りま",
+      "collection": "enabled",
+      "displayName": "りま",
+      "graduation": null,
+      "homeStore": "s4",
+      "homeStoreSource": "official",
+      "inactiveFrom": null,
+      "memberId": "m-87ec97f517ea57cdba5716f059cf3747",
+      "membership": "active",
+      "officialListing": "listed",
+      "orderBefore": null,
+      "role": "normal",
+      "xProfileUrl": "https://x.com/rima1_zettai"
+    },
+    {
       "aliases": [
         "まこと"
       ],
@@ -656,10 +704,8 @@ window.MEMBER_REGISTRY = {
   "schemaVersion": 1,
   "unresolvedNames": [
     "わたげ",
-    "みらい",
     "ろぜった",
     "ときり",
-    "のあ",
     "いろは",
     "つくし",
     "みぞれ",

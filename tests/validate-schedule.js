@@ -16,6 +16,11 @@ const data = context.window.SCHEDULE_DATA;
 const validShifts = new Set(["昼", "夜"]);
 const roster = new Set(data.roster);
 const rosterOrder = new Map(data.roster.map((name, index) => [name, index]));
+// Members registered in members.json after the legacy roster may appear in source-confirmed plans;
+// they are not part of the legacy lists below and sort after the legacy roster.
+const laterMembers = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "members.json"), "utf8"))
+  .members.filter(member => member.membership === "active" && !roster.has(member.canonicalName))
+  .map(member => member.canonicalName));
 const featuredEntries = [];
 
 assert.ok(data, "SCHEDULE_DATA must be defined");
@@ -134,14 +139,15 @@ for (const [date, day] of Object.entries(data.schedule)) {
     let previousRosterIndex = -1;
 
     for (const entry of day[shift]) {
-      assert.ok(roster.has(entry.name), `unknown maid "${entry.name}" on ${date} ${shift}`);
+      assert.ok(roster.has(entry.name) || laterMembers.has(entry.name), `unknown maid "${entry.name}" on ${date} ${shift}`);
       assert.ok(!names.has(entry.name), `duplicate maid "${entry.name}" on ${date} ${shift}`);
+      const rank = rosterOrder.get(entry.name) ?? data.roster.length;
       assert.ok(
-        rosterOrder.get(entry.name) > previousRosterIndex,
+        roster.has(entry.name) ? rank > previousRosterIndex : rank >= previousRosterIndex,
         `${date} ${shift} must follow official roster order`
       );
       names.add(entry.name);
-      previousRosterIndex = rosterOrder.get(entry.name);
+      previousRosterIndex = rank;
 
       if (entry.featured) {
         assert.equal(typeof entry.eventLabel, "string", `featured entry needs an event label`);
@@ -269,9 +275,15 @@ function shiftsFor(name) {
   const merged = api.buildEffectiveSchedule(data.schedule, { schedules: [oldAnalysis] });
   assert.ok(merged["2026-09-19"]["昼"].some(entry => entry.name === "ちぇる"));
   assert.ok(!merged["2026-09-19"]["夜"].some(entry => entry.name === "ちぇる"));
+  // Any automatic table reading of a half month with her own source-confirmed plan is not used,
+  // even from another post; a different half month is unaffected.
   const anotherSource = { ...oldAnalysis, id: "2101144673276641666" };
-  assert.ok(api.buildEffectiveSchedule(data.schedule, { schedules: [anotherSource] })
+  assert.ok(!api.buildEffectiveSchedule(data.schedule, { schedules: [anotherSource] })
     ["2026-09-19"]["夜"].some(entry => entry.name === "ちぇる"));
+  const otherHalf = { ...anotherSource, period: { ...anotherSource.period, from: "2026-09-01", to: "2026-09-15" },
+    days: [{ date: "2026-09-12", shifts: ["夜"] }] };
+  assert.ok(api.buildEffectiveSchedule(data.schedule, { schedules: [otherHalf] })
+    ["2026-09-12"]["夜"].some(entry => entry.name === "ちぇる"));
 
   // October second half: visually reviewed originals, not model inference.
   const october = allPlans.filter(plan => plan.source.period.from === "2026-10-16");
@@ -399,11 +411,11 @@ function shiftsFor(name) {
   // December first half: same method; two plans re-read posts whose automatic reading was wrong.
   const december = allPlans.filter(plan => plan.source.period.from === "2026-12-01");
   assert.ok(december.every(plan => plan.source.period.to === "2026-12-15"));
-  assert.equal(december.length, 17);
-  assert.equal(new Set(december.map(plan => plan.source.name)).size, 16);
-  assert.equal(december.reduce((total, plan) => total + plan.days.length, 0), 116);
+  assert.equal(december.length, 20);
+  assert.equal(new Set(december.map(plan => plan.source.name)).size, 19);
+  assert.equal(december.reduce((total, plan) => total + plan.days.length, 0), 134);
   assert.equal(december.reduce((total, plan) =>
-    total + plan.days.reduce((count, day) => count + day.shifts.length, 0), 0), 144);
+    total + plan.days.reduce((count, day) => count + day.shifts.length, 0), 0), 163);
   const dec = (id) => december.find(plan => plan.source.id === id);
   const decCompact = (plan) => Array.from(plan.days, day => `${day.date.slice(8)}${day.shifts.join("")}`);
   for (const name of ["あくび", "つぼみ", "ゆめ", "まひろ", "いと", "あらた", "あめる", "えみ", "かなた", "きらり", "こい",
@@ -424,6 +436,29 @@ function shiftsFor(name) {
   assert.deepEqual(decCompact(december.find(plan => plan.source.name === "ちぇる")), ["06昼", "07昼", "12昼", "14昼"]);
   assert.equal(december.find(plan => plan.source.name === "るるか").days
     .find(day => day.date === "2026-12-14").unmappedQualifier, "ながめ夜");
+  // ちぇる's partial automatic reading listed 14 days; only her four confirmed days remain.
+  const cheruPlan = december.find(plan => plan.source.name === "ちぇる");
+  const cheruPartial = { ...cheruPlan.source, observedAt: "2026-12-01T00:00:00Z",
+    days: ["01昼", "02昼", "03夜", "04昼", "05夜", "06夜", "07昼", "08昼", "09夜", "10昼", "11昼", "12夜", "13夜", "14昼"]
+      .map(text => ({ date: `2026-12-${text.slice(0, 2)}`, shifts: [text.slice(2)] })) };
+  const cheruMerged = api.buildEffectiveSchedule(data.schedule, { schedules: [], partialSchedules: [cheruPartial] });
+  const cheruDays = Object.entries(cheruMerged).filter(([date]) => date.startsWith("2026-12-"))
+    .flatMap(([date, day]) => Object.entries(day).filter(([, entries]) => entries.some(entry => entry.name === "ちぇる"))
+      .map(([shift]) => `${date.slice(8)}${shift}`)).sort();
+  assert.deepEqual(cheruDays, ["06昼", "07昼", "12昼", "14昼"]);
+  const unreviewed = { ...cheruPartial, name: "あめる", id: "2127344553703399792" };
+  assert.ok(api.buildEffectiveSchedule(data.schedule, { schedules: [], partialSchedules: [unreviewed] })
+    ["2026-12-02"]["昼"].some(entry => entry.name === "あめる"), "people without a reviewed plan keep automatic readings");
+  // Members registered after the legacy roster, with their own first-half table posts.
+  const newMembers = ["みらい", "のあ", "りま"];
+  assert.ok(newMembers.every(name => laterMembers.has(name) && !roster.has(name)));
+  assert.deepEqual(decCompact(december.find(plan => plan.source.name === "みらい")),
+    ["03昼", "04昼", "05昼", "08昼", "10昼", "12昼", "15昼"]);
+  assert.deepEqual(decCompact(december.find(plan => plan.source.name === "のあ")), ["06夜", "11夜", "12夜", "13夜"]);
+  assert.deepEqual(decCompact(december.find(plan => plan.source.name === "りま")),
+    ["01夜", "03昼夜", "04夜", "08夜", "11昼", "13昼", "14昼"]);
+  const dec3 = Array.from(data.schedule["2026-12-03"]["昼"], entry => entry.name);
+  assert.deepEqual(dec3.slice(-2), ["みらい", "りま"], "later members follow the legacy roster");
 }
 
 assert.deepEqual(
