@@ -959,7 +959,10 @@ const kitchenNames = new Set(schedule.kitchenStaff);
   const rows = walk(elementById("maid-checkboxes")).filter(
     (node) => node.classList?.contains("checkbox-label")
   );
-  assert.equal(rows.length, schedule.roster.length, "the filter must list the whole roster");
+  // The filter lists the registry roster: the legacy roster plus members registered after it.
+  const laterRegistered = sandbox.window.MEMBER_REGISTRY.members
+    .filter(member => member.membership === "active" && !schedule.roster.includes(member.canonicalName));
+  assert.equal(rows.length, schedule.roster.length + laterRegistered.length, "the filter must list the whole roster");
   let marked = 0;
   for (const row of rows) {
     const name = row.dataset.name;
@@ -969,7 +972,8 @@ const kitchenNames = new Set(schedule.kitchenStaff);
       assert.doesNotMatch(row.textContent, /まこっちゃん/);
     }
     const isCook = kitchenNames.has(name);
-    assert.ok(schedule.roster.includes(name), `the filter listed an unknown name "${name}"`);
+    assert.ok(schedule.roster.includes(name) || laterRegistered.some(member => member.canonicalName === name),
+      `the filter listed an unknown name "${name}"`);
     assert.equal(
       Boolean(row.classList?.contains("is-kitchen")),
       isCook,

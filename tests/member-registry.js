@@ -50,10 +50,10 @@ const personalFeed = post => ({
 test("the public registry is strict, immutable and separates all identities from current membership", () => {
   assert.equal(api.validateMemberRegistry(publicRegistry), publicRegistry);
   const registry = api.createMemberRegistryAdapter(publicRegistry, "2026-10-01");
-  assert.equal(registry.activeNames.length, 40);
+  assert.equal(registry.activeNames.length, 43);
   assert.equal(registry.kitchenStaff.length, 5);
-  assert.equal(registry.activeNames.filter(name => !registry.kitchenStaff.includes(name)).length, 35);
-  assert.equal(registry.unresolvedNames.length, 11);
+  assert.equal(registry.activeNames.filter(name => !registry.kitchenStaff.includes(name)).length, 38);
+  assert.equal(registry.unresolvedNames.length, 9, "みらい and のあ are resolved to registered members");
   assert.ok(!registry.activeNames.includes("わたげ"));
   assert.equal(registry.canonicalName("まこと"), "まこっちゃん");
   assert.equal(registry.displayNames["まこっちゃん"], "まこと");
@@ -323,7 +323,7 @@ test("published graduations leave the roster from the day after the announced la
     [member.canonicalName, [member.graduation.lastServiceDate, member.graduation.evidenceUrl]])), confirmed);
   assert.ok(graduates.every(member => member.membership === "active"), "graduation does not rewrite saved status");
   const rosterOn = today => api.createMemberRegistryAdapter(publicRegistry, today).activeNames;
-  assert.equal(rosterOn("2026-10-09").length, 40);
+  assert.equal(rosterOn("2026-10-09").length, 43);
   assert.ok(rosterOn("2026-10-09").includes("つぼみ"), "she is still listed on her last day");
   assert.ok(!rosterOn("2026-10-10").includes("つぼみ"));
   assert.ok(rosterOn("2026-10-16").includes("あくび"));
@@ -331,7 +331,7 @@ test("published graduations leave the roster from the day after the announced la
   assert.ok(rosterOn("2026-10-27").includes("ゆめ"));
   assert.deepEqual(rosterOn("2026-10-27").filter(name => confirmed[name]), ["ゆめ"]);
   const after = api.createMemberRegistryAdapter(publicRegistry, "2026-10-28");
-  assert.equal(after.activeNames.length, 37);
+  assert.equal(after.activeNames.length, 40);
   assert.deepEqual([...after.graduatedNames].sort(), Object.keys(confirmed).sort());
   assert.ok(Object.keys(confirmed).every(name => after.knownNames.includes(name)), "identities stay known for history");
 });
