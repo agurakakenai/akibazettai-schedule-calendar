@@ -1,41 +1,23 @@
 {
-  "checkedAt": "2026-12-04T04:39:43Z",
+  "checkedAt": "2026-12-04T14:02:26Z",
   "complete": false,
-  "cooldowns": {
-    "pbs.twimg.com": "2026-12-04T08:45:30.153238Z"
-  },
+  "cooldowns": {},
   "lastRun": {
-    "attemptedCount": 7,
+    "attemptedCount": 3,
     "complete": false,
     "dateBasis": "JST service day, 05:00 boundary",
     "dateFrom": "2026-12-03",
     "dateTo": "2026-12-04",
-    "deferredCount": 0,
-    "discoveredCount": 36,
-    "eligibleCount": 7,
-    "failures": [
-      {
-        "id": "2128323323738349569",
-        "reason": "azure_budget_exhausted",
-        "url": "https://x.com/akibazettai/status/2128323323738349569"
-      },
-      {
-        "id": "2128415055876382725",
-        "reason": "azure_budget_exhausted",
-        "url": "https://x.com/akibazettai/status/2128415055876382725"
-      },
-      {
-        "id": "2128415498123821071",
-        "reason": "azure_budget_exhausted",
-        "url": "https://x.com/akibazettai/status/2128415498123821071"
-      }
-    ],
-    "fetchedCount": 7,
-    "finishedAt": "2026-12-04T04:41:56Z",
+    "deferredCount": 3,
+    "discoveredCount": 38,
+    "eligibleCount": 6,
+    "failures": [],
+    "fetchedCount": 3,
+    "finishedAt": "2026-12-04T14:04:34Z",
     "lastSuccessMeaning": "Both searches and every selected post handled without failure or deferral",
     "maxPosts": 20,
-    "newNameCount": 30,
-    "newPostCount": 6,
+    "newNameCount": 13,
+    "newPostCount": 3,
     "pendingCount": 61,
     "pendingOutsideRangeCount": 58,
     "rejected": [
@@ -258,24 +240,20 @@
       {
         "id": "2097883444034596954",
         "reason": "outside_date_range"
-      },
-      {
-        "id": "2128671679882940873",
-        "reason": "not_shift_post"
       }
     ],
     "requests": {
-      "posts": 7,
+      "posts": 3,
       "searches": 2
     },
     "skippedCuratedCount": 0,
-    "skippedObservedCount": 0,
-    "skippedResolvedCount": 1,
+    "skippedObservedCount": 3,
+    "skippedResolvedCount": 2,
     "sourceCount": 2,
     "sourcePageLimit": 2,
     "sources": [
       {
-        "candidateCount": 22,
+        "candidateCount": 24,
         "status": "ok",
         "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%82%AD%E3%83%90%E7%B5%B6%E5%AF%BE%E9%A0%98%E5%9F%9F&ei=UTF-8"
       },
@@ -546,6 +524,16 @@
         "postId": "2106310018140401720",
         "reason": "no_event",
         "versionHash": "ec86d6443faf164198208e05bc7b9bb83db03cdba2326b130a7a7df50e95a8e6"
+      },
+      "163af662002b1c0fb1dc22c18afc04800f46e28feeff17dfd5dc3c09a1d3647a": {
+        "at": "2026-12-04T14:02:30.513009Z",
+        "bodyHash": "020711eb2bbe50b36d9cc8b6615a4de54aa9b7d07d6d57c7ef35733d008e05d6",
+        "createdAt": "2026-12-04T08:39:25Z",
+        "fetchedAt": "2026-12-04T14:02:30.508117Z",
+        "notices": [],
+        "postId": "2128771140508360975",
+        "reason": "no_event",
+        "versionHash": "723577297f79bb39c77b0685c4811e5d5cb82faa017f12d6d537056ee845c4c6"
       },
       "169423cb4be894fafb7741b24f9385b0d63e591497ec95ee2d22c2006ef1c3bc": {
         "at": "2026-10-16T13:24:06.467555Z",
@@ -2194,6 +2182,16 @@
         "reason": "no_event",
         "versionHash": "ec86d6443faf164198208e05bc7b9bb83db03cdba2326b130a7a7df50e95a8e6"
       },
+      "84b61abe227ee8d25d01d67395a725fa78c2d26634448a9b641167cf8a0439e6": {
+        "at": "2026-12-04T14:03:32.820107Z",
+        "bodyHash": "b21ab6b6d535d66f34f15a02c7832b4bdc8c79af58574becc982f6e7fc63db33",
+        "createdAt": "2026-12-04T09:43:15Z",
+        "fetchedAt": "2026-12-04T14:03:32.819778Z",
+        "notices": [],
+        "postId": "2128787206202597503",
+        "reason": "no_event",
+        "versionHash": "723577297f79bb39c77b0685c4811e5d5cb82faa017f12d6d537056ee845c4c6"
+      },
       "84b8461b43a30555d5668163b31606cfce16ddfa6b53e1274c459798dfcd729a": {
         "at": "2026-10-04T15:29:01.348523Z",
         "bodyHash": "d9030c12225d5fbbca285c6680101e830fdd9c79e6be14205541435af4fc9313",
@@ -3153,6 +3151,16 @@
         "postId": "2100142581703434265",
         "reason": "no_event",
         "versionHash": "8475ffd64a25d8d1e858e0169e6f70feb3f66c5e5449d23548b94501813bebb5"
+      },
+      "d44424a971d98db80e09de57c7fdbccaddae607fe7bcdc82e6ddf18a3afb3e09": {
+        "at": "2026-12-04T14:02:32.778409Z",
+        "bodyHash": "f6168ff7800b405c0db35d9c822d54c7f5d1249a0b934ec2b8440cfad36d7e04",
+        "createdAt": "2026-12-04T09:18:20Z",
+        "fetchedAt": "2026-12-04T14:02:32.778227Z",
+        "notices": [],
+        "postId": "2128780935386820737",
+        "reason": "no_event",
+        "versionHash": "723577297f79bb39c77b0685c4811e5d5cb82faa017f12d6d537056ee845c4c6"
       },
       "d484b19a15aed0982c04c86c019b528645597e750f99b010b00909a1e2870cfe": {
         "at": "2026-10-28T09:54:36.556393Z",
@@ -11922,6 +11930,58 @@
       "shift": "昼",
       "storeId": "s4",
       "url": "https://x.com/akibazettai/status/2128688758119944512"
+    },
+    {
+      "authorId": "822429861218131969",
+      "authorScreenName": "akibazettai",
+      "createdAt": "2026-12-04T08:39:25Z",
+      "date": "2026-12-04",
+      "id": "2128771140508360975",
+      "names": [
+        "はぴる",
+        "しぃ",
+        "こん",
+        "うな",
+        "うる"
+      ],
+      "observedAt": "2026-12-04T14:02:30Z",
+      "shift": "夜",
+      "storeId": "s1",
+      "url": "https://x.com/akibazettai/status/2128771140508360975"
+    },
+    {
+      "authorId": "822429861218131969",
+      "authorScreenName": "akibazettai",
+      "createdAt": "2026-12-04T09:18:20Z",
+      "date": "2026-12-04",
+      "id": "2128780935386820737",
+      "names": [
+        "みりあ",
+        "りま",
+        "ぷに"
+      ],
+      "observedAt": "2026-12-04T14:02:32Z",
+      "shift": "夜",
+      "storeId": "s4",
+      "url": "https://x.com/akibazettai/status/2128780935386820737"
+    },
+    {
+      "authorId": "822429861218131969",
+      "authorScreenName": "akibazettai",
+      "createdAt": "2026-12-04T09:43:15Z",
+      "date": "2026-12-04",
+      "id": "2128787206202597503",
+      "names": [
+        "あむ",
+        "ちょこ",
+        "こい",
+        "ぽて",
+        "みりん"
+      ],
+      "observedAt": "2026-12-04T14:03:32Z",
+      "shift": "夜",
+      "storeId": "s2",
+      "url": "https://x.com/akibazettai/status/2128787206202597503"
     }
   ],
   "resolved": [
