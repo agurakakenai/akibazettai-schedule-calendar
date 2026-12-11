@@ -6368,6 +6368,42 @@
         "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
         "workTiming": []
       },
+      "666b88f7c599ba739089b497b5f7ccab726613aed8634f6e1b346cefab418f66": {
+        "at": "2026-12-11T08:46:55.570303Z",
+        "bodyHash": "77cfeacc34fc53caff95411f9c507c1af25b96c7ca5c5e4b152f5a8cdec9a1e9",
+        "channels": {
+          "events": "confirmed",
+          "links": "confirmed",
+          "workTiming": "none"
+        },
+        "events": [
+          {
+            "excerpt": "3号店",
+            "kind": "placement",
+            "shift": "昼",
+            "storeId": "s3"
+          }
+        ],
+        "links": [
+          {
+            "scope": "昼",
+            "status": "work"
+          }
+        ],
+        "postId": "2130037224100311334",
+        "reason": "events",
+        "serviceDates": {
+          "events": [
+            "2026-12-08"
+          ],
+          "links": [
+            "2026-12-08"
+          ],
+          "workTiming": []
+        },
+        "versionHash": "66c65c2fd8b6d076ed949691a391b115298f4cd4b15bce31b3a76877fdc7c240",
+        "workTiming": []
+      },
       "671748c99a555e39a89d5058827127eaf16a59d8caf90808f0fbe694f3cec1c8": {
         "at": "2026-12-05T11:46:28.930283Z",
         "bodyHash": "a658994cc4cee1ebe82b8803864ac3d0eeda530f437df0a9d7cf4ad67dd1b4a9",
@@ -16646,11 +16682,11 @@
       "searches": 12
     },
     "2026-12-11": {
-      "posts": 37,
-      "searches": 5
+      "posts": 38,
+      "searches": 6
     }
   },
-  "checkedAt": "2026-12-11T08:41:33.811198Z",
+  "checkedAt": "2026-12-11T08:46:41.415883Z",
   "collectionSlots": [
     "personal:2026-09-23T10:00+09:00",
     "personal:2026-09-23T12:00+09:00",
@@ -47903,15 +47939,22 @@
       },
       "すくい": {
         "handle": "sukui_zettai",
-        "linkScopes": [],
+        "linkScopes": [
+          {
+            "id": "2130037224100311334",
+            "scope": "昼"
+          }
+        ],
         "name": "すくい",
         "origins": [
           "official_names",
           "registry"
         ],
-        "postIds": [],
-        "reason": "analyzed_no_link",
-        "searchedAt": "2026-12-10T06:02:41.455818Z",
+        "postIds": [
+          "2130037224100311334"
+        ],
+        "reason": "verified_post_available",
+        "searchedAt": "2026-12-11T08:46:47.584377Z",
         "shifts": [
           "昼"
         ]
@@ -49438,7 +49481,7 @@
     "すくい": {
       "authorId": "1858869123947917314",
       "authorScreenName": "sukui_zettai",
-      "verifiedAt": "2026-12-10T10:15:58.609309Z"
+      "verifiedAt": "2026-12-11T08:47:06.202767Z"
     },
     "せの": {
       "authorId": "2123313324842733568",
@@ -49577,37 +49620,37 @@
     }
   },
   "lastRequests": {
-    "cdn.syndication.twimg.com": "2026-12-11T08:41:38.489915Z",
-    "search.yahoo.co.jp": "2026-12-11T08:33:15.313116Z"
+    "cdn.syndication.twimg.com": "2026-12-11T08:46:52.655213Z",
+    "search.yahoo.co.jp": "2026-12-11T08:46:44.026423Z"
   },
   "lastRun": {
     "activeTargetCount": 37,
-    "attemptedCount": 19,
+    "attemptedCount": 1,
     "complete": false,
     "date": "2026-12-11",
     "dateBasis": "JST calendar date, 00:00 boundary",
     "deferredCount": 7,
     "failures": [],
-    "finishedAt": "2026-12-11T08:42:33.377978Z",
-    "newEventCount": 10,
-    "newPostCount": 11,
+    "finishedAt": "2026-12-11T08:47:06.771748Z",
+    "newEventCount": 1,
+    "newPostCount": 1,
     "pendingCount": 18,
     "requests": {
-      "posts": 19,
+      "posts": 1,
       "searches": 1
     },
     "sourceCount": 1,
     "sources": [
       {
-        "candidateCount": 10,
+        "candidateCount": 6,
         "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Aeru_zettai+OR+id%3Aamu_zettai+OR+id%3Amirin_zettai+OR+id%3Akedama_zettai+OR+id%3Auru_zettai%29&ei=UTF-8"
+        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Asukui_zettai&ei=UTF-8"
       }
     ],
     "status": "partial",
     "targetCount": 37
   },
-  "lastSuccessAt": "2026-12-11T08:42:33.251950Z",
+  "lastSuccessAt": "2026-12-11T08:47:06.290891Z",
   "originalTargets": {
     "2026-09-06": {
       "あくび": {
@@ -84959,6 +85002,30 @@
       }
     },
     {
+      "authorId": "1858869123947917314",
+      "authorScreenName": "sukui_zettai",
+      "createdAt": "2026-12-07T20:30:23Z",
+      "date": "2026-12-08",
+      "events": [
+        {
+          "excerpt": "3号店",
+          "kind": "placement",
+          "shift": "昼",
+          "storeId": "s3"
+        }
+      ],
+      "id": "2130037224100311334",
+      "links": [
+        {
+          "scope": "昼",
+          "status": "work"
+        }
+      ],
+      "name": "すくい",
+      "observedAt": "2026-12-11T08:46:54.772596Z",
+      "url": "https://x.com/sukui_zettai/status/2130037224100311334"
+    },
+    {
       "authorId": "2111702831665459200",
       "authorScreenName": "mirai1_zettai",
       "createdAt": "2026-12-08T00:04:24Z",
@@ -86400,14 +86467,8 @@
     "mode": "personal",
     "nextAt": null,
     "postIds": [],
-    "reason": "time_limit",
-    "searches": [
-      {
-        "date": "2026-12-08",
-        "handle": "sukui_zettai",
-        "name": "すくい"
-      }
-    ],
+    "reason": "complete",
+    "searches": [],
     "serviceDate": "2026-12-11",
     "targets": {
       "2026-12-05": {
@@ -123485,6 +123546,14 @@
       "reason": "events",
       "resolvedAt": "2026-12-11T08:42:33.186598Z",
       "url": "https://x.com/amu_zettai/status/2130316474052960393"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "2130037224100311334",
+      "name": "すくい",
+      "reason": "events",
+      "resolvedAt": "2026-12-11T08:47:06.203078Z",
+      "url": "https://x.com/sukui_zettai/status/2130037224100311334"
     }
   ],
   "savedPersonalImports": {
@@ -130671,7 +130740,7 @@
         "handle": "koi_zettai"
       },
       "すくい": {
-        "attemptedAt": "2026-12-10T06:02:41.455818Z",
+        "attemptedAt": "2026-12-11T08:46:47.584377Z",
         "handle": "sukui_zettai"
       },
       "ちぇる": {
