@@ -18813,7 +18813,8 @@
     "personal:2026-12-12T12:00+09:00",
     "personal:2026-12-13T01:00+09:00",
     "personal:2026-12-13T07:00+09:00",
-    "personal:2026-12-13T10:00+09:00"
+    "personal:2026-12-13T10:00+09:00",
+    "personal:2026-12-13T12:00+09:00"
   ],
   "complete": false,
   "coverage": {
@@ -49508,7 +49509,7 @@
           "registry"
         ],
         "postIds": [],
-        "reason": "analyzed_no_link",
+        "reason": "outside_window",
         "searchedAt": "2026-12-13T06:17:55.697747Z",
         "shifts": [
           "昼"
@@ -52233,43 +52234,22 @@
   },
   "lastRun": {
     "activeTargetCount": 37,
-    "attemptedCount": 10,
+    "attemptedCount": 0,
     "complete": false,
     "date": "2026-12-13",
     "dateBasis": "JST calendar date, 00:00 boundary",
     "deferredCount": 9,
     "failures": [],
-    "finishedAt": "2026-12-13T14:34:59.227755Z",
+    "finishedAt": "2026-12-13T17:12:40.798724Z",
     "newEventCount": 0,
-    "newPostCount": 3,
+    "newPostCount": 0,
     "pendingCount": 24,
     "requests": {
-      "posts": 10,
-      "searches": 4
+      "posts": 0,
+      "searches": 0
     },
-    "sourceCount": 4,
-    "sources": [
-      {
-        "candidateCount": 1,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Achima_zettai&ei=UTF-8"
-      },
-      {
-        "candidateCount": 2,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Auru_zettai+OR+id%3Achisato_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 1,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Aeru_zettai+OR+id%3Akedama_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 2,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Amirin_zettai&ei=UTF-8"
-      }
-    ],
+    "sourceCount": 0,
+    "sources": [],
     "status": "partial",
     "targetCount": 37
   },
@@ -90472,7 +90452,7 @@
     }
   ],
   "recovery": {
-    "chainId": "49118784765-1",
+    "chainId": "49138653734-1",
     "mode": "personal",
     "nextAt": null,
     "postIds": [],
