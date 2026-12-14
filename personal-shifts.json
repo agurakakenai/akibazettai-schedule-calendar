@@ -19077,7 +19077,8 @@
     "personal:2026-12-13T12:00+09:00",
     "personal:2026-12-14T01:00+09:00",
     "personal:2026-12-14T07:00+09:00",
-    "personal:2026-12-14T10:00+09:00"
+    "personal:2026-12-14T10:00+09:00",
+    "personal:2026-12-14T12:00+09:00"
   ],
   "complete": false,
   "coverage": {
@@ -52871,42 +52872,16 @@
     "dateBasis": "JST calendar date, 00:00 boundary",
     "deferredCount": 5,
     "failures": [],
-    "finishedAt": "2026-12-14T15:09:42.695764Z",
+    "finishedAt": "2026-12-14T18:44:28.789764Z",
     "newEventCount": 0,
     "newPostCount": 0,
     "pendingCount": 33,
     "requests": {
       "posts": 0,
-      "searches": 5
+      "searches": 0
     },
-    "sourceCount": 5,
-    "sources": [
-      {
-        "candidateCount": 10,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Ahikari_zettai+OR+id%3Amiria_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 1,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Achima_zettai&ei=UTF-8"
-      },
-      {
-        "candidateCount": 3,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Auru_zettai+OR+id%3Achisato_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 2,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Aemi_zettai+OR+id%3Aeru_zettai+OR+id%3Akedama_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 2,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=id%3Amirin_zettai&ei=UTF-8"
-      }
-    ],
+    "sourceCount": 0,
+    "sources": [],
     "status": "partial",
     "targetCount": 34
   },
@@ -91703,7 +91678,7 @@
     }
   ],
   "recovery": {
-    "chainId": "49317132715-1",
+    "chainId": "49363798690-1",
     "mode": "personal",
     "nextAt": null,
     "postIds": [],
