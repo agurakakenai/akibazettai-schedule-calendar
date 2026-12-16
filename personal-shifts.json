@@ -19093,10 +19093,10 @@
     },
     "2026-12-16": {
       "posts": 11,
-      "searches": 6
+      "searches": 7
     }
   },
-  "checkedAt": "2026-12-16T07:41:18.278802Z",
+  "checkedAt": "2026-12-16T09:43:47.140789Z",
   "collectionSlots": [
     "personal:2026-09-23T10:00+09:00",
     "personal:2026-09-23T12:00+09:00",
@@ -19402,7 +19402,8 @@
     "personal:2026-12-15T01:00+09:00",
     "personal:2026-12-15T07:00+09:00",
     "personal:2026-12-15T12:00+09:00",
-    "personal:2026-12-16T01:00+09:00"
+    "personal:2026-12-16T01:00+09:00",
+    "personal:2026-12-16T07:00+09:00"
   ],
   "complete": false,
   "coverage": {
@@ -52672,12 +52673,7 @@
     "2026-12-15": {
       "あむ": {
         "handle": "amu_zettai",
-        "linkScopes": [
-          {
-            "id": "2132490798948323396",
-            "scope": "昼"
-          }
-        ],
+        "linkScopes": [],
         "name": "あむ",
         "origins": [
           "official_names",
@@ -52686,8 +52682,8 @@
         "postIds": [
           "2132490798948323396"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-16T07:41:25.920632Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "昼"
         ]
@@ -52756,12 +52752,7 @@
       },
       "える": {
         "handle": "eru_zettai",
-        "linkScopes": [
-          {
-            "id": "2132709451501293613",
-            "scope": "昼"
-          }
-        ],
+        "linkScopes": [],
         "name": "える",
         "origins": [
           "official_names",
@@ -52770,8 +52761,8 @@
         "postIds": [
           "2132709451501293613"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-16T07:41:25.920649Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "昼"
         ]
@@ -52828,12 +52819,7 @@
       },
       "しゃち": {
         "handle": "shachi_zettai",
-        "linkScopes": [
-          {
-            "id": "2132746793993834747",
-            "scope": "夜"
-          }
-        ],
+        "linkScopes": [],
         "name": "しゃち",
         "origins": [
           "official_names",
@@ -52842,8 +52828,8 @@
         "postIds": [
           "2132746793993834747"
         ],
-        "reason": "verified_post_available",
-        "searchedAt": "2026-12-16T07:41:25.920625Z",
+        "reason": "not_searched",
+        "searchedAt": null,
         "shifts": [
           "夜"
         ]
@@ -53091,7 +53077,7 @@
           "2132857508138295536"
         ],
         "reason": "verified_post_available",
-        "searchedAt": "2026-12-16T07:35:44.312044Z",
+        "searchedAt": "2026-12-16T09:43:53.093324Z",
         "shifts": [
           "夜"
         ]
@@ -53113,7 +53099,7 @@
           "2132853205520507161"
         ],
         "reason": "verified_post_available",
-        "searchedAt": "2026-12-16T07:35:44.312054Z",
+        "searchedAt": "2026-12-16T09:43:53.093332Z",
         "shifts": [
           "夜"
         ]
@@ -53674,41 +53660,36 @@
   },
   "lastRequests": {
     "cdn.syndication.twimg.com": "2026-12-16T07:43:30.561589Z",
-    "search.yahoo.co.jp": "2026-12-16T07:41:23.026684Z"
+    "search.yahoo.co.jp": "2026-12-16T09:43:50.222349Z"
   },
   "lastRun": {
-    "activeTargetCount": 28,
-    "attemptedCount": 9,
+    "activeTargetCount": 25,
+    "attemptedCount": 0,
     "complete": false,
     "date": "2026-12-16",
     "dateBasis": "JST calendar date, 00:00 boundary",
     "deferredCount": 3,
     "failures": [],
-    "finishedAt": "2026-12-16T07:44:31.678834Z",
-    "newEventCount": 5,
-    "newPostCount": 6,
+    "finishedAt": "2026-12-16T09:43:53.791779Z",
+    "newEventCount": 0,
+    "newPostCount": 0,
     "pendingCount": 25,
     "requests": {
-      "posts": 9,
-      "searches": 2
+      "posts": 0,
+      "searches": 1
     },
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
       {
         "candidateCount": 6,
         "status": "ok",
         "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Akon1_zettai+OR+id%3Aseno_zettai%29&ei=UTF-8"
-      },
-      {
-        "candidateCount": 6,
-        "status": "ok",
-        "url": "https://search.yahoo.co.jp/realtime/search?p=%28id%3Ashachi_zettai+OR+id%3Aamu_zettai+OR+id%3Amirin_zettai+OR+id%3Auru_zettai+OR+id%3Aeru_zettai%29&ei=UTF-8"
       }
     ],
     "status": "partial",
-    "targetCount": 28
+    "targetCount": 25
   },
-  "lastSuccessAt": "2026-12-16T07:44:30.948795Z",
+  "lastSuccessAt": "2026-12-16T09:43:53.173152Z",
   "originalTargets": {
     "2026-09-06": {
       "あくび": {
@@ -93058,7 +93039,7 @@
     }
   ],
   "recovery": {
-    "chainId": "49745073492-1",
+    "chainId": "49766925123-1",
     "mode": "personal",
     "nextAt": null,
     "postIds": [],
@@ -93219,14 +93200,6 @@
         }
       },
       "2026-12-15": {
-        "あむ": {
-          "dateKnown": false,
-          "handle": "amu_zettai",
-          "name": "あむ",
-          "shifts": [
-            "昼"
-          ]
-        },
         "うる": {
           "dateKnown": false,
           "handle": "uru_zettai",
@@ -93240,22 +93213,6 @@
           "dateKnown": false,
           "handle": "emi_zettai",
           "name": "えみ",
-          "shifts": [
-            "夜"
-          ]
-        },
-        "える": {
-          "dateKnown": false,
-          "handle": "eru_zettai",
-          "name": "える",
-          "shifts": [
-            "昼"
-          ]
-        },
-        "しゃち": {
-          "dateKnown": false,
-          "handle": "shachi_zettai",
-          "name": "しゃち",
           "shifts": [
             "夜"
           ]
@@ -140128,11 +140085,11 @@
     },
     "2026-12-16": {
       "こん": {
-        "attemptedAt": "2026-12-16T07:35:44.312044Z",
+        "attemptedAt": "2026-12-16T09:43:53.093324Z",
         "handle": "kon1_zettai"
       },
       "せの": {
-        "attemptedAt": "2026-12-16T07:35:44.312054Z",
+        "attemptedAt": "2026-12-16T09:43:53.093332Z",
         "handle": "seno_zettai"
       }
     }
