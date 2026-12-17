@@ -619,6 +619,22 @@ window.MEMBER_REGISTRY = {
       "xProfileUrl": "https://x.com/rima1_zettai"
     },
     {
+      "aliases": [],
+      "canonicalName": "せの",
+      "collection": "enabled",
+      "displayName": "せの",
+      "graduation": null,
+      "homeStore": "s1",
+      "homeStoreSource": "official",
+      "inactiveFrom": null,
+      "memberId": "m-a2e264b4383a57a8961d370ee93e25be",
+      "membership": "active",
+      "officialListing": "listed",
+      "orderBefore": null,
+      "role": "normal",
+      "xProfileUrl": "https://x.com/seno_zettai"
+    },
+    {
       "aliases": [
         "まこと"
       ],
