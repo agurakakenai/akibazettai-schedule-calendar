@@ -198,7 +198,7 @@ function shiftsFor(name) {
     assert.equal(JSON.stringify(data.schedule[date]), JSON.stringify(day),
       `${date}: the original manual data must remain unchanged`);
   }
-  assert.ok(allPlans.every(plan => ["2026-09-16", "2026-10-16", "2026-11-01", "2026-11-16", "2026-12-01"].includes(plan.source.period.from)));
+  assert.ok(allPlans.every(plan => ["2026-09-16", "2026-10-16", "2026-11-01", "2026-11-16", "2026-12-01", "2026-12-16"].includes(plan.source.period.from)));
   assert.equal(new Set(plans.map(plan => plan.source.name)).size, 36);
   assert.equal(plans.length, 37);
   assert.equal(plans.reduce((total, plan) => total + plan.days.length, 0), 230);
@@ -459,6 +459,37 @@ function shiftsFor(name) {
     ["01夜", "03昼夜", "04夜", "08夜", "11昼", "13昼", "14昼"]);
   const dec3 = Array.from(data.schedule["2026-12-03"]["昼"], entry => entry.name);
   assert.deepEqual(dec3.slice(-2), ["みらい", "りま"], "later members follow the legacy roster");
+
+  // December second half: same method; せの's reviewed table replaces an automatic reading with a wrong 29日.
+  const lateDecember = allPlans.filter(plan => plan.source.period.from === "2026-12-16");
+  assert.ok(lateDecember.every(plan => plan.source.period.to === "2026-12-31"));
+  assert.equal(lateDecember.length, 20);
+  assert.equal(new Set(lateDecember.map(plan => plan.source.name)).size, 20);
+  assert.equal(lateDecember.reduce((total, plan) => total + plan.days.length, 0), 160);
+  assert.equal(lateDecember.reduce((total, plan) =>
+    total + plan.days.reduce((count, day) => count + day.shifts.length, 0), 0), 190);
+  const lateDec = (name) => lateDecember.find(plan => plan.source.name === name);
+  for (const name of ["あくび", "つぼみ", "ゆめ", "まひろ", "いと", "あらた", "うな", "かなた", "きらり", "こえび", "こん",
+    "ちぇる", "ちさと", "ちま", "みらい"]) {
+    assert.ok(!lateDec(name), `${name}: graduated or confirmed automatically`);
+  }
+  assert.ok(laterMembers.has("せの") && !roster.has("せの"));
+  const seno = lateDec("せの");
+  assert.deepEqual(decCompact(seno), ["16夜", "17昼", "19夜", "20夜", "23昼", "24昼", "25夜", "27夜", "28夜", "29夜", "30夜"]);
+  const senoAuto = { ...seno.source, observedAt: "2026-12-16T00:00:00Z",
+    days: [{ date: "2026-12-29", shifts: ["昼"] }, { date: "2026-12-30", shifts: ["夜"] }] };
+  const senoMerged = api.buildEffectiveSchedule(data.schedule, { schedules: [senoAuto] });
+  assert.ok(!senoMerged["2026-12-29"]["昼"].some(entry => entry.name === "せの"));
+  assert.ok(senoMerged["2026-12-29"]["夜"].some(entry => entry.name === "せの"));
+  // Countdown rows print an end past midnight; only the start is kept as a clock time.
+  for (const name of ["こい", "すくい", "ちゆ", "ひかり", "はぴる", "るるか"]) {
+    const eve = lateDec(name).days.find(day => day.date === "2026-12-31");
+    assert.ok(eve.explicitEnd === undefined && /24/.test(eve.reviewNote), name);
+  }
+  assert.deepEqual(decCompact(lateDec("ちょこ")), ["19昼夜", "21昼", "25昼", "27昼", "30昼"]);
+  assert.ok(lateDec("のあ").days.every(day => /weekday/.test(day.reviewNote)));
+  const dec31 = [...new Set(Object.values(data.schedule["2026-12-31"]).flat().map(entry => entry.name))];
+  assert.equal(dec31.length, 15);
 }
 
 assert.deepEqual(
