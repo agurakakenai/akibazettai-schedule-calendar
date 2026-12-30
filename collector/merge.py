@@ -11,9 +11,9 @@ TRAINEE_DAYS = 180
 
 
 def drop_reposted(rows):
-    """同じ店・同じ枠の公式投稿が2つあり、顔ぶれが半分以上重なるなら新しい方が訂正版。
+    """同じ店・同じ枠の公式投稿が2つあり、顔ぶれの半分より多くが重なるなら新しい方が訂正版。
 
-    重ならないときは店名の書き間違いなので、両方の出勤を残す。
+    重ならないときは店名の書き間違いか1人だけのお知らせなので、両方を残す。
     """
     posts = defaultdict(lambda: defaultdict(set))
     for r in rows:
@@ -24,7 +24,7 @@ def drop_reposted(rows):
         ids = sorted(by_post, key=int)
         for i, old in enumerate(ids):
             for new in ids[i + 1:]:
-                if len(by_post[old] & by_post[new]) * 2 >= min(len(by_post[old]), len(by_post[new])):
+                if len(by_post[old] & by_post[new]) * 2 > max(len(by_post[old]), len(by_post[new])):
                     dropped.add((*slot, old))
     return [r for r in rows if r["source"] != "official" or r["kind"] != "work"
             or (r["date"], r["shift"], r.get("store"), r.get("post")) not in dropped]

@@ -3,7 +3,9 @@ import json
 import shutil
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 from collector import main, merge, read, sources
 from collector.facts import JST, load_facts, read_json, row, write_json
@@ -69,6 +71,7 @@ class Merge(unittest.TestCase):
             return {r["name"] for r in merge.drop_reposted(rows)}
         self.assertEqual(names(["a", "b", "みりん"], ["a", "b", "うる"]), {"a", "b", "うる"})
         self.assertEqual(names(["a", "b"], ["c", "d"]), {"a", "b", "c", "d"})
+        self.assertEqual(names(["a", "b", "c"], ["a"]), {"a", "b", "c"})
 
 
 class FakeAI:
@@ -199,7 +202,34 @@ class WholeRun(unittest.TestCase):
         self.assertEqual(sorted(f["date"] for f in run.facts), ["2026-12-20", "2026-12-25"])
 
 
+    def test_late_read_old_plan_does_not_bring_back_withdrawn_days(self):
+        run = main.Run(self.root, self.now, FakeWeb(), FakeAI(
+            {"is_plan": True, "complete": True, "days": [plan_day(20, month=12)]},
+            {"is_plan": True, "complete": True, "days": [plan_day(20, month=12), plan_day(21, month=12)]}))
+        for n in (1, 0):
+            run.read_plan({"id": post_id("2026-12-15 12:00", n), "name": "あむ", "text": "", "photos": []})
+        self.assertEqual([f["date"] for f in run.facts], ["2026-12-20"])
+
+    def test_photo_notice_mentioning_shift_is_still_read(self):
+        post = {**tweet("amu_zettai", "2026-12-18 10:00", "シフト変更で夜お休みします"), "name": "あむ", "photos": []}
+        run = main.Run(self.root, self.now, FakeWeb(), FakeAI(
+            {"is_plan": False, "complete": False, "days": []}, {"posts": [notice(post, kind="cancel")]}))
+        run.read_plan(post)
+        self.assertEqual([f["kind"] for f in run.facts], ["cancel"])
+
+
 class Limits(unittest.TestCase):
+    def test_ai_refusal_is_remembered(self):
+        holds = {}
+        refused = urllib.error.HTTPError("u", 429, "", {"Retry-After": "3600"}, None)
+        with mock.patch.dict("os.environ", {"AZURE_OPENAI_ENDPOINT": "https://x", "AZURE_OPENAI_API_KEY": "k"}), \
+                mock.patch("urllib.request.urlopen", side_effect=refused):
+            ai = read.AI(25, holds, pause=0)
+            for _ in range(2):
+                with self.assertRaises(read.AIUnavailable):
+                    ai.ask(read.TEXT_MODEL, "", "", {}, 1)
+        self.assertEqual((ai.calls, list(holds)), (1, ["AI"]))
+
     def test_refused_host_is_left_alone_until_the_hold_ends(self):
         now = dt.datetime.now(JST)
         web = sources.Web({"example.com": (now + dt.timedelta(minutes=5)).isoformat()})

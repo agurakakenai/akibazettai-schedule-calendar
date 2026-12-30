@@ -2,6 +2,7 @@
 import base64
 import calendar
 import datetime as dt
+import http.client
 import json
 import os
 import re
@@ -11,14 +12,14 @@ import urllib.error
 import urllib.request
 
 from .facts import JST, SHIFTS, posted_at, row
-from .sources import OFFICIAL
+from .sources import OFFICIAL, hold_until
 
 TEXT_MODEL = ("gpt-6-luna", "low")
 IMAGE_MODEL = ("gpt-5.6-luna", "none")
 BATCH = 8
 
 DATES = re.compile(r"\d{1,2}\s*[/／月]\s*\d{1,2}|(?<!\d)\d{1,2}\s*[(（][月火水木金土日]")
-PLAN_WORDS = re.compile(r"前半|後半|予定|よてい|ヨテイ|シフト|スケジュール")
+PLAN_WORDS = re.compile(r"前半|後半|予定|よてい|ヨテイ|シフト|スケジュール|月の?お給仕")
 NOTICE_WORDS = re.compile(r"休|欠|遅|おくれ|ちこく|体調|変更|代わ|中止|出勤|出られ|早退|延長|復帰")
 WORK_WORDS = re.compile(NOTICE_WORDS.pattern + r"|昼|夜|ひる|よる|おーらす|オーラス|通し|お給仕|[1-4１-４]\s*号店|1912|2045|\+e|卒業")
 
@@ -56,8 +57,9 @@ class AIUnavailable(Exception):
 
 
 class AI:
-    def __init__(self, budget, pause=7.0):
+    def __init__(self, budget, holds, pause=7.0):
         self.budget = budget
+        self.holds = holds
         self.pause = pause
         self.calls = 0
         self.last = 0
@@ -67,6 +69,8 @@ class AI:
     def ask(self, model, prompt, content, schema, tokens):
         if not self.endpoint or not self.key:
             raise AIUnavailable("AIの設定がありません")
+        if self.holds.get("AI", "") > dt.datetime.now(JST).isoformat():
+            raise AIUnavailable(f"AI: {self.holds['AI']} まで休止")
         body = json.dumps({
             "model": model[0], "reasoning_effort": model[1], "max_completion_tokens": tokens,
             "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": content}],
@@ -90,8 +94,10 @@ class AI:
                     continue
                 if error.code == 400:
                     raise ValueError("AIが受け付けない投稿") from None
+                if error.code in (403, 429):
+                    self.holds["AI"] = hold_until(error, dt.datetime.now(JST))
                 raise AIUnavailable(f"AI: HTTP {error.code}") from None
-            except (OSError, urllib.error.URLError) as error:
+            except (OSError, http.client.HTTPException) as error:
                 raise AIUnavailable(f"AI: {type(error).__name__}") from None
             except (KeyError, IndexError, TypeError):
                 raise ValueError("AIの応答を読めません") from None
@@ -192,12 +198,12 @@ def notice_row(item, post_id, posted, author, allowed):
     if name not in allowed or not -1 <= (date - posted).days <= last:
         return None
     if item["kind"] == "graduate":
-        return {"kind": "graduate", "name": name, "date": item["date"]} if author else None
+        return {"kind": "graduate", "name": name, "date": date.isoformat()} if author else None
     if not item["shift"]:
         return None
     work = item["kind"] == "work"
     start, end = clock(item["start"]), clock(item["end"])
-    return row(item["date"], item["shift"], name, "personal" if author else "official", post_id, kind=item["kind"],
+    return row(date.isoformat(), item["shift"], name, "personal" if author else "official", post_id, kind=item["kind"],
                store=item["store"] if work else None, time=span(start, end) if work else None,
                tag=tag_for(item["shift"], item["tag"], start, end, False) if work else None)
 

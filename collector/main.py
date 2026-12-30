@@ -29,8 +29,9 @@ class Run:
         self.done = set(self.seen["done"])
         self.month = self.now.strftime("%Y-%m")
         used = self.seen["ai"].get(self.month, 0)
-        self.web = web or sources.Web(self.seen.setdefault("holds", {}))
-        self.ai = ai or read.AI(min(AI_PER_RUN, max(0, AI_PER_MONTH - used)))
+        holds = self.seen.setdefault("holds", {})
+        self.web = web or sources.Web(holds)
+        self.ai = ai or read.AI(min(AI_PER_RUN, max(0, AI_PER_MONTH - used)), holds)
         self.names = {n: m["name"] for m in self.members for n in [m["name"], *m.get("aliases", [])]}
         self.failed_now = set()
 
@@ -183,21 +184,25 @@ class Run:
             rows, complete = read.read_plan(self.ai, post, photos)
         except ValueError as error:
             return self.failed(post["id"], error)
+        if rows is None and read.WORK_WORDS.search(post["text"]):
+            return self.read_notices([post])  # 写真つきの「シフト変更でお休み」など
         self.finish(post["id"])
         if rows is None:
-            return None
-        if complete:
-            self.replace_plan(post, rows)
+            return
+        rows = self.replace_plan(post, rows, complete)
         self.add(rows)
         self.say(f"  予定表 {post['name']} {post['id']}: {len(rows)}枠{'' if complete else '（一部だけ）'}")
 
-    def replace_plan(self, post, rows):
-        """全部読めた新しい予定表は、同じ半月の古い予定表と入れ替える。"""
+    def replace_plan(self, post, rows, complete):
+        """全部読めた新しい予定表は、同じ半月の古い予定表と入れ替える。あとから読んだ古い予定表は使わない。"""
         half = lambda date: (date[:7], date[8:] > "15")
-        halves = {half(r["date"]) for r in rows}
-        self.facts = [f for f in self.facts if not (
-            f["source"] == "halfmonth" and f["name"] == post["name"] and half(f["date"]) in halves
-            and int(f.get("post") or 0) < int(post["id"]))]
+        others = [f for f in self.facts if f["source"] == "halfmonth" and f["name"] == post["name"]]
+        newer = {half(f["date"]) for f in others if int(f.get("post") or 0) > int(post["id"])}
+        rows = [r for r in rows if half(r["date"]) not in newer]
+        if complete:
+            halves = {half(r["date"]) for r in rows}
+            self.facts = [f for f in self.facts if f not in others or half(f["date"]) not in halves]
+        return rows
 
     # ---- 名簿 ----
     def leave(self, name, date):
@@ -215,6 +220,9 @@ class Run:
                 if "left" not in member:
                     member["listed"] = True
                     member.pop("missing", None)
+                    if link and not member.get("handle"):
+                        handle = sources.staff_handle(self.web, link)
+                        member.update({"handle": handle} if handle else {})
                 continue
             handle = sources.staff_handle(self.web, link) if link else None
             spot = next((i for i, m in enumerate(self.members) if m.get("kitchen")), len(self.members))

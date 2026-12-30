@@ -1,6 +1,7 @@
 """外のサイトから取ってくるだけ。意味の解釈はしない。"""
 import datetime as dt
 import html
+import http.client
 import json
 import re
 import time
@@ -47,16 +48,20 @@ class Web:
                 return response.read(MAX_BYTES)
         except urllib.error.HTTPError as error:
             if error.code in (403, 429):
-                self.holds[host] = (now + dt.timedelta(seconds=retry_after(error.headers.get("Retry-After"), now))
-                                    ).isoformat(timespec="seconds")
+                self.holds[host] = hold_until(error, now)
                 raise Unavailable(f"{host}: HTTP {error.code}") from None
             if error.code == 404:
                 return None
             raise Unavailable(f"{host}: HTTP {error.code}") from None
-        except (OSError, urllib.error.URLError) as error:
+        except (OSError, http.client.HTTPException) as error:
             raise Unavailable(f"{host}: {type(error).__name__}") from None
         finally:
             self.last[host] = time.monotonic()
+
+
+def hold_until(error, now):
+    seconds = retry_after(error.headers.get("Retry-After"), now)
+    return (now + dt.timedelta(seconds=seconds)).isoformat(timespec="seconds")
 
 
 def retry_after(value, now):
