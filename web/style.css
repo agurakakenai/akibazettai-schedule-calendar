@@ -1,0 +1,47 @@
+:root{color-scheme:only light;--bg:#fffafb;--card:#fff;--line:#eadfe3;--text:#2a2226;--soft:#6d6068;--accent:#b11f4b;--s1:#b11f4b;--s2:#7040b8;--s3:#17795c;--s4:#1f6fa8}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0 auto;max-width:1080px;padding:0 12px 32px;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px;padding:14px 0 8px}
+h1{margin:0;font-size:1.25rem}h2{margin:0;font-size:1.1rem}
+#updated,.hint,footer{color:var(--soft);font-size:.8rem;margin:0}#updated.old{color:#b42318;font-weight:700}
+button,select{font:inherit;color:inherit;min-height:42px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+:focus-visible{outline:3px solid #f0a5bc;outline-offset:1px}
+.bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:8px 0;background:var(--bg)}
+.tabs,.oshi{display:flex;gap:6px}
+#near{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin:6px 0 20px}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px}
+.card>h2 small{color:var(--soft);font-weight:400;margin-left:6px}
+.shift{margin-top:10px}.shift h3{margin:0 0 4px;font-size:.95rem}.shift h3 small{font-weight:400;color:var(--soft)}
+.store{display:grid;grid-template-columns:4.6em 1fr;gap:8px;padding:5px 0;border-top:1px solid var(--line)}
+.store>b{color:var(--c,var(--soft));font-size:.85rem;line-height:1.9}
+.people{display:flex;flex-wrap:wrap;gap:2px 12px;margin:0;padding:0;list-style:none}
+.people small{color:var(--soft);font-size:.72rem;margin-left:2px}
+.plan{color:var(--soft)}.fav{font-weight:700;color:var(--accent)}.cancel{text-decoration:line-through;color:var(--soft)}
+.event{margin:6px 0 0;color:var(--accent);font-size:.9rem}
+.none{color:var(--soft);font-size:.88rem;margin:2px 0}
+.monthnav{display:flex;align-items:center;gap:8px;margin-bottom:8px}.monthnav h2{min-width:6.5em;text-align:center}#today{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.wd{text-align:center;font-size:.78rem;color:var(--soft)}
+.sun{color:#c0262d}.sat{color:#2563a8}
+.cell{display:flex;flex-direction:column;align-items:stretch;min-height:78px;padding:4px 5px;border-radius:9px;text-align:left;line-height:1.3;overflow:hidden}
+.cell.now{border:2px solid var(--accent)}.cell.past{background:#faf5f7}
+.cell .d{font-size:.85rem;font-weight:700}.cell .n{font-size:.7rem;color:var(--soft);white-space:nowrap}
+.cell .f{font-size:.74rem;font-weight:700;color:var(--c,var(--text));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .e{font-size:.7rem;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rows{margin:0;padding:0;list-style:none}
+.rows button b{white-space:nowrap}.rows button{display:grid;grid-template-columns:6.8em 1fr;width:100%;text-align:left;border-width:0 0 1px;border-radius:0;gap:8px}
+.rows button.past{opacity:.65}
+#person{margin:10px 0 16px}
+dialog{width:min(680px,100%);max-height:88dvh;border:0;border-radius:16px;padding:16px;overflow:auto;box-shadow:0 12px 48px #0004}
+dialog::backdrop{background:#2a222680}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.detail{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
+.detail b{min-width:4.5em}.detail span,.detail a{font-size:.85rem}.detail a{margin-left:auto;padding:4px 0}
+.badge{border:1px solid currentColor;border-radius:6px;padding:0 5px;font-size:.72rem!important}
+#names{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+footer{margin-top:24px;border-top:1px solid var(--line);padding-top:10px}footer p{margin:4px 0}
+a{color:#0b63b0}
+@media(max-width:560px){dialog{margin:auto 0 0;max-width:100%;border-radius:16px 16px 0 0}.cell{padding:3px 2px}.cell .f,.cell .e{font-size:.655rem;letter-spacing:-.03em;text-overflow:clip}.cell .n{font-size:.62rem}.bar button{padding:6px 11px}.grid{gap:3px}}
+@media(min-width:900px){.cell{min-height:96px}}
