@@ -114,7 +114,6 @@ class FakeWeb:
     """検索語・URL の一部 → 応答。"""
 
     def __init__(self, official=(), personal=(), down=()):
-        self.posts = {p["id"]: p for p in [*official, *personal]}
         self.official, self.personal, self.down = official, personal, down
 
     def get(self, url):
@@ -122,11 +121,12 @@ class FakeWeb:
             if part in url:
                 raise sources.Unavailable(part)
         if "syndication" in url:
-            p = self.posts[url.split("id=")[1].split("&")[0]]
-            return json.dumps({"id_str": p["id"], "user": {"screen_name": p["handle"]}, "text": p["text"]}).encode()
+            raise sources.Unavailable("X")
+        if "pbs.twimg.com" in url:
+            return b"image"
         if "yahoo" in url:
             chosen = self.official if "akibazettai" in url else self.personal
-            entries = [{"id": p["id"], "screenName": p["handle"], "displayTextBody": p["text"],
+            entries = [{"id": p["id"], "screenName": p["handle"], "displayTextBody": p["text"], "media": p.get("media"),
                         "createdAt": int(read.posted_at(p["id"]).timestamp())} for p in chosen]
             data = {"props": {"pageProps": {"pageData": {"timeline": {"entry": entries}}}}}
             return f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(data)}</script>'.encode()
@@ -216,6 +216,23 @@ class WholeRun(unittest.TestCase):
             {"is_plan": False, "complete": False, "days": []}, {"posts": [notice(post, kind="cancel")]}))
         run.read_plan(post)
         self.assertEqual([f["kind"] for f in run.facts], ["cancel"])
+
+
+    def test_x_refusal_does_not_stop_photo_plans(self):
+        own = {**tweet("amu_zettai", "2026-12-18 10:00", "1月前半の予定です"),
+               "media": [{"item": {"mediaUrl": "https://pbs.twimg.com/media/Ab_1.jpg"}}]}
+        answer = {"is_plan": True, "complete": True, "days": [plan_day(2)]}
+        self.run_once(FakeWeb(personal=[own], down=["syndication"]), answer)
+        self.assertEqual([f["date"] for f in load_facts(self.root)], ["2027-01-02"])
+
+    def test_refused_photo_waits_without_stopping_notices(self):
+        plan = {**tweet("amu_zettai", "2026-12-18 10:00", "1月前半の予定です"),
+                "media": [{"item": {"mediaUrl": "https://pbs.twimg.com/media/Ab_1.jpg"}}]}
+        web = FakeWeb(personal=[plan, tweet("amu_zettai", "2026-12-18 11:00", "今日は夜お給仕！")], down=["pbs.twimg.com"])
+        self.run_once(web, {"posts": [notice(web.personal[1], store="s1")]})
+        seen = read_json(self.root / "seen.json")
+        self.assertEqual((len(load_facts(self.root)), "personal" in seen["success"], plan["id"] in seen["done"]), (1, True, False))
+        self.assertIn(plan["id"], seen["tries"])
 
 
 class Limits(unittest.TestCase):

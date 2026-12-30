@@ -89,7 +89,7 @@ def flatten(value):
 
 
 def parse_search(page):
-    """検索結果を {id, handle, text, at, photo, reply_to} にそろえる。"""
+    """検索結果を {id, handle, text, at, photo, photos, reply_to} にそろえる。"""
     match = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
     try:
         data = json.loads(match[1])["props"]["pageProps"]["pageData"]
@@ -108,12 +108,23 @@ def parse_search(page):
         text = flatten(e.get("displayTextBody") or e.get("displayText") or "")
         found.append({
             "id": str(e["id"]), "handle": str(e.get("screenName", "")).lower(),
-            "text": re.sub(r"\t(START|END)\t", "", text), "photo": bool(e.get("media")),
+            "text": html.unescape(re.sub(r"\t(START|END)\t", "", text)),
+            "photo": bool(e.get("media")), "photos": photo_urls(json.dumps(e.get("media") or [])),
             "at": dt.datetime.fromtimestamp(int(e["createdAt"]), JST),
             "reply_to": [str(m).lower() for m in e.get("replyMentions") or [] if isinstance(m, str)]
             if e.get("inReplyTo") else [],
         })
     return found
+
+
+def photo_urls(text):
+    found = re.findall(r"https://pbs\.twimg\.com/media/([\w-]+)(?:\.|\?format=)(jpg|png)", text)
+    return [photo(name, kind) for name, kind in dict.fromkeys(found)]
+
+
+def photo(name, kind, alt=""):
+    return {"url": f"https://pbs.twimg.com/media/{name}?format={kind}&name=medium",
+            "mime": "image/png" if kind == "png" else "image/jpeg", "alt": alt}
 
 
 def search(web, query):
@@ -139,7 +150,7 @@ def account_posts(web, handles, since):
 
 
 def fetch_post(web, post_id, handle):
-    """本文の全文と写真。本人の投稿でないもの・消えたものは None。"""
+    """X から見た投稿。検索結果に無い ALT がある。本人の投稿でないもの・消えたものは None。"""
     body = web.get(POST % post_id)
     try:
         data = json.loads(body) if body else {}
@@ -153,9 +164,7 @@ def fetch_post(web, post_id, handle):
     for media in data.get("mediaDetails") or []:
         match = re.fullmatch(r"https://pbs\.twimg\.com/media/([\w-]+)\.(jpg|png)", media.get("media_url_https") or "")
         if media.get("type") == "photo" and match:
-            photos.append({"url": f"https://pbs.twimg.com/media/{match[1]}?format={match[2]}&name=medium",
-                           "mime": "image/png" if match[2] == "png" else "image/jpeg",
-                           "alt": media.get("ext_alt_text") or ""})
+            photos.append(photo(match[1], match[2], media.get("ext_alt_text") or ""))
     return {"id": post_id, "handle": handle, "text": html.unescape(data.get("text") or ""), "photos": photos}
 
 

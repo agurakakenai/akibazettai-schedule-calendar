@@ -5,6 +5,7 @@
 import argparse
 import calendar
 import datetime as dt
+import json
 import sys
 
 from . import read, sources
@@ -82,15 +83,11 @@ class Run:
             roster = "にゃんこ" in p["text"]
             if self.skip(p["id"]) or not (roster or read.NOTICE_WORDS.search(p["text"])):
                 continue
-            full = sources.fetch_post(self.web, p["id"], sources.OFFICIAL)
-            if not full:
-                self.failed(p["id"], "投稿を開けません")
-                continue
-            rows = read.read_roster(full)
+            rows = read.read_roster(p)
             self.add(rows or [])
             added += len(rows or [])
-            if read.NOTICE_WORDS.search(full["text"]) or roster and not rows:
-                notices.append(full)
+            if read.NOTICE_WORDS.search(p["text"]) or roster and not rows:
+                notices.append(p)
             else:
                 self.finish(p["id"])
         self.say(f"公式: 新しい出勤 {added}件、お知らせ候補 {len(notices)}件")
@@ -132,11 +129,7 @@ class Run:
                        or p["photo"] and name in missing) and not to_others
             # 返信は欠勤などの連絡だけ、普通の投稿は勤務の言葉があるものだけ読む。
             if is_plan or (read.NOTICE_WORDS if to_others else read.WORK_WORDS).search(text):
-                full = sources.fetch_post(self.web, p["id"], p["handle"])
-                if full:
-                    (plans if is_plan else notices).append({**full, "name": name})
-                else:
-                    self.failed(p["id"], "投稿を開けません")
+                (plans if is_plan else notices).append({**p, "name": name})
             elif p["photo"]:
                 continue  # 予定が未取得になったとき plans() が拾えるよう、済みにしない
             else:
@@ -145,7 +138,11 @@ class Run:
         # 当日の連絡を先に読む。AIの枠が足りないときも、今日の情報は落とさない。
         self.read_notices(notices)
         for p in sorted(plans, key=lambda p: not read.PLAN_WORDS.search(p["text"])):
-            self.read_plan(p)
+            try:
+                self.read_plan(p)
+            except sources.Unavailable as error:
+                self.seen["tries"].setdefault(p["id"], 0)  # 次の回も、この投稿までさかのぼる
+                self.say(f"  予定表 {p['name']} {p['id']}: あとで読む（{error}）")
 
     # ---- 読む ----
     def read_notices(self, posts):
@@ -172,7 +169,19 @@ class Run:
                 self.finish(p["id"])
             self.say(f"  連絡 {len(batch)}件を読み、{sum(map(len, result.values()))}件の事実")
 
+    def with_alt(self, post):
+        """写真の説明文（ALT）は X にしか無い。X に断られたら、検索結果の写真で読む。"""
+        try:
+            full = sources.fetch_post(self.web, post["id"], post["handle"])
+        except sources.Unavailable:
+            full = None
+        return {**post, "photos": full["photos"]} if full else {**post, "no_alt": True}
+
     def read_plan(self, post):
+        if post.get("photo"):
+            post = self.with_alt(post)
+            if not post["photos"] and len(read.DATES.findall(post["text"])) < 3:
+                raise sources.Unavailable("写真の場所が分かりません")
         photos = []
         # ALT に予定が書いてあれば、画像は要らない。
         if len(read.DATES.findall(" ".join(p["alt"] for p in post["photos"]))) < 3:
@@ -186,6 +195,8 @@ class Run:
             return self.failed(post["id"], error)
         if rows is None and read.WORK_WORDS.search(post["text"]):
             return self.read_notices([post])  # 写真つきの「シフト変更でお休み」など
+        if rows is None and post.get("no_alt"):
+            return self.failed(post["id"], "ALT を読めず、写真は予定表ではない")
         self.finish(post["id"])
         if rows is None:
             return
@@ -287,9 +298,13 @@ def main():
             sys.exit(f"24時間以上更新できていません: {', '.join(old)}")
         return
     run = Run()
+    before = {json.dumps(f, sort_keys=True) for f in run.facts}
     run.run()
     if not args.dry_run:
-        run.save()
+        return run.save()
+    for f in run.facts:
+        if json.dumps(f, sort_keys=True) not in before:
+            print(" ".join(f"{v}" for v in f.values()))
 
 
 if __name__ == "__main__":
